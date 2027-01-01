@@ -1,0 +1,27 @@
+fileFormatVersion: 2
+guid: d0cce8976184dd14e86716f22851b5c8
+timeCreated: 1798767780
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  externalObjects: {}
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - MicroExtendFLF
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: ecfa8cb09a01b3b47aab0587ddf8bc38, type: 3}
+  - {fileID: 12800000, guid: 58535328419344145b99959282c779b7, type: 3}
+  customCharacters:
+  fontRenderingMode: 0
+  output:
+    hasEmptyFontData: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData:
+  assetBundleName:
+  assetBundleVariant:
