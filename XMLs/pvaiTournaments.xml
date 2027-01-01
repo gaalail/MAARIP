@@ -1,0 +1,493 @@
+<data>
+	<pvaiTournaments>
+		<tournament>
+			<sortOrder>1</sortOrder>
+			<lockId>pvai1Lock</lockId>
+			<restrictionTheme>Unrestricted</restrictionTheme>
+		</tournament>
+		<tournament>
+			<sortOrder>2</sortOrder>
+			<lockId>pvai2Lock</lockId>
+			<restrictionTheme>Mutant Mania</restrictionTheme>
+			<whiteListHeroTags>mutant,deadpool</whiteListHeroTags>
+		</tournament>
+		<tournament>
+			<sortOrder>3</sortOrder>
+			<classWhitelist>blaster</classWhitelist>
+			<lockId>pvai3Lock</lockId>
+			<restrictionTheme>Blaster Bonanza</restrictionTheme>
+		</tournament>
+		<tournament>
+			<sortOrder>4</sortOrder>
+			<classWhitelist>infiltrator</classWhitelist>
+			<lockId>pvai4Lock</lockId>
+			<restrictionTheme>Infiltrator Infestation</restrictionTheme>
+		</tournament>
+		<tournament>
+			<sortOrder>5</sortOrder>
+			<lockId>pvai5Lock</lockId>
+			<dailyRewardId>pvai5DailyRewards</dailyRewardId>
+			<restrictionTheme>Street Level + Red In The Ledger</restrictionTheme>
+			<whiteListHeroTags>ledger,streetlevel</whiteListHeroTags>
+		</tournament>
+		<tournament>
+			<sortOrder>6</sortOrder>
+			<classWhitelist>bruiser</classWhitelist>
+			<lockId>pvai6Lock</lockId>
+			<dailyRewardId>pvai6DailyRewards</dailyRewardId>
+			<restrictionTheme>Bruiser Brawl</restrictionTheme>
+		</tournament>
+		<tournament>
+			<sortOrder>7</sortOrder>
+			<classWhitelist>tactician</classWhitelist>
+			<lockId>pvai7Lock</lockId>
+			<dailyRewardId>pvai7DailyRewards</dailyRewardId>
+			<restrictionTheme>Tactician Turnout</restrictionTheme>
+		</tournament>
+		<tournament>
+			<sortOrder>8</sortOrder>
+			<classWhitelist>scrapper</classWhitelist>
+			<lockId>pvai8Lock</lockId>
+			<dailyRewardId>pvai8DailyRewards</dailyRewardId>
+			<restrictionTheme>Scrapper Scrap</restrictionTheme>
+			<unlockTaskListIds>unstoppableTaskList</unlockTaskListIds>
+		</tournament>
+		<tournament>
+			<sortOrder>9</sortOrder>
+			<lockId>pvai9Lock</lockId>
+			<restrictionTheme>Flyer Fight</restrictionTheme>
+			<whiteListHeroTags>flyer</whiteListHeroTags>
+			<unlockTaskListIds>shepherdStaffTaskList</unlockTaskListIds>
+		</tournament>
+		<tournament>
+			<sortOrder>10</sortOrder>
+			<lockId>pvai10Lock</lockId>
+			<dailyRewardId>pvai10DailyRewards</dailyRewardId>
+			<restrictionTheme>Unrestricted</restrictionTheme>
+			<unlockTaskListIds>shadowyTaskList</unlockTaskListIds>
+		</tournament>
+		<tournament>
+			<sortOrder>11</sortOrder>
+			<lockId>pvai11Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>12</sortOrder>
+			<lockId>pvai12Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>13</sortOrder>
+			<lockId>pvai13Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>14</sortOrder>
+			<lockId>pvai14Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>15</sortOrder>
+			<lockId>pvai15Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>16</sortOrder>
+			<lockId>pvai16Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>17</sortOrder>
+			<lockId>pvai17Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>18</sortOrder>
+			<lockId>pvai18Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>19</sortOrder>
+			<lockId>pvai19Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>20</sortOrder>
+			<lockId>pvai20Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>21</sortOrder>
+			<lockId>pvai21Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>22</sortOrder>
+			<lockId>pvai22Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>23</sortOrder>
+			<lockId>pvai23Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>24</sortOrder>
+			<lockId>pvai24Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>25</sortOrder>
+			<lockId>pvai25Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>26</sortOrder>
+			<lockId>pvai26Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>27</sortOrder>
+			<lockId>pvai27Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>28</sortOrder>
+			<lockId>pvai28Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>29</sortOrder>
+			<lockId>pvai29Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>30</sortOrder>
+			<lockId>pvai30Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>31</sortOrder>
+			<lockId>pvai31Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>32</sortOrder>
+			<lockId>pvai32Lock</lockId>
+		</tournament>
+		<tournament>
+			<sortOrder>33</sortOrder>
+			<lockId>pvai33Lock</lockId>
+		</tournament>
+	</pvaiTournaments>
+	<designs>
+	<design>Abdouben |Male</design>
+<design>AdamantiumOnly|Male</design>
+<design>Add|Male</design>
+<design>AH|Male</design>
+<design>AL Bulletwave|Male</design>
+<design>Alex Tobet|Male</design>
+<design>Alexander|Male</design>
+<design>AlexsandroLara|Male</design>
+<design>Alkayser|Male</design>
+<design>AlmaCalata|Male</design>
+<design>Alphathrob|Male</design>
+<design>Aludeth|Male</design>
+<design>Ama7su|Male</design>
+<design>Amongus|Male</design>
+<design>Anaeftimie|Female</design>
+<design>Andystyl|Male</design>
+<design>Annihilator|Male</design>
+<design>Anti Septic |Male</design>
+<design>Antzhi|Male</design>
+<design>Apocalypse|Male</design>
+<design>Archer|Male</design>
+<design>Aromboy|Male</design>
+<design>Arraxca|Male</design>
+<design>arrivederci|Male</design>
+<design>Artaois|Male</design>
+<design>Asta |Male</design>
+<design>AsterPinga|Male</design>
+<design>Atlas|Male</design>
+<design>AuronPlay|Male</design>
+<design>Avengers |Male</design>
+<design>BananaPhone|Female</design>
+<design>Bear Bone|Male</design>
+<design>Beezyb12|Male</design>
+<design>Ben Really|Male</design>
+<design>Beray|Male</design>
+<design>BH Darkstar|Male</design>
+<design>Biggy|Male</design>
+<design>Bi-Hank |Male</design>
+<design>BINI|Male</design>
+<design>Birk|Male</design>
+<design>Black Neus|Male</design>
+<design>BlackFenrir|Male</design>
+<design>BlackMax|Male</design>
+<design>Blues|Female</design>
+<design>Bobbypreet|Male</design>
+<design>BOOM|Male</design>
+<design>Borg|Male</design>
+<design>Boss|Male</design>
+<design>Breadfruit|Male</design>
+<design>Bridgetterocks|Male</design>
+<design>Bruce Waume |Male</design>
+<design>Bucho|Male</design>
+<design>bugjp2|Male</design>
+<design>Bugrahan|Male</design>
+<design>Butisit0|Male</design>
+<design>Carter|Male</design>
+<design>Chavez|Male</design>
+<design>Chelle|Female</design>
+<design>ChuckieJ|Male</design>
+<design>Cleidson|Male</design>
+<design>Clementine|Female</design>
+<design>CodeNameX|Male</design>
+<design>Cold Shadow|Male</design>
+<design>CrazyMiguel|Male</design>
+<design>Cube|Female</design>
+<design>Daarick28|Male</design>
+<design>Dakki Chilli|Male</design>
+<design>DanHero48|Male</design>
+<design>Daniel McGrown|Male</design>
+<design>Dashwood|Female</design>
+<design>Dave|Male</design>
+<design>DDCD|Male</design>
+<design>Deea|Female</design>
+<design>Denton|Male</design>
+<design>DestinyGrimm|Female</design>
+<design>DEV Java|Male</design>
+<design>Deyson|Male</design>
+<design>DiabeticKirby|Male</design>
+<design>Dinzbag|Male</design>
+<design>DIO|Male</design>
+<design>DJMuRo|Male</design>
+<design>Donald the Punk|Male</design>
+<design>DoZeRoImpiedoso|Male</design>
+<design>Dozzy9|Male</design>
+<design>Dr Nemeys|Male</design>
+<design>DrkLntrn|Male</design>
+<design>Dshaw|Male</design>
+<design>Dubs|Male</design>
+<design>Duende verde |Male</design>
+<design>Eagle|Male</design>
+<design>Elacker567|Male</design>
+<design>Elakcer567|Male</design>
+<design>ElGlogloking|Male</design>
+<design>EliasSkill|Male</design>
+<design>ElQuispe2020|Male</design>
+<design>ElZeein|Male</design>
+<design>Ericho Dane|Male</design>
+<design>Erocdrah|Male</design>
+<design>EternalDarkness|Male</design>
+<design>Evermore|Female</design>
+<design>Excelsior|Female</design>
+<design>FatGirlSlim|Female</design>
+<design>Faye|Female</design>
+<design>Figueirense|Male</design>
+<design>FireLuk29|Male</design>
+<design>Folklore|Male</design>
+<design>Fowler|Male</design>
+<design>Furious Senpai|Male</design>
+<design>FuryBond|Male</design>
+<design>Gaburo|Male</design>
+<design>GAWDIHATEPVP|Male</design>
+<design>GeoMcc|Male</design>
+<design>GenghisKen|Male</design>
+<design>Gerutzu|Male</design>
+<design>Gideon Bargas|Male</design>
+<design>GoldenWeed|Male</design>
+<design>Goldummy|Male</design>
+<design>Goofytroll|Female</design>
+<design>Graph.T|Male</design>
+<design>Grisson|Male</design>
+<design>Guei|Male</design>
+<design>GuilaTron|Male</design>
+<design>Guinn|Male</design>
+<design>Harley|Female</design>
+<design>Hawk|Male</design>
+<design>Hepatocyte|Male</design>
+<design>HeroicAct|Male</design>
+<design>Hibs|Female</design>
+<design>Horseman11|Male</design>
+<design>Ice Spice|Female</design>
+<design>Icesicle|Male</design>
+<design>Igazen|Male</design>
+<design>Igor|Male</design>
+<design>Incubus|Male</design>
+<design>inthefire|Male</design>
+<design>Jace Lightbourne|Male</design>
+<design>JadeCombat|Female</design>
+<design>James P.|Male</design>
+<design>James Roger|Male</design>
+<design>Jason K.|Male</design>
+<design>Jazador|Male</design>
+<design>Jedi|Male</design>
+<design>jeeravan|Male</design>
+<design>Jenariah|Male</design>
+<design>JJJ|Male</design>
+<design>Johan|Male</design>
+<design>Johann BOI|Male</design>
+<design>John Wick|Male</design>
+<design>JohnPraduitorul|Male</design>
+<design>JohnVilca|Male</design>
+<design>jojo|Male</design>
+<design>JoJo Toddynho|Female</design>
+<design>Jolanda|Female</design>
+<design>Jon Vulc|Male</design>
+<design>Jooaooozinho|Male</design>
+<design>Joshua|Male</design>
+<design>JotinhaShow|Male</design>
+<design>JuanCucknizo399|Male</design>
+<design>JuannBJ |Male</design>
+<design>Juniper|Female</design>
+<design>KaiT0|Male</design>
+<design>Kamper|Male</design>
+<design>Kelvinkhr|Male</design>
+<design>Kelly|Female</design>
+<design>Khalilov|Male</design>
+<design>Khoi|Male</design>
+<design>KILIAN|Male</design>
+<design>KillKal|Male</design>
+<design>KingScyther|Male</design>
+<design>Kobzord|Male</design>
+<design>Kurt|Male</design>
+<design>Kyltern Saar|Male</design>
+<design>Lady HaHa|Female</design>
+<design>lakysaa|Male</design>
+<design>Lanif|Male</design>
+<design>Latauro|Male</design>
+<design>leo|Male</design>
+<design>Letsio|Male</design>
+<design>Lily|Female</design>
+<design>LivingHero|Male</design>
+<design>Lonely Angel|Male</design>
+<design>Lookie|Female</design>
+<design>LordYore|Male</design>
+<design>Luke|Male</design>
+<design>Lyclops|Male</design>
+<design>Maast|Male</design>
+<design>MackkeZ|Male</design>
+<design>Mad Ari|Male</design>
+<design>MaggotBro|Male</design>
+<design>Makanakii|Male</design>
+<design>ManodelBug|Male</design>
+<design>Marlon|Male</design>
+<design>MartinLegenda|Male</design>
+<design>Mastercardian|Male</design>
+<design>Mastro |Male</design>
+<design>Mauro Hydra|Male</design>
+<design>Mavincenzi|Male</design>
+<design>MAXIXXIV|Male</design>
+<design>maya|Female</design>
+<design>Maya359|Male</design>
+<design>Maykonha|Male</design>
+<design>MecDeath|Male</design>
+<design>Merkator|Male</design>
+<design>Metacron|Male</design>
+<design>Mia|Female</design>
+<design>MIKEX23|Male</design>
+<design>Mikoto|Male</design>
+<design>MileenaWINS|Female</design>
+<design>Mirkan|Male</design>
+<design>Missesserra |Female</design>
+<design>MissLove86|Female</design>
+<design>Miyasake|Male</design>
+<design>molinari|Male</design>
+<design>Monz|Male</design>
+<design>MorrisonBob|Male</design>
+<design>Mortal Sonya|Female</design>
+<design>Murbasaurus|Male</design>
+<design>NagyBartos|Male</design>
+<design>Nametag|Male</design>
+<design>NapalmDawn|Male</design>
+<design>Narad|Male</design>
+<design>Nico|Male</design>
+<design>NicolaeUreche|Male</design>
+<design>Nilton Cabral|Male</design>
+<design>NOIRE|Male</design>
+<design>Noob OutBot|Male</design>
+<design>Nova Cidade|Female</design>
+<design>o cabuloso99|Male</design>
+<design>of Chaos|Male</design>
+<design>of Hydra|Female</design>
+<design>Om3g4Pr1m3|Male</design>
+<design>OMeGa_Atr0p0s|Female</design>
+<design>Onslag|Male</design>
+<design>Orange|Female</design>
+<design>Oresths|Male</design>
+<design>Orin253|Male</design>
+<design>OsamabonJovi|Male</design>
+<design>Ovhek|Male</design>
+<design>PaoSaulo|Male</design>
+<design>Pashalik|Male</design>
+<design>PayasitaZing|Female</design>
+<design>Penaldo|Male</design>
+<design>Penelope|Female</design>
+<design>Phoenix|Male</design>
+<design>Piccolo D Maio|Male</design>
+<design>Pirata|Male</design>
+<design>PitBitoca|Male</design>
+<design>POSEIDON|Male</design>
+<design>Potatoboi|Male</design>
+<design>PureTalentCR |Male</design>
+<design>Quinn|Female</design>
+<design>RainbowPanda|Male</design>
+<design>Radioactive|Male</design>
+<design>Rasta|Male</design>
+<design>Redips Reverse|Male</design>
+<design>ReitbusYT|Male</design>
+<design>Remleb|Male</design>
+<design>ressa04|Male</design>
+<design>Rina|Female</design>
+<design>Robson Luís |Male</design>
+<design>Rona|Female</design>
+<design>Sakhyo|Male</design>
+<design>salman|Male</design>
+<design>Samus Prime|Female</design>
+<design>Sarah Shivah|Female</design>
+<design>SASIJONN|Male</design>
+<design>Seandruwu|Male</design>
+<design>SEMCHAKRA10|Male</design>
+<design>Senju|Male</design>
+<design>Septarasu|Male</design>
+<design>Shaftdaddy|Male</design>
+<design>Shark|Male</design>
+<design>ShortyMac|Male</design>
+<design>SHREDDER|Male</design>
+<design>SirISian|Male</design>
+<design>SKYMOON|Male</design>
+<design>SmankyR|Male</design>
+<design>Snake|Male</design>
+<design>Snoww|Male</design>
+<design>somethink|Male</design>
+<design>SReynoso|Male</design>
+<design>sry4troll|Male</design>
+<design>Starker|Male</design>
+<design>Starling|Female</design>
+<design>StewardV|Male</design>
+<design>Stewartql|Male</design>
+<design>Sunfaiz |Male</design>
+<design>Svenjard|Male</design>
+<design>Syrenead Sie|Female</design>
+<design>TAMMA|Male</design>
+<design>Tequila27|Male</design>
+<design>Thamus|Male</design>
+<design>TheDonato|Male</design>
+<design>Theodkroy|Female</design>
+<design>Tiago Silva|Male</design>
+<design>Tris|Male</design>
+<design>Tristan|Male</design>
+<design>Truesdale|Male</design>
+<design>TuChalon69|Male</design>
+<design>Unknown|Male</design>
+<design>Valion|Male</design>
+<design>Vanguard3000|Male</design>
+<design>Vasheek|Female</design>
+<design>VeBayuINA|Female</design>
+<design>VICTOR|Male</design>
+<design>VINOD|Male</design>
+<design>Vio|Male</design>
+<design>vitordsx|Male</design>
+<design>VladTips|Male</design>
+<design>Volta pra mim Carol|Male</design>
+<design>Warbeard|Male</design>
+<design>Wildfyre|Male</design>
+<design>Wildrider|Male</design>
+<design>Wood Kogos|Male</design>
+<design>Woongdeongie|Male</design>
+<design>X|Male</design>
+<design>Xapota molhada|Female</design>
+<design>Xaraine|Male</design>
+<design>XCloud|Male</design>
+<design>Xine|Male</design>
+<design>Xupetera Master|Female</design>
+<design>YoloTrool|Male</design>
+<design>YORU|Female</design>
+<design>Yuya Kawey|Female</design>
+<design>Zadryan|Male</design>
+<design>Zero|Male</design>
+<design>ZhinRyu|Male</design>
+<design>Ziggy|Male</design>
+<design>Zqwerty|Female</design>
+	</designs>
+</data>

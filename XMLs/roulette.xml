@@ -1,0 +1,312 @@
+<roulette>
+<itemGroups>
+<itemGroup>
+<id>g1</id>
+<desc>Supplies 1</desc>
+<minLevels>5</minLevels>
+<qty>5,10,20</qty>
+<items>
+<item>
+<id>33e95dd0-c9f4-11e0-b0c4-000c29e2bf43</id>
+</item>
+<item>
+<id>359427a0-c9f4-11e0-b0c4-000c29e2bf43</id>
+</item>
+<item>
+<id>8ca2b9b0-cab9-11e0-b0c4-000c29e2bf43</id>
+</item>
+<item>
+<id>8d1614f0-cab9-11e0-b0c4-000c29e2bf43</id>
+</item>
+<item>
+<id>33a772d0-c9f4-11e0-b0c4-000c29e2bf43</id>
+</item>
+<item>
+<id>3425a380-c9f4-11e0-b0c4-000c29e2bf43</id>
+</item>
+<item>
+<id>343c5fd0-c9f4-11e0-b0c4-000c29e2bf43</id>
+</item>
+<item>
+<id>34801f90-c9f4-11e0-b0c4-000c29e2bf43</id>
+</item>
+<item>
+<id>34d51d60-c9f4-11e0-b0c4-000c29e2bf43</id>
+</item>
+<item>
+<id>d27784f0-d500-11e1-9f83-0025906a2be6</id>
+</item>
+</items>
+</itemGroup>
+<itemGroup>
+<id>g2</id>
+<desc>Gold</desc>
+<minLevels>1</minLevels>
+<qty>5,5,10,10,10,20,20,25,30</qty>
+<items>
+<item>
+<id>f7b5f040-7c19-11e4-b60d-065676001937</id>
+</item>
+</items>
+</itemGroup>
+<itemGroup>
+<id>g3</id>
+<desc>Shield 1</desc>
+<minLevels>1</minLevels>
+<qty>10,20,50</qty>
+<items>
+<item>
+<id>5b4a7d5b-6c7c-11e0-a39d-000c29c9984d</id>
+</item>
+</items>
+</itemGroup>
+<itemGroup>
+<id>g4</id>
+<desc>Silver</desc>
+<minLevels>1</minLevels>
+<qty>2500,5000,10000</qty>
+<items>
+<item>
+<id>f7b13550-7c19-11e4-b60d-065676001937</id>
+</item>
+</items>
+</itemGroup>
+<itemGroup>
+<id>g5</id>
+<desc>Shield 2</desc>
+<minLevels>1</minLevels>
+<qty>10,20,50</qty>
+<items>
+<item>
+<id>5b4a7d5b-6c7c-11e0-a39d-000c29c9984d</id>
+</item>
+</items>
+</itemGroup>
+<itemGroup>
+<id>g6</id>
+<desc>Command</desc>
+<minLevels>1</minLevels>
+<qty>10,10,10,10,15,15,15,15,20,20,20,20,30,30,30,50</qty>
+<items>
+<item>
+<id>79af4046-6c7c-11e0-a39d-000c29c9984d</id>
+</item>
+</items>
+</itemGroup>
+<itemGroup>
+<id>g7</id>
+<desc>Unstable Iso-8</desc>
+<minLevels>1</minLevels>
+<qty>20,20,30,50,50,75,100</qty>
+<items>
+<item>
+<id>1f7d87c0-9dfe-11e1-8b7e-000c2941c9ad</id>
+</item>
+</items>
+</itemGroup>
+<itemGroup>
+<id>g8</id>
+<desc>Refills</desc>
+<minLevels>1</minLevels>
+<qty>2,5</qty>
+<items>
+<!--
+<item>
+<id>2db71240-cff0-11e3-9030-0025906a2be6</id>
+</item>
+<item>
+<id>2dbc9080-cff0-11e3-9030-0025906a2be6</id>
+</item>
+-->
+<item>
+<id>4e953c10-3814-11e1-b2df-000c295d00fe</id>
+</item>
+<item>
+<id>b58a4176-9060-11e0-836c-000c295e424d</id>
+</item>
+<item>
+<id>b58dc3ac-9060-11e0-836c-000c295e424d</id>
+</item>
+<item>
+<id>bd2c0150-e471-11e0-98e9-000c29e2bf43</id>
+</item>
+<item>
+<id>bd3a3220-e471-11e0-98e9-000c29e2bf43</id>
+</item>
+<item>
+<id>bd48ff30-e471-11e0-98e9-000c29e2bf43</id>
+</item>
+<item>
+<id>bd577e20-e471-11e0-98e9-000c29e2bf43</id>
+</item>
+</items>
+</itemGroup>
+<itemGroup>
+<id>g9</id>
+<desc>Isos</desc>
+<minLevels>1</minLevels>
+<qty>1</qty>
+<items>
+<item>
+<id>94c7b250-8b86-11e2-b946-0025906a2be6</id>
+</item>
+<item>
+<id>92ec62a0-8b86-11e2-b946-0025906a2be6</id>
+</item>
+<item>
+<id>93ad8fc0-8b86-11e2-b946-0025906a2be6</id>
+</item>
+<item>
+<id>92f9f730-8b86-11e2-b946-0025906a2be6</id>
+</item>
+<item>
+<id>944dee70-8b86-11e2-b946-0025906a2be6</id>
+</item>
+<item>
+<id>94336190-8b86-11e2-b946-0025906a2be6</id>
+</item>
+<item>
+<id>93fe47d0-8b86-11e2-b946-0025906a2be6</id>
+</item>
+<item>
+<id>929f7b20-8b86-11e2-b946-0025906a2be6</id>
+</item>
+<item>
+<id>92d38370-8b86-11e2-b946-0025906a2be6</id>
+</item>
+<item>
+<id>92c8ae00-8b86-11e2-b946-0025906a2be6</id>
+</item>
+<item>
+<id>944059e0-8b86-11e2-b946-0025906a2be6</id>
+</item>
+<item>
+<id>9427a1c0-8b86-11e2-b946-0025906a2be6</id>
+</item>
+<item>
+<id>93ef0590-8b86-11e2-b946-0025906a2be6</id>
+</item>
+</items>
+</itemGroup>
+</itemGroups>
+<seasonalGroups>
+	<itemGroup>
+		<id>2</id>
+		<desc>Valentine's Day</desc>
+		<minLevels>1</minLevels>
+		<qty>1,2,5,10</qty>
+		<items>
+			<item>
+				<id>4145fdf0-7630-11e2-bf6e-0025906a2be6</id>
+			</item>
+			<item>
+				<id>41403190-7630-11e2-bf6e-0025906a2be6</id>
+			</item>
+			<item>
+				<id>414ba340-7630-11e2-bf6e-0025906a2be6</id>
+			</item>
+			<item>
+				<id>4151bdc0-7630-11e2-bf6e-0025906a2be6</id>
+			</item>
+			<item>
+				<id>e8dd0330-8eb5-11e3-b1c0-0025906a2be6</id>
+			</item>
+			<item>
+				<id>e8e874e0-8eb5-11e3-b1c0-0025906a2be6</id>
+			</item>
+			<item>
+				<id>e8f12770-8eb5-11e3-b1c0-0025906a2be6</id>
+			</item>
+			<item>
+				<id>e8e20c40-8eb5-11e3-b1c0-0025906a2be6</id>
+			</item>
+		</items>
+	</itemGroup>
+	<itemGroup>
+		<id>3</id>
+		<desc>St. Patrick's Day</desc>
+		<minLevels>1</minLevels>
+		<qty>1,2,5,10</qty>
+		<items>
+			<item>
+				<id>25c23f40-8b83-11e2-b530-0025906a2be6</id>
+			</item>
+		</items>
+	</itemGroup>
+	<itemGroup>
+		<id>4</id>
+		<desc>Easter</desc>
+		<minLevels>1</minLevels>
+		<qty>1,2,5,10</qty>
+		<items>
+			<item>
+				<id>6a729060-9671-11e2-a6bf-0025906a2be6</id>
+			</item>
+			<item>
+				<id>6a78f900-9671-11e2-a6bf-0025906a2be6</id>
+			</item>
+			<item>
+				<id>6a7e9e50-9671-11e2-a6bf-0025906a2be6</id>
+			</item>
+		</items>
+	</itemGroup>
+	<itemGroup>
+		<id>10</id>
+		<desc>Halloween</desc>
+		<minLevels>1</minLevels>
+		<qty>1,2,5,10</qty>
+		<items>
+			<item>
+				<id>71254c40-5bdc-11e4-b3f9-065676001937</id>
+			</item>
+			<item>
+				<id>37964df0-245a-11e2-8848-0025906a2be6</id>
+			</item>
+			<item>
+				<id>379def10-245a-11e2-8848-0025906a2be6</id>
+			</item>
+			<item>
+				<id>37a36d50-245a-11e2-8848-0025906a2be6</id>
+			</item>
+			<item>
+				<id>f0310e30-0db3-11e2-a618-0025906a2be6</id>
+			</item>
+			<item>
+				<id>1f8a9860-3d0e-11e3-a677-0025906a2be6</id>
+			</item>
+			<item>
+				<id>cbfe1630-7858-11e5-87c6-065676001937</id>
+			</item>
+		</items>
+	</itemGroup>
+	<itemGroup>
+		<id>12</id>
+		<desc>Holidays</desc>
+		<minLevels>1</minLevels>
+		<qty>1,2,5,10</qty>
+		<items>
+			<item>
+				<id>65f0b770-4490-11e2-a2ac-0025906a2be6</id>
+			</item>
+			<item>
+				<id>65ff8480-4490-11e2-a2ac-0025906a2be6</id>
+			</item>
+			<item>
+				<id>65f96a00-4490-11e2-a2ac-0025906a2be6</id>
+			</item>
+			<item>
+				<id>660c55c0-4490-11e2-a2ac-0025906a2be6</id>
+			</item>
+			<item>
+				<id>66061430-4490-11e2-a2ac-0025906a2be6</id>
+			</item>
+			<item>
+				<id>4d44cee0-a442-11e5-8f44-065676001937</id>
+			</item>
+			<item>
+				<id>4d4d3350-a442-11e5-8f44-065676001937</id>
+			</item>
+		</items>
+	</itemGroup>
+</seasonalGroups>
+</roulette>

@@ -1,0 +1,4369 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+	<feedEntryGroups>
+		<feedEntryGroup>
+			<id>prologue_complete_feed</id>
+			<name>prologue_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>prologue_complete_feed_01</id>
+					<author>{AGENT_NAME}</author>
+					<profilePic>{AGENT_ICON}</profilePic>
+					<username>@theagent</username>
+					<text>Last day of training at the new job. What could go wrong?</text>
+				</entry>
+				<entry>
+					<id>prologue_complete_feed_02</id>
+					<author>Turk Barrett</author>
+					<profilePic>a/fs/FeedTurkBarrett.png</profilePic>
+					<username>@Tbarrett1</username>
+					<text>what the hell was that?! I was on the phone with a lucrative business opportunity when my phone went dead. Whoa…now what is this…</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s0c0m0_complete_feed</id>
+			<name>s0c0m0_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s0c0m0_complete_feed_01</id>
+					<author>{AGENT_NAME}</author>
+					<profilePic>{AGENT_ICON}</profilePic>
+					<username>@theagent</username>
+					<text>Note to self: NEVER EVER ASK WHAT COULD GO WRONG</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c1m1_start_feed</id>
+			<name>s1c1m1_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c1m1_start_feed_01</id>
+					<author>Daily Bugle</author>
+					<profilePic>a/fs/FeedDailyBugle.png</profilePic>
+					<username>@TheDailyBugle</username>
+					<text>Strange materials being found all over New York after the energy pulse. Multiple government agencies asking the public to stay calm and not to go near said materials.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c1m1_boss_complete_feed</id>
+			<name>s1c1m1_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c1m1_boss_complete_feed_01</id>
+					<author>Hawkeye</author>
+					<profilePic>a/fs/FeedHawkeye.png</profilePic>
+					<username>@BartonsNeverMiss</username>
+					<text>What's that saying? Cut off one head…? They didn't mean that literally, did they?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c1m2_start_feed</id>
+			<name>s1c1m2_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c1m2_start_feed_01</id>
+					<author>Empire State University</author>
+					<profilePic>a/fs/FeedESU.png</profilePic>
+					<username>@ESUOffical</username>
+					<text>ALERT! Students advised to shelter in place. Campus under attack by Whiplash. Please remain in your current location until the all clear is given.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c1m2_deploy_complete_feed</id>
+			<name>s1c1m2_deploy_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c1m2_deploy_complete_feed_01</id>
+					<author>R.A.I.D.</author>
+					<profilePic>a/fs/FeedRAID.png</profilePic>
+					<username>@RAID</username>
+					<text>MISSING: Large, heavy, black aluminum case. If found, please direct message. Cash reward upon confirmation of contents.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c1m2_boss_reveal_feed</id>
+			<name>s1c1m2_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c1m2_boss_reveal_feed_01</id>
+					<author>Empire State University</author>
+					<profilePic>a/fs/FeedESU.png</profilePic>
+					<username>@ESUOffical</username>
+					<text>ALERT! Students advised to shelter in place. Campus under attack by Whiplash. Please remain in your current location until the all clear is given.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c1m2_boss_complete_feed</id>
+			<name>s1c1m2_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c1m2_boss_complete_feed_01</id>
+					<author>Aña Corazón</author>
+					<profilePic>a/fs/FeedArana.png</profilePic>
+					<username>@Araña</username>
+					<text>Whoa! Was that Iron Man? I've never seen him up close like that!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c1m3_start_feed</id>
+			<name>s1c1m3_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c1m3_start_feed_01</id>
+					<author>Black Widow</author>
+					<profilePic>a/fs/FeedBlackWidow.png</profilePic>
+					<username>@THEblackwidow</username>
+					<text>@BartonsNeverMiss it's just a metaphor.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c1m3_boss_reveal_feed</id>
+			<name>s1c1m3_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c1m3_boss_reveal_feed_01</id>
+					<author>WHiH World News</author>
+					<profilePic>a/fs/FeedWHiH.png</profilePic>
+					<username>@WHiH</username>
+					<text>Breaking News: Baron Helmut Zemo spotted in Chinatown. Catch Newsfront with Christine Everhart at 7 for the full story.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c1m4_start_feed</id>
+			<name>s1c1m4_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c1m4_start_feed_01</id>
+					<author>Betty Brant</author>
+					<profilePic>a/fs/FeedBettyBrant.png</profilePic>
+					<username>@BettyBrantDB</username>
+					<text>Mysterious "energy pulse" disrupts communications all over New York. Glowing meteorite-like materials all over the city. Get all your news on my blog What's the Fuss? presented by The Daily Bugle.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c1m4_boss_complete_feed</id>
+			<name>s1c1m4_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c1m4_boss_complete_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIronMan</username>
+					<text>One of these days, I'm going to tear that floating head in a chair apart and see if I can make a new suit out of him.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c1m4_complete_feed</id>
+			<name>s1c1m4_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c1m4_complete_feed_01</id>
+					<author>Hawkeye</author>
+					<profilePic>a/fs/FeedHawkeye.png</profilePic>
+					<username>@BartonsNeverMiss</username>
+					<text>@THEblackwidow Don't tell me how you know that.</text>
+				</entry>
+				<entry>
+					<id>s1c1m4_complete_feed_02</id>
+					<author>Loki</author>
+					<profilePic>a/fs/FeedLoki.png</profilePic>
+					<username>@GodofMischief</username>
+					<text>What shall we do today?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c1m5_boss_reveal_feed</id>
+			<name>s1c1m5_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c1m5_boss_reveal_feed_01</id>
+					<author>Loki</author>
+					<profilePic>a/fs/FeedLoki.png</profilePic>
+					<username>@GodofMischief</username>
+					<text>You all crave the subjugation I can offer you, why do you resist? Iso-8 will lead me to the throne, and then, I conquer all those standing in my way.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c1m5_boss_complete_feed</id>
+			<name>s1c1m5_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c1m5_boss_complete_feed_01</id>
+					<author>Thor</author>
+					<profilePic>a/fs/FeedThor.png</profilePic>
+					<username>@StrongestAvenger</username>
+					<text>I apologize on behalf of all Asgardians for the actions of a few. You see, Loki is adopted…</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c1m5_complete_feed</id>
+			<name>s1c1m5_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c1m5_complete_feed_01</id>
+					<author>Happy Hogan</author>
+					<profilePic>a/fs/FeedHappyHogan.png</profilePic>
+					<username>@thatguyhappy</username>
+					<text>Weird weather today. Frigid cold to an all out thunderstorm. Anyone know what's going on?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c1m6_mb2_reveal_feed</id>
+			<name>s1c1m6_mb2_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c1m6_mb2_reveal_feed_01</id>
+					<author>Scientist Supreme</author>
+					<profilePic>a/fs/FeedScientistSupreme.png</profilePic>
+					<username>@SciSupofAIM</username>
+					<text>A.I.M. is currently running medical trials. Please reach out to us at the link below if you're interested. You will be paid handsomely for your participation. http://AIMopportunities.com/medicaltrials</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c1m6_boss_complete_feed</id>
+			<name>s1c1m6_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c1m6_boss_complete_feed_01</id>
+					<author>Dr. Bruce Banner</author>
+					<profilePic>a/fs/FeedBruceBanner.png</profilePic>
+					<username>@MrGreen</username>
+					<text>Anyone have an aspirin? Or twelve?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c1m6_complete_feed</id>
+			<name>s1c1m6_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c1m6_complete_feed_01</id>
+					<author>NY Public Library</author>
+					<profilePic>a/fs/FeedNYPL.png</profilePic>
+					<username>@NYPublicLibrary</username>
+					<text>The library is now closed for repairs. Late fees WILL NOT BE WAIVED!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c2m1_deploy1_complete_feed</id>
+			<name>s1c2m1_deploy1_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c2m1_deploy1_complete_feed_01</id>
+					<author>Kamala Khan</author>
+					<profilePic>a/fs/FeedSlothBaby.png</profilePic>
+					<username>@SlothBaby</username>
+					<text>Was in Little Italy today with Bruno and Nakia and guess who we saw. Ben Grimm, aka The Thing! So cool!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c2m1_mb_complete_feed</id>
+			<name>s1c2m1_mb_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c2m1_mb_complete_feed_01</id>
+					<author>She-Hulk</author>
+					<profilePic>a/fs/FeedSheHulk.png</profilePic>
+					<username>@JenWaltersESQ</username>
+					<text>Anyone know the best way to get sand out of spandex?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c2m1_complete_feed</id>
+			<name>s1c2m1_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c2m1_complete_feed_01</id>
+					<author>Spider-Man</author>
+					<profilePic>a/fs/FeedSpiderMan.png</profilePic>
+					<username>@FriendlyNeighborhoodSpider</username>
+					<text>Word has it Vulture is ready to fly the coop. Tag me in @SHIELD!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c2m2_boss_reveal_feed</id>
+			<name>s1c2m2_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c2m2_boss_reveal_feed_01</id>
+					<author>Bellevue Hospital</author>
+					<profilePic>a/fs/FeedTBH.png</profilePic>
+					<username>@BellevueHosp</username>
+					<text>Bellevue ER is currently closed. In other news, does anyone know a good animal control company?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c2m2_boss_complete_feed</id>
+			<name>s1c2m2_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c2m2_boss_complete_feed_01</id>
+					<author>J. Jonah Jameson</author>
+					<profilePic>a/fs/FeedJJJ.png</profilePic>
+					<username>@JJJ</username>
+					<text>BREAKING: Spider-Man swinging around, terrorizing civilians. $1,000 to whoever gets me the identity of Spider-Man!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c2m3_mindless_one_reveal_feed</id>
+			<name>s1c2m3_mindless_one_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c2m3_mindless_one_reveal_feed_01</id>
+					<author>Claire Temple</author>
+					<profilePic>a/fs/FeedClaireTemple.png</profilePic>
+					<username>@OnTheNightShift</username>
+					<text>You wouldn't believe what I saw on my break from work tonight: gigantic, walking worms! Code Red @StephenStrangeMD! #midnightcoffeerun</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c2m3_deploy3_complete_feed</id>
+			<name>s1c2m3_deploy3_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c2m3_deploy3_complete_feed_01</id>
+					<author>Turk Barrett</author>
+					<profilePic>a/fs/FeedTurkBarrett.png</profilePic>
+					<username>@Tbarrett1</username>
+					<text>just saw a shield van pull up and take some wack fortuneteller out of her shop. That fury cat must be getting desperate</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c2m3_epic_complete_feed</id>
+			<name>s1c2m3_epic_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c2m3_epic_complete_feed_01</id>
+					<author>Foggy Nelson</author>
+					<profilePic>a/fs/FeedFoggyNelson.png</profilePic>
+					<username>@TheFoggyNelsonEsquire</username>
+					<text>I thought Elektra was dead?!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c2m3_complete_feed</id>
+			<name>s1c2m3_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c2m3_complete_feed_01</id>
+					<author>Office of Damage Control</author>
+					<profilePic>a/fs/FeedDamageControl.png</profilePic>
+					<username>@ODC</username>
+					<text>ALERT: Damage Control will be in the Hell's Kitchen neighborhood of New York tonight. Please stay in the safety of your homes.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c2m4_start_feed</id>
+			<name>s1c2m4_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c2m4_start_feed_01</id>
+					<author>Jessica Jones</author>
+					<profilePic>a/fs/FeedAliasInvestigations.png</profilePic>
+					<username>@AliasInvestigations</username>
+					<text>@OnTheNightShift So, just another night in New York?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c2m4_boss_complete_feed</id>
+			<name>s1c2m4_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c2m4_boss_complete_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIronMan</username>
+					<text>@StephenStrangeMD Do you teach classes on how to open those portals? Asking for a friend.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c2m4_complete_feed</id>
+			<name>s1c2m4_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c2m4_complete_feed_01</id>
+					<author>Office of Damage Control</author>
+					<profilePic>a/fs/FeedDamageControl.png</profilePic>
+					<username>@ODC</username>
+					<text>UPDATE: We will also be in the area of Pier 94.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c2m5_start_feed</id>
+			<name>s1c2m5_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c2m5_start_feed_01</id>
+					<author>Doctor Strange</author>
+					<profilePic>a/fs/FeedDrStrange.png</profilePic>
+					<username>@StephenStrangeMD</username>
+					<text>@IAmIronMan Little busy right now, Stark.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c2m5_complete_feed</id>
+			<name>s1c2m5_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c2m5_complete_feed_01</id>
+					<author>Office of Damage Control</author>
+					<profilePic>a/fs/FeedDamageControl.png</profilePic>
+					<username>@ODC</username>
+					<text>UPDATE: And now Yorkville. You know what? No matter where you live, just stay in your homes. It's crazy out here.</text>
+				</entry>
+				<entry>
+					<id>s1c2m5_complete_feed_02</id>
+					<author>Betty Brant</author>
+					<profilePic>a/fs/FeedBettyBrant.png</profilePic>
+					<username>@BettyBrantDB</username>
+					<text>With The Brotherhood of Mutants descending upon Yorkville, we take a look at what authorities are calling "Iso-8" and what it means for our safety. New Blog post on What's the Fuss? presented by The Daily Bugle.</text>
+				</entry>
+				<entry>
+					<id>s1c2m5_complete_feed_03</id>
+					<author>The Great Nation of Latveria</author>
+					<profilePic>a/fs/FeedLatveria.png</profilePic>
+					<username>@LatverianEmbassy</username>
+					<text>A number of Servo-Guards have been stolen from Embassy grounds and we intend to work with the proper authorities to find and punish the responsible party or parties</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c2m6_deploy3_reveal_feed</id>
+			<name>s1c2m6_deploy3_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c2m6_deploy3_reveal_feed_01</id>
+					<author>Colonel James Rhodes</author>
+					<profilePic>a/fs/FeedWarMachine.png</profilePic>
+					<username>@WARMACHINEROX</username>
+					<text>@SHIELD Need some help?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c2m6_start_feed</id>
+			<name>s1c2m6_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c2m6_start_feed_01</id>
+					<author>Pepper Potts</author>
+					<profilePic>a/fs/FeedPepperPotts.png</profilePic>
+					<username>@StarkAndPepper</username>
+					<text>@LatverianEmbassy I think I found your "guards"</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c2m6_boss_complete_feed</id>
+			<name>s1c2m6_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c2m6_boss_complete_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIr0nMan</username>
+					<text>SEND ME MONEY AND I WILL DOOBLE IT AND SENT IT BACK 2 U! paypalID: IronMan42xyz</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c2m6_complete_feed</id>
+			<name>s1c2m6_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c2m6_complete_feed_01</id>
+					<author>WHiH World News</author>
+					<profilePic>a/fs/FeedWHiH.png</profilePic>
+					<username>@WHiH</username>
+					<text>Catch up on all the news of the day, with a full timeline of events since the Pulse incident, on Newsfront with Christine Everhart at 7.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c3m1_start_feed</id>
+			<name>s1c3m1_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c3m1_start_feed_01</id>
+					<author>Pepper Potts</author>
+					<profilePic>a/fs/FeedPepperPotts.png</profilePic>
+					<username>@StarkAndPepper</username>
+					<text>@LatverianEmbassy seriously, how many of your guards went missing?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c3m1_mb_reveal_feed</id>
+			<name>s1c3m1_mb_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c3m1_mb_reveal_feed_01</id>
+					<author>Luke Cage</author>
+					<profilePic>a/fs/FeedLukeCage.png</profilePic>
+					<username>@PowerMan</username>
+					<text>Anyone want to join me for a drink?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c3m1_complete_feed</id>
+			<name>s1c3m1_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c3m1_complete_feed_01</id>
+					<author>WNEX Sports</author>
+					<profilePic>a/fs/FeedWNEX.png</profilePic>
+					<username>@WNEXSportsNY</username>
+					<text>And it's a beautiful night for baseball, first pitch in this Subway Series matchup coming up as the Yankees host the Mets on a quiet, uneventful New York night.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c3m2_boss_complete_feed</id>
+			<name>s1c3m2_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c3m2_boss_complete_feed_01</id>
+					<author>The Thing</author>
+					<profilePic>a/fs/FeedThing.png</profilePic>
+					<username>@EverLovinBlueEyed</username>
+					<text>Looks like rock beats water tonight Morrie.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c3m2_deploy3_complete_feed</id>
+			<name>s1c3m2_deploy3_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c3m2_deploy3_complete_feed_01</id>
+					<author>Madame Masque</author>
+					<profilePic>a/fs/FeedMadameMasque.png</profilePic>
+					<username>@MasqueOfRedDeath</username>
+					<text>@ItsHammertime, meet me at the Bar. Have someone I want you to speak with.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c3m2_complete_feed</id>
+			<name>s1c3m2_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c3m2_complete_feed_01</id>
+					<author>WNEX Sports</author>
+					<profilePic>a/fs/FeedWNEX.png</profilePic>
+					<username>@WNEXSportsNY</username>
+					<text>And that will score two as a one out triple gives the Yankees a lead, 2-0, in the third inning.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c3m3_start_feed</id>
+			<name>s1c3m3_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c3m3_start_feed_01</id>
+					<author>Spider-Man</author>
+					<profilePic>a/fs/FeedSpiderMan.png</profilePic>
+					<username>@FriendlyNeighborhoodSpider</username>
+					<text>You know we can all see this, right @MasqueOfRedDeath?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c3m3_boss_reveal_feed</id>
+			<name>s1c3m3_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c3m3_boss_reveal_feed_01</id>
+					<author>Foggy Nelson</author>
+					<profilePic>a/fs/FeedFoggyNelson.png</profilePic>
+					<username>@TheFoggyNelsonEsquire</username>
+					<text>Does anyone find it weird his name is "Fixer"? He's usually blowing stuff up.</text>
+				</entry>
+				<entry>
+					<id>s1c3m3_boss_reveal_feed_02</id>
+					<author>Microchip</author>
+					<profilePic>a/fs/FeedMicrochip.png</profilePic>
+					<username>@alwayswatching</username>
+					<text>What's so important in the UN Building that all these guys have to get in? #tellusthetruth @RisingTide</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c3m3_complete_feed</id>
+			<name>s1c3m3_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c3m3_complete_feed_01</id>
+					<author>WNEX Sports</author>
+					<profilePic>a/fs/FeedWNEX.png</profilePic>
+					<username>@WNEXSportsNY</username>
+					<text>And the Mets take the lead in the 6th with a two run homer, now up 3-2.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c3m4_boss_reveal_feed</id>
+			<name>s1c3m4_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c3m4_boss_reveal_feed_01</id>
+					<author>Peter Parker</author>
+					<profilePic>a/fs/FeedPeterParker.png</profilePic>
+					<username>@TypicalParkerLuck</username>
+					<text>You know how sometimes you can just feel when something bad is going to happen?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c3m4_boss_complete_feed</id>
+			<name>s1c3m4_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c3m4_boss_complete_feed_01</id>
+					<author>Kitty Pryde</author>
+					<profilePic>a/fs/FeedKittyPryde.png</profilePic>
+					<username>@nekochan</username>
+					<text>Gotta love Times Square at night. Not so much when gigantic robots are chasing you though. Good thing it wasn't my first rodeo.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c3m4_complete_feed</id>
+			<name>s1c3m4_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c3m4_complete_feed_01</id>
+					<author>WNEX Sports</author>
+					<profilePic>a/fs/FeedWNEX.png</profilePic>
+					<username>@WNEXSportsNY</username>
+					<text>Long fly ball to end the top of the 9th, Yankees trail the Mets 4-2, with the top of the order coming up.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c3m5_start_feed</id>
+			<name>s1c3m5_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c3m5_start_feed_01</id>
+					<author>WNEX</author>
+					<profilePic>a/fs/FeedWNEX.png</profilePic>
+					<username>@WNEXNewYork</username>
+					<text>Mets-Yankees game called due to appearances by the Green Goblin, Doctor Doom. Full story at 11.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c3m5_complete_feed</id>
+			<name>s1c3m5_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c3m5_complete_feed_01</id>
+					<author>Spider-Man</author>
+					<profilePic>a/fs/FeedSpiderMan.png</profilePic>
+					<username>@FriendlyNeighborhoodSpider</username>
+					<text>At least the Mets beat the Yankees tonight? Although it has to be the first that a game was called on count of a riot…</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c3m6_start_feed</id>
+			<name>s1c3m6_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c3m6_start_feed_01</id>
+					<author>Mask'd</author>
+					<profilePic>a/fs/FeedMaskd.png</profilePic>
+					<username>@Maskd</username>
+					<text>We're New York's newest dating app where anyone, even those from the criminal underworld, can find the love they're looking for. Check us out at your application store!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c3m6_boss_reveal_feed</id>
+			<name>s1c3m6_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c3m6_boss_reveal_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIronMan</username>
+					<text>Why do all the psychopaths give us geniuses a bad name?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c3m6_boss_complete_feed</id>
+			<name>s1c3m6_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c3m6_boss_complete_feed_01</id>
+					<author>Shuri</author>
+					<profilePic>a/fs/FeedShuri.png</profilePic>
+					<username>@PrincessofWakanda</username>
+					<text>RT "@IAmIronMan: Why do all the psychopaths give us geniuses a bad name?" Speak for yourself, white boy</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c4m1_start_feed</id>
+			<name>s1c4m1_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c4m1_start_feed_01</id>
+					<author>Daily Bugle</author>
+					<profilePic>a/fs/FeedDailyBugle.png</profilePic>
+					<username>@TheDailyBugle</username>
+					<text>All updates on the Ryker's Island jailbreak available on DailyBugle.com</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c4m1_boss_complete_feed</id>
+			<name>s1c4m1_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c4m1_boss_complete_feed_01</id>
+					<author>Human Torch</author>
+					<profilePic>a/fs/FeedHumanTorch.png</profilePic>
+					<username>@GreatBallofFire</username>
+					<text>Not sure which of you or @RealManofSteel is uglier, @EverLovinBlueEyed</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c4m2_start_feed</id>
+			<name>s1c4m2_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c4m2_start_feed_01</id>
+					<author>The Thing</author>
+					<profilePic>a/fs/FeedThing.png</profilePic>
+					<username>@EverLovinBlueEyed</username>
+					<text>Watch it @GreatBallofFire! It's always time for clobberin'</text>
+				</entry>
+				<entry>
+					<id>s1c4m2_start_feed_02</id>
+					<author>Invisible Woman</author>
+					<profilePic>a/fs/FeedInvisibleWoman.png</profilePic>
+					<username>@SueStormF4</username>
+					<text>@GreatBallofFire Johnny! Uncalled for! Get to the Helicarrier, now! @MariaHillSHIELD has a job for you</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c4m2_boss_reveal_feed</id>
+			<name>s1c4m2_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c4m2_boss_reveal_feed_01</id>
+					<author>The Great Nation of Latveria</author>
+					<profilePic>a/fs/FeedLatveria.png</profilePic>
+					<username>@LatverianEmbassy</username>
+					<text>We are investigating the reports of Servo-Guards in the area of Columbus Circle. There is no need to continue to call, e-mail, or post @ us.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c4m3_start_feed</id>
+			<name>s1c4m3_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c4m3_start_feed_01</id>
+					<author>Lucky Star Cab Company</author>
+					<profilePic>a/fs/FeedLuckyStar.png</profilePic>
+					<username>@LuckyStar</username>
+					<text>@ODC Can someone help us? One of our locations by the Chrysler Building is flooding!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c4m3_boss_complete_feed</id>
+			<name>s1c4m3_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c4m3_boss_complete_feed_01</id>
+					<author>Vapor</author>
+					<profilePic>a/fs/FeedVapor.png</profilePic>
+					<username>@VaporUFoes</username>
+					<text>Time for me to shine. @SueStormF4, care to dance?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c4m3_complete_feed</id>
+			<name>s1c4m3_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c4m3_complete_feed_01</id>
+					<author>Kamala Khan</author>
+					<profilePic>a/fs/FeedSlothBaby.png</profilePic>
+					<username>@SlothBaby</username>
+					<text>Anyone else think the U-Foes are just wannabes? #Fant4sticRock</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c4m4_start_feed</id>
+			<name>s1c4m4_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c4m4_start_feed_01</id>
+					<author>J. Jonah Jameson</author>
+					<profilePic>a/fs/FeedJJJ.png</profilePic>
+					<username>@JJJ</username>
+					<text>It's obvious to me that the Avengers are keeping something in that building that they don't want anyone to see! Open up the doors and show us what you're hiding!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c4m4_deploy2_complete_feed</id>
+			<name>s1c4m4_deploy2_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c4m4_deploy2_complete_feed_01</id>
+					<author>Turk Barrett</author>
+					<profilePic>a/fs/FeedTurkBarrett.png</profilePic>
+					<username>@Tbarrett1</username>
+					<text>anyone else find it weird the wind kicked up for about twenty minutes?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c4m4_epic_complete_feed</id>
+			<name>s1c4m4_epic_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c4m4_epic_complete_feed_01</id>
+					<author>Hellfire Club</author>
+					<profilePic>a/fs/FeedHellfireClub.png</profilePic>
+					<username>@HellfireClubLondon</username>
+					<text>Interesting…</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c4m4_complete_feed</id>
+			<name>s1c4m4_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c4m4_complete_feed_01</id>
+					<author>WHiH World News</author>
+					<profilePic>a/fs/FeedWHiH.png</profilePic>
+					<username>@WHiH</username>
+					<text>Avenger's Tower under attack, with the group calling themselves the U-Foes leading the charge. Watch Newsfront with Christine Everhart at 7 for the full story.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c4m5_start_feed</id>
+			<name>s1c4m5_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c4m5_start_feed_01</id>
+					<author>Dr. Hank Pym</author>
+					<profilePic>a/fs/FeedHankPym.png</profilePic>
+					<username>@DoctorHankPym</username>
+					<text>I know many of you probably wonder what guys like @IAmIronMan and @MrFantastic talk about when they're working. Most of the time they're bickering over who is smarter.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c4m5_boss_reveal_feed</id>
+			<name>s1c4m5_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c4m5_boss_reveal_feed_01</id>
+					<author>Betty Brant</author>
+					<profilePic>a/fs/FeedBettyBrant.png</profilePic>
+					<username>@BettyBrantDB</username>
+					<text>Criminals from all walks of life appear to be teaming up due to the appearance of Iso-8. What does this mean for us? Nothing good. New Blog post on What's the Fuss? presented by The Daily Bugle.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c4m5_complete_feed</id>
+			<name>s1c4m5_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c4m5_complete_feed_01</id>
+					<author>The Great Nation of Latveria</author>
+					<profilePic>a/fs/FeedLatveria.png</profilePic>
+					<username>@LatverianEmbassy</username>
+					<text>Yes, we know the Servo-Guards are surrounding the Empire State Building. And quite frankly, we don't care anymore. #DoomGonnaDoom</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c4m6_start_feed</id>
+			<name>s1c4m6_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c4m6_start_feed_01</id>
+					<author>The Great Nation of Latveria</author>
+					<profilePic>a/fs/FeedLatveria.png</profilePic>
+					<username>@LatverianEmbassy</username>
+					<text>We apologize for the latest post. The offending party has been disciplined. We are deeply concerned for the safety of this great city, and will do all we can to ensure that our Servo-Guards do not endanger anyone.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c4m6_deploy1_complete_feed</id>
+			<name>s1c4m6_deploy1_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c4m6_deploy1_complete_feed_01</id>
+					<author>Professor Charles Xavier</author>
+					<profilePic>a/fs/FeedProfessorX.png</profilePic>
+					<username>@XavierSchool</username>
+					<text>As always, I ask for peace between mutants and humans alike. I ask everyone to trust S.H.I.E.L.D., as I do, to peacefully defuse the tensions occurring at the Museum of Natural History.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m1_start_feed</id>
+			<name>s1c5m1_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m1_start_feed_01</id>
+					<author>Kamala Khan</author>
+					<profilePic>a/fs/FeedSlothBaby.png</profilePic>
+					<username>@SlothBaby</username>
+					<text>Two days in a row our school field trip to the Museum of Natural History has had to be postponed. Why do the Avengers get all the fun?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m1_deploy2_complete_feed</id>
+			<name>s1c5m1_deploy2_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m1_deploy2_complete_feed_01</id>
+					<author>WNEX Weather</author>
+					<profilePic>a/fs/FeedWNEX.png</profilePic>
+					<username>@WNEXWeatherNY</username>
+					<text>If you're headed in the direction of Central Park West, might want to pack a sweatshirt! #WeirdWeatherWednesday</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m1_boss_reveal_feed</id>
+			<name>s1c5m1_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m1_boss_reveal_feed_01</id>
+					<author>Ned Leeds</author>
+					<profilePic>a/fs/FeedNedLeeds.png</profilePic>
+					<username>@GuyintheChair</username>
+					<text>@TypicalParkerLuck I think the Ren Faire is in town this week, just saw a guy carrying around a big axe around Central Park</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m2_start_feed</id>
+			<name>s1c5m2_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m2_start_feed_01</id>
+					<author>Empire State University</author>
+					<profilePic>a/fs/FeedESU.png</profilePic>
+					<username>@ESUOffical</username>
+					<text>ALERT! Students advised to shelter in place. Campus under attack by A.I.M.. Please remain in your current location until the all clear is given.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m2_deploy2_reveal_feed</id>
+			<name>s1c5m2_deploy2_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m2_deploy2_reveal_feed_01</id>
+					<author>Harry Osborn</author>
+					<profilePic>a/fs/FeedHarryOsborn.png</profilePic>
+					<username>@HarryOsborn1213</username>
+					<text>@ESUOffical Haven't you guys already post this?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m2_boss_reveal_feed</id>
+			<name>s1c5m2_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m2_boss_reveal_feed_01</id>
+					<author>Scientist Supreme</author>
+					<profilePic>a/fs/FeedScientistSupreme.png</profilePic>
+					<username>@SciSupofAIM</username>
+					<text>Now hiring couriers! Must be willing to transport highly sensitive materials! Go to http://AIMopportunities.com/careers</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m3_mb2_reveal_feed</id>
+			<name>s1c5m3_mb2_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m3_mb2_reveal_feed_01</id>
+					<author>Happy Hogan</author>
+					<profilePic>a/fs/FeedHappyHogan.png</profilePic>
+					<username>@thatguyhappy</username>
+					<text>So are the Wrecking Crew some sort of strangely dressed mafia clique that really aren't in the mafia? Sorry, "Maggia"</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m3_deploy4_reveal_feed</id>
+			<name>s1c5m3_deploy4_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m3_deploy4_reveal_feed_01</id>
+					<author>Peter Parker</author>
+					<profilePic>a/fs/FeedPeterParker.png</profilePic>
+					<username>@TypicalParkerLuck</username>
+					<text>@HarryOsborn1213 I didn't know you were on Soapbox! Are there really 1212 other Harry Osborns on here?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m3_epic_reveal_feed</id>
+			<name>s1c5m3_epic_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m3_epic_reveal_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIronMan</username>
+					<text>@StrongestAvenger Why does your brother always pop up at the worst of times?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m3_epic_complete_feed</id>
+			<name>s1c5m3_epic_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m3_epic_complete_feed_01</id>
+					<author>Thor</author>
+					<profilePic>a/fs/FeedThor.png</profilePic>
+					<username>@StrongestAvenger</username>
+					<text>@IAmIronMan Loki has always enjoyed a good scheme. Speaking of scheme, why have you not doubled that sum of gold I had sent to your pal who is to pay you?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m4_start_feed</id>
+			<name>s1c5m4_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m4_start_feed_01</id>
+					<author>WNEX Weather</author>
+					<profilePic>a/fs/FeedWNEX.png</profilePic>
+					<username>@WNEXWeatherNY</username>
+					<text>Strange weather continuing in Midtown, WNEX still investigating these strange occurrences</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m4_deploy3_reveal_feed</id>
+			<name>s1c5m4_deploy3_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m4_deploy3_reveal_feed_01</id>
+					<author>Harry Osborn</author>
+					<profilePic>a/fs/FeedHarryOsborn.png</profilePic>
+					<username>@HarryOsborn1213</username>
+					<text>@TypicalParkerLuck Yeah, figured it was time. It's not going anywhere. Tried to get @HarryOsborn, but it was taken.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m4_boss_reveal_feed</id>
+			<name>s1c5m4_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m4_boss_reveal_feed_01</id>
+					<author>Luis</author>
+					<profilePic>a/fs/FeedLuis.png</profilePic>
+					<username>@ThatGuyFromThatThing</username>
+					<text>One minute I was walking down the street, the next thing I knew, I was in front of St. Patrick's Cathedral with roses and a huge box of chocolates. NYC is weird man.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m5_start_feed</id>
+			<name>s1c5m5_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m5_start_feed_01</id>
+					<author>Loki</author>
+					<profilePic>a/fs/FeedLoki.png</profilePic>
+					<username>@GodofMischief</username>
+					<text>A city of stone, all under my rule! Go my Jotun! Turn New York into my empire!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m5_mb1_reveal_feed</id>
+			<name>s1c5m5_mb1_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m5_mb1_reveal_feed_01</id>
+					<author>WNEX Weather</author>
+					<profilePic>a/fs/FeedWNEX.png</profilePic>
+					<username>@WNEXWeatherNY</username>
+					<text>With the weather issues reaching the Brooklyn Bridge, WNEX has finally uncovered the mystery. Check out WNEX News at 11 for the full story!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m5_deploy2_reveal_feed</id>
+			<name>s1c5m5_deploy2_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m5_deploy2_reveal_feed_01</id>
+					<author>Harriet Osborn</author>
+					<profilePic>a/fs/FeedHarrietOsborn.png</profilePic>
+					<username>@HarryOsborn</username>
+					<text>Stop asking @HarryOsborn1213, I told you I'm not selling it!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m5_deploy4_reveal_feed</id>
+			<name>s1c5m5_deploy4_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m5_deploy4_reveal_feed_01</id>
+					<author>Thor</author>
+					<profilePic>a/fs/FeedThor.png</profilePic>
+					<username>@StrongestAvenger</username>
+					<text>You do know we can see this, right, brother?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m5_boss_reveal_feed</id>
+			<name>s1c5m5_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m5_boss_reveal_feed_01</id>
+					<author>Turk Barrett</author>
+					<profilePic>a/fs/FeedTurkBarrett.png</profilePic>
+					<username>@Tbarrett1</username>
+					<text>@WNEXWeatherNY it was frost giants, not global warming! your just as bad as the @TheDailyBugle</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m5_complete_feed</id>
+			<name>s1c5m5_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m5_complete_feed_01</id>
+					<author>Betty Brant</author>
+					<profilePic>a/fs/FeedBettyBrant.png</profilePic>
+					<username>@BettyBrantDB</username>
+					<text>Frost Giants have been appearing all over New York. Do we need to prepare ourselves for a full scale invasion from Asgard? New Blog post on What's the Fuss? presented by The Daily Bugle.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m6_start_feed</id>
+			<name>s1c5m6_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m6_start_feed_01</id>
+					<author>Colonel James Rhodes</author>
+					<profilePic>a/fs/FeedWarMachine.png</profilePic>
+					<username>@WARMACHINEROX</username>
+					<text>@IAmIronMan When did you start painting your suits green?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m6_mb1_reveal_feed</id>
+			<name>s1c5m6_mb1_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m6_mb1_reveal_feed_01</id>
+					<author>Sam Wilson</author>
+					<profilePic>a/fs/FeedFalcon.png</profilePic>
+					<username>@FalconExo7</username>
+					<text>@WARMACHINEROX I was about to ask Cap the same thing, but he doesn't have Soapbox</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m6_mb2_reveal_feed</id>
+			<name>s1c5m6_mb2_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m6_mb2_reveal_feed_01</id>
+					<author>Kate Bishop</author>
+					<profilePic>a/fs/FeedKateBishop.png</profilePic>
+					<username>@BishopsNeverMiss</username>
+					<text>@WARMACHINEROX @FalconExo7 I was going to ask @BartonsNeverMiss the same thing. BTW, who doesn't have Soapbox?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m6_boss_reveal_feed</id>
+			<name>s1c5m6_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m6_boss_reveal_feed_01</id>
+					<author>Hawkeye</author>
+					<profilePic>a/fs/FeedHawkeye.png</profilePic>
+					<username>@BartonsNeverMiss</username>
+					<text>@WARMACHINEROX @FalconExo7 @BishopsNeverMiss You three do realize that isn't actually us, right?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c5m6_boss_complete_feed</id>
+			<name>s1c5m6_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c5m6_boss_complete_feed_01</id>
+					<author>Sam Wilson</author>
+					<profilePic>a/fs/FeedFalcon.png</profilePic>
+					<username>@FalconExo7</username>
+					<text>@BishopsNeverMiss People born in the 1910s. That's not even the worst of it. He still uses a flip phone</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m1_deploy1_complete_feed</id>
+			<name>s1c6m1_deploy1_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m1_deploy1_complete_feed_01</id>
+					<author>Mask'd</author>
+					<profilePic>a/fs/FeedMaskd.png</profilePic>
+					<username>@Maskd</username>
+					<text>Check out our spotlight profile: Mario! Check Mario out at Maskd.com!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m1_mb1_reveal_feed</id>
+			<name>s1c6m1_mb1_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m1_mb1_reveal_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>@DirectorOfSHIELD I heared bout yer knew policee at s.h.i.e.l.d. y'all hirin cuz i like me sum gunfire! Mes cood bee yer hed ov security!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m1_deploy5_complete_feed</id>
+			<name>s1c6m1_deploy5_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m1_deploy5_complete_feed_01</id>
+					<author>Viper</author>
+					<profilePic>a/fs/FeedViper.png</profilePic>
+					<username>@MadameHydra</username>
+					<text>@THE13thBaronZemo Stop ignoring my calls! We need to talk!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m1_complete_feed</id>
+			<name>s1c6m1_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m1_complete_feed_01</id>
+					<author>Iron Fist</author>
+					<profilePic>a/fs/FeedIronFist.png</profilePic>
+					<username>@KunLunMaster</username>
+					<text>@PowerMan The Maggia, Magic, and Iso-8…you thinking what I'm thinking?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m2_start_feed</id>
+			<name>s1c6m2_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m2_start_feed_01</id>
+					<author>Magneto</author>
+					<profilePic>a/fs/FeedMagneto.png</profilePic>
+					<username>@ForAllMutantkind</username>
+					<text>Iso-8 should not be sequestered and kept hidden! Tell the Mayor it should be for everyone to benefit!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m2_deploy3_reveal_feed</id>
+			<name>s1c6m2_deploy3_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m2_deploy3_reveal_feed_01</id>
+					<author>Senator Robert Kelly</author>
+					<profilePic>a/fs/FeedRobertKelly.png</profilePic>
+					<username>@SenatorKelly</username>
+					<text>These mutants must be held accountable for their actions in Yorkville!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m2_mb1_reveal_feed</id>
+			<name>s1c6m2_mb1_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m2_mb1_reveal_feed_01</id>
+					<author>Luke Cage</author>
+					<profilePic>a/fs/FeedLukeCage.png</profilePic>
+					<username>@PowerMan</username>
+					<text>@KunLunMaster Let's get to work</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m2_boss_complete_feed</id>
+			<name>s1c6m2_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m2_boss_complete_feed_01</id>
+					<author>Cyclops</author>
+					<profilePic>a/fs/FeedCyclops.png</profilePic>
+					<username>@LeaderOfX</username>
+					<text>Your manipulations won't work today @ForAllMutantkind</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m3_start_feed</id>
+			<name>s1c6m3_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m3_start_feed_01</id>
+					<author>Magneto</author>
+					<profilePic>a/fs/FeedMagneto.png</profilePic>
+					<username>@ForAllMutantkind</username>
+					<text>Why do you stand against what you are, @LeaderOfX? Mutants are the superior race and will not be silenced. Continue to be the lap dog of Charles Xavier, while I lead a revolution!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m3_boss_reveal_feed</id>
+			<name>s1c6m3_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m3_boss_reveal_feed_01</id>
+					<author>Foggy Nelson</author>
+					<profilePic>a/fs/FeedFoggyNelson.png</profilePic>
+					<username>@TheFoggyNelsonEsquire</username>
+					<text>Code Red! Get it? Because Crimson…</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m3_boss_complete_feed</id>
+			<name>s1c6m3_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m3_boss_complete_feed_01</id>
+					<author>Jessica Drew</author>
+					<profilePic>a/fs/FeedSpiderWoman.png</profilePic>
+					<username>@SpiderWoman</username>
+					<text>I hate it when they teleport away</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m3_epic_reveal_feed</id>
+			<name>s1c6m3_epic_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m3_epic_reveal_feed_01</id>
+					<author>Jessica Drew</author>
+					<profilePic>a/fs/FeedSpiderWoman.png</profilePic>
+					<username>@SpiderWoman</username>
+					<text>@IAmIronMan Think I figured out who worked on the Dynamo suit…</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m4_start_feed</id>
+			<name>s1c6m4_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m4_start_feed_01</id>
+					<author>New York Police Department</author>
+					<profilePic>a/fs/FeedNYPD.png</profilePic>
+					<username>@NYPD</username>
+					<text>We are sorry to inform you that Times Square is currently being cordoned off to the public due to safety concerns. We apologize for the inconvenience.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m4_mb1_reveal_feed</id>
+			<name>s1c6m4_mb1_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m4_mb1_reveal_feed_01</id>
+					<author>Storm</author>
+					<profilePic>a/fs/FeedStorm.png</profilePic>
+					<username>@WeatherQueen</username>
+					<text>Really @ForAllMutantkind? Sentinels? This is how you lead your "revolution"?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m4_boss_complete_feed</id>
+			<name>s1c6m4_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m4_boss_complete_feed_01</id>
+					<author>Mystique</author>
+					<profilePic>a/fs/FeedMystique.png</profilePic>
+					<username>@WhoAmI</username>
+					<text>Next time @WeatherQueen</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m5_start_feed</id>
+			<name>s1c6m5_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m5_start_feed_01</id>
+					<author>Bullseye</author>
+					<profilePic>a/fs/FeedBullseye.png</profilePic>
+					<username>@idontmiss</username>
+					<text>I sure hope the blind guy is out tonight!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m5_deploy2_reveal_feed</id>
+			<name>s1c6m5_deploy2_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m5_deploy2_reveal_feed_01</id>
+					<author>Magneto</author>
+					<profilePic>a/fs/FeedMagneto.png</profilePic>
+					<username>@ForAllMutantkind</username>
+					<text>I wouldn't expect you to know the first part about leading a revolution @WeatherQueen, only quashing them alongside your husband.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m5_boss_complete_feed</id>
+			<name>s1c6m5_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m5_boss_complete_feed_01</id>
+					<author>Iron Fist</author>
+					<profilePic>a/fs/FeedIronFist.png</profilePic>
+					<username>@KunLunMaster</username>
+					<text>@SpiderWoman Tell me about it. @StephenStrangeMD We could use your help</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m5_complete_feed</id>
+			<name>s1c6m5_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m5_complete_feed_01</id>
+					<author>Betty Brant</author>
+					<profilePic>a/fs/FeedBettyBrant.png</profilePic>
+					<username>@BettyBrantDB</username>
+					<text>Pro-Mutant demonstrations have led to increased violence all over New York. Isolated incidents or something more sinister? New Blog post on What's the Fuss? presented by The Daily Bugle.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m6_mb1_reveal_feed</id>
+			<name>s1c6m6_mb1_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m6_mb1_reveal_feed_01</id>
+					<author>Magneto</author>
+					<profilePic>a/fs/FeedMagneto.png</profilePic>
+					<username>@ForAllMutantkind</username>
+					<text>Do you see now? No place can contain us! Homo Superior will persevere!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m6_mb2_reveal_feed</id>
+			<name>s1c6m6_mb2_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m6_mb2_reveal_feed_01</id>
+					<author>Microchip</author>
+					<profilePic>a/fs/FeedMicrochip.png</profilePic>
+					<username>@alwayswatching</username>
+					<text>I sometimes wonder which is easier: getting into The Raft, or getting out of it. Almost like someone keeps letting people loose and giving them their gear…</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c6m6_complete_feed</id>
+			<name>s1c6m6_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c6m6_complete_feed_01</id>
+					<author>Jean Grey</author>
+					<profilePic>a/fs/FeedPhoenix.png</profilePic>
+					<username>@FireNLifeIncarnate</username>
+					<text>Enough @ForAllMutantkind. This is not how you create change, only fear. We shouldn't be causing fear, but working together</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m1_mb_reveal_feed</id>
+			<name>s1c7m1_mb_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m1_mb_reveal_feed_01</id>
+					<author>Thunderball</author>
+					<profilePic>a/fs/FeedThunderball.png</profilePic>
+					<username>@DrThunderball</username>
+					<text>The doctor is in</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m1_boss_reveal_feed</id>
+			<name>s1c7m1_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m1_boss_reveal_feed_01</id>
+					<author>Moonstone</author>
+					<profilePic>a/fs/FeedMoonstone.png</profilePic>
+					<username>@ksofenmd</username>
+					<text>The doctor is in</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m1_boss_complete_feed</id>
+			<name>s1c7m1_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m1_boss_complete_feed_01</id>
+					<author>Carol Danvers</author>
+					<profilePic>a/fs/FeedCarolDanvers.png</profilePic>
+					<username>@HigherFurtherFaster</username>
+					<text>Be more original @DrThunderball @ksofenmd</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m2_start_feed</id>
+			<name>s1c7m2_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m2_start_feed_01</id>
+					<author>WHiH World News</author>
+					<profilePic>a/fs/FeedWHiH.png</profilePic>
+					<username>@WHiH</username>
+					<text>Sentinels have been spotted marching toward the Museum of Natural History. Catch Newsfront with Christine Everhart at 7 for the full story.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m2_boss_reveal_feed</id>
+			<name>s1c7m2_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m2_boss_reveal_feed_01</id>
+					<author>Avalanche</author>
+					<profilePic>a/fs/FeedAvalanche.png</profilePic>
+					<username>@quakermaker</username>
+					<text>Time to shake things up a bit</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m2_complete_feed</id>
+			<name>s1c7m2_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m2_complete_feed_01</id>
+					<author>Senator Robert Kelly</author>
+					<profilePic>a/fs/FeedRobertKelly.png</profilePic>
+					<username>@SenatorKelly</username>
+					<text>Another day, another attack by those known as "Mutants"! This time at a landmark loved by many. When will my colleagues in Washington learn that drastic measures must be taken before these abominations attempt to end the human race?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m3_start_feed</id>
+			<name>s1c7m3_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m3_start_feed_01</id>
+					<author>Nick Fury</author>
+					<profilePic>a/fs/FeedNickFury.png</profilePic>
+					<username>@DirectorOfSHIELD</username>
+					<text>Most days, I love my job. Others, I have to deal with Victor Von Doom. Those days I bring extra hand sanitizer to clean the slime off my hands.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m3_deploy5_reveal_feed</id>
+			<name>s1c7m3_deploy5_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m3_deploy5_reveal_feed_01</id>
+					<author>J. Jonah Jameson</author>
+					<profilePic>a/fs/FeedJJJ.png</profilePic>
+					<username>@JJJ</username>
+					<text>I know what you're up to S.H.I.E.L.D. with your strange bedfellows! I'm not afraid to tell everyone the truth! Are you?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m3_complete_feed</id>
+			<name>s1c7m3_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m3_complete_feed_01</id>
+					<author>Hank Pym</author>
+					<profilePic>a/fs/FeedHankPym.png</profilePic>
+					<username>@DoctorHankPym</username>
+					<text>So Stark is running the show? What could go wrong?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m4_start_feed</id>
+			<name>s1c7m4_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m4_start_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIronMan</username>
+					<text>Think you could do a better job @DoctorHankPym?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m4_mb_complete_feed</id>
+			<name>s1c7m4_mb_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m4_mb_complete_feed_01</id>
+					<author>Jane Foster</author>
+					<profilePic>a/fs/FeedJaneFoster.png</profilePic>
+					<username>@DrJaneFoster</username>
+					<text>So that's Sif…</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m4_deploy3_reveal_feed</id>
+			<name>s1c7m4_deploy3_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m4_deploy3_reveal_feed_01</id>
+					<author>Hank Pym</author>
+					<profilePic>a/fs/FeedHankPym.png</profilePic>
+					<username>@DoctorHankPym</username>
+					<text>@IAmIronMan I know I could, but my attention is on a different project, one that threatens more than just New York.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m4_boss_reveal_feed</id>
+			<name>s1c7m4_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m4_boss_reveal_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIronMan</username>
+					<text>@DoctorHankPym Not sure how this isn't a global threat!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m4_complete_feed</id>
+			<name>s1c7m4_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m4_complete_feed_01</id>
+					<author>Doctor Strange</author>
+					<profilePic>a/fs/FeedDrStrange.png</profilePic>
+					<username>@StephenStrangeMD</username>
+					<text>@IAmIronMan @DoctorHankPym Would you two stop bickering? We must talk, Stark, and not on Feed.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m5_start_feed</id>
+			<name>s1c7m5_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m5_start_feed_01</id>
+					<author>Claire Temple</author>
+					<profilePic>a/fs/FeedClaireTemple.png</profilePic>
+					<username>@OnTheNightShift</username>
+					<text>More Worms!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m5_boss_reveal_feed</id>
+			<name>s1c7m5_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m5_boss_reveal_feed_01</id>
+					<author>Foggy Nelson</author>
+					<profilePic>a/fs/FeedFoggyNelson.png</profilePic>
+					<username>@TheFoggyNelsonEsquire</username>
+					<text>Whoa, Ghost Rider has a new look.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m5_complete_feed</id>
+			<name>s1c7m5_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m5_complete_feed_01</id>
+					<author>Betty Brant</author>
+					<profilePic>a/fs/FeedBettyBrant.png</profilePic>
+					<username>@BettyBrantDB</username>
+					<text>Everything you need to know about those things they call "Mindless Ones." Exclusive interview with Jericho Drumm on What's the Fuss? presented by The Daily Bugle.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m6_start_feed</id>
+			<name>s1c7m6_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m6_start_feed_01</id>
+					<author>The Great Nation of Latveria</author>
+					<profilePic>a/fs/FeedLatveria.png</profilePic>
+					<username>@LatverianEmbassy</username>
+					<text>We don't have what you're looking for.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m6_deploy3_reveal_feed</id>
+			<name>s1c7m6_deploy3_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m6_deploy3_reveal_feed_01</id>
+					<author>The Thing</author>
+					<profilePic>a/fs/FeedThing.png</profilePic>
+					<username>@EverLovinBlueEyed</username>
+					<text>@LatverianEmbassy Sure ya don't…</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m6_deploy4_complete_feed</id>
+			<name>s1c7m6_deploy4_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m6_deploy4_complete_feed_01</id>
+					<author>Invisible Woman</author>
+					<profilePic>a/fs/FeedInvisibleWoman.png</profilePic>
+					<username>@SueStormF4</username>
+					<text>@JenWaltersESQ Do you take copyright cases? Asking for a friend.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c7m6_boss_complete_feed</id>
+			<name>s1c7m6_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c7m6_boss_complete_feed_01</id>
+					<author>Johnny Storm</author>
+					<profilePic>a/fs/FeedHumanTorch.png</profilePic>
+					<username>@GreatBallofFire</username>
+					<text>Nothing like kicking some U-Foe asphalt to end the day</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m1_deploy2_reveal_feed</id>
+			<name>s1c8m1_deploy2_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m1_deploy2_reveal_feed_01</id>
+					<author>Senator Stern</author>
+					<profilePic>a/fs/FeedSenatorStern.png</profilePic>
+					<username>@SenatorSternPA</username>
+					<text>The American people should know where their money is going. @SHIELD needs to answer to American citizens, who pay S.H.I.E.L.D.'s bills!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m1_mb_reveal_feed</id>
+			<name>s1c8m1_mb_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m1_mb_reveal_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>Hey @MODOK, where can I get one of those chairs?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m1_boss_reveal_feed</id>
+			<name>s1c8m1_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m1_boss_reveal_feed_01</id>
+					<author>S.H.I.E.L.D.</author>
+					<profilePic>a/fs/FeedSHIELD.png</profilePic>
+					<username>@SHIELD</username>
+					<text>Can we blame you for these Sentinels, @TraskSecurity?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m1_complete_feed</id>
+			<name>s1c8m1_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m1_complete_feed_01</id>
+					<author>Doctor Strange</author>
+					<profilePic>a/fs/FeedDrStrange.png</profilePic>
+					<username>@StephenStrangeMD</username>
+					<text>I call all mystics to be on alert. Something is coming, I know not what, but the Vishanti will not wane.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m2_start_feed</id>
+			<name>s1c8m2_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m2_start_feed_01</id>
+					<author>J. Jonah Jameson</author>
+					<profilePic>a/fs/FeedJJJ.png</profilePic>
+					<username>@JJJ</username>
+					<text>The people of New York have spoken! How can an organization like S.H.I.E.L.D., and by affiliation, the Avengers, be trusted when they can't even protect their leader!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m2_boss_reveal_feed</id>
+			<name>s1c8m2_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m2_boss_reveal_feed_01</id>
+					<author>Hawkeye</author>
+					<profilePic>a/fs/FeedHawkeye.png</profilePic>
+					<username>@BartonsNeverMiss</username>
+					<text>I hate robots. If only I had some trick arrows…</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m2_complete_feed</id>
+			<name>s1c8m2_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m2_complete_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIronMan</username>
+					<text>@JJJ New video on Feed, trending #1. You might find it interesting just who was knocking on my door.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m3_start_feed</id>
+			<name>s1c8m3_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m3_start_feed_01</id>
+					<author>Senator Robert Kelly</author>
+					<profilePic>a/fs/FeedRobertKelly.png</profilePic>
+					<username>@SenatorKelly</username>
+					<text>And now Mutant abominations are threatening a hospital! I call upon @SHIELD to step in and do what is necessary to ensure defenseless humans are safe!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m3_deploy2_complete_feed</id>
+			<name>s1c8m3_deploy2_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m3_deploy2_complete_feed_01</id>
+					<author>Cyclops</author>
+					<profilePic>a/fs/FeedCyclops.png</profilePic>
+					<username>@LeaderOfX</username>
+					<text>As I presented today to @SenatorKelly and the rest of Congress, these actions are led by a mere few Mutants who seek reform through fear. Do not let the actions of a few dictate the methods of the whole.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m3_complete_feed</id>
+			<name>s1c8m3_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m3_complete_feed_01</id>
+					<author>Wolverine</author>
+					<profilePic>a/fs/FeedWolverine.png</profilePic>
+					<username>@TheBestThereIs</username>
+					<text>signed up for Feed just to tell @SenatorKelly he talks too much</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m4_mb_reveal_feed</id>
+			<name>s1c8m4_mb_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m4_mb_reveal_feed_01</id>
+					<author>Colonel James Rhodes</author>
+					<profilePic>a/fs/FeedWarMachine.png</profilePic>
+					<username>@WARMACHINEROX</username>
+					<text>How many different kinds of Sentinels are there?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m4_boss_reveal_feed</id>
+			<name>s1c8m4_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m4_boss_reveal_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIronMan</username>
+					<text>Guess there is more than one of her…</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m4_complete_feed</id>
+			<name>s1c8m4_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m4_complete_feed_01</id>
+					<author>Hank Pym</author>
+					<profilePic>a/fs/FeedHankPym.png</profilePic>
+					<username>@DoctorHankPym</username>
+					<text>@IAmIronMan Think I could get some of those Sentinel parts?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m5_deploy1_complete_feed</id>
+			<name>s1c8m5_deploy1_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m5_deploy1_complete_feed_01</id>
+					<author>Hawkeye</author>
+					<profilePic>a/fs/FeedHawkeye.png</profilePic>
+					<username>@BartonsNeverMiss</username>
+					<text>Always good to get some target practice in</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m5_deploy3_reveal_feed</id>
+			<name>s1c8m5_deploy3_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m5_deploy3_reveal_feed_01</id>
+					<author>Turk Barrett</author>
+					<profilePic>a/fs/FeedTurkBarrett.png</profilePic>
+					<username>@Tbarrett1</username>
+					<text>freakin' zombies up here in man!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m5_deploy5_complete_feed</id>
+			<name>s1c8m5_deploy5_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m5_deploy5_complete_feed_01</id>
+					<author>Dum Dum Dugan</author>
+					<profilePic>a/fs/FeedDumDumDugan.png</profilePic>
+					<username>@DDD</username>
+					<text>Party like it's 1945! Someone open a tab!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m5_boss_reveal_feed</id>
+			<name>s1c8m5_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m5_boss_reveal_feed_01</id>
+					<author>Jessica Drew</author>
+					<profilePic>a/fs/FeedSpiderWoman.png</profilePic>
+					<username>@SpiderWoman</username>
+					<text>Nothing like confronting your past…</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m5_epic_complete_feed</id>
+			<name>s1c8m5_epic_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m5_epic_complete_feed_01</id>
+					<author>Jessica Drew</author>
+					<profilePic>a/fs/FeedSpiderWoman.png</profilePic>
+					<username>@SpiderWoman</username>
+					<text>I REALLY hate when they teleport away</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m6_mb1_reveal_feed</id>
+			<name>s1c8m6_mb1_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m6_mb1_reveal_feed_01</id>
+					<author>Amora</author>
+					<profilePic>a/fs/FeedEnchantress.png</profilePic>
+					<username>@TheEnchantress</username>
+					<text>@StrongestAvenger why must we fight? Wouldn't it be more fun if we fought together, rather than each other?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m6_boss_reveal_feed</id>
+			<name>s1c8m6_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m6_boss_reveal_feed_01</id>
+					<author>Amora</author>
+					<profilePic>a/fs/FeedEnchantress.png</profilePic>
+					<username>@TheEnchantress</username>
+					<text>Perhaps this will persuade you @StrongestAvenger?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c8m6_boss_complete_feed</id>
+			<name>s1c8m6_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c8m6_boss_complete_feed_01</id>
+					<author>Thor</author>
+					<profilePic>a/fs/FeedThor.png</profilePic>
+					<username>@StrongestAvenger</username>
+					<text>Once you stop trying to take over Midgard and the rest of the Nine Realms, then maybe we can fight on the same side @TheEnchantress</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c9m1_mb_reveal_feed</id>
+			<name>s1c9m1_mb_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c9m1_mb_reveal_feed_01</id>
+					<author>Boomerang</author>
+					<profilePic>a/fs/FeedBoomerang.png</profilePic>
+					<username>@NotTHATkindofBoomer</username>
+					<text>Like a bad disease, I just keep coming back. Get it?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c9m1_boss_complete_feed</id>
+			<name>s1c9m1_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c9m1_boss_complete_feed_01</id>
+					<author>Kamala Khan</author>
+					<profilePic>a/fs/FeedSlothBaby.png</profilePic>
+					<username>@SlothBaby</username>
+					<text>Did anybody just see a real life Mega Man villain running around? He looked hysterical! That was Cutman right?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c9m2_boss_complete_feed</id>
+			<name>s1c9m2_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c9m2_boss_complete_feed_01</id>
+					<author>Johnny Storm</author>
+					<profilePic>a/fs/FeedHumanTorch.png</profilePic>
+					<username>@GreatBallofFire</username>
+					<text>@JohnnyBlaze I really wish Reed would make room for me in the F4 jet. Sometimes I just want to relax!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c9m3_boss_reveal_feed</id>
+			<name>s1c9m3_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c9m3_boss_reveal_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIronMan</username>
+					<text>This is like an old Devo song. Too many whips around here!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c9m4_boss_reveal_feed</id>
+			<name>s1c9m4_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c9m4_boss_reveal_feed_01</id>
+					<author>Bruce Banner</author>
+					<profilePic>a/fs/FeedBruceBanner.png</profilePic>
+					<username>@MrGreen</username>
+					<text>There's room for only ONE mean green around here</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c9m4_boss_complete_feed</id>
+			<name>s1c9m4_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c9m4_boss_complete_feed_01</id>
+					<author>She-Hulk</author>
+					<profilePic>a/fs/FeedSheHulk.png</profilePic>
+					<username>@JenWaltersESQ</username>
+					<text>What was that @MrGreen?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c9m4_epic_reveal_feed</id>
+			<name>s1c9m4_epic_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c9m4_epic_reveal_feed_01</id>
+					<author>Bruce Banner</author>
+					<profilePic>a/fs/FeedBruceBanner.png</profilePic>
+					<username>@MrGreen</username>
+					<text>I mean, there's room for two mean greens around here. Oh look, is that a floating head?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c9m5_boss_reveal_feed</id>
+			<name>s1c9m5_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c9m5_boss_reveal_feed_01</id>
+					<author>Daredevil</author>
+					<profilePic>a/fs/FeedDaredevil.png</profilePic>
+					<username>@ManWithoutFear</username>
+					<text>I will say this, the pizza smells REALLY great here. Hey @StephenStrangeMD, is this your cloak I found?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c9m5_boss_complete_feed</id>
+			<name>s1c9m5_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c9m5_boss_complete_feed_01</id>
+					<author>Doctor Strange</author>
+					<profilePic>a/fs/FeedDrStrange.png</profilePic>
+					<username>@StephenStrangeMD</username>
+					<text>No and throw it away before you wind up in the Battleworld!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c9m6_mb_reveal_feed</id>
+			<name>s1c9m6_mb_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c9m6_mb_reveal_feed_01</id>
+					<author>Doctor Strange</author>
+					<profilePic>a/fs/FeedDrStrange.png</profilePic>
+					<username>@StephenStrangeMD</username>
+					<text>By the Eye of Agamotto, I have come to bargin...well wait. How does one bargain with a Mindless One?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c9m6_boss_reveal_feed</id>
+			<name>s1c9m6_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c9m6_boss_reveal_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>@JohnnyBlaze I really wish Reed would make room for me in the F4 jet. Sometimes I just want to relax!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c9m6_boss_complete_feed</id>
+			<name>s1c9m6_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c9m6_boss_complete_feed_01</id>
+					<author>Ghost Rider</author>
+					<profilePic>a/fs/FeedGhostRider.png</profilePic>
+					<username>@JohnnyBlaze</username>
+					<text>Do not tempt me, @DEADPOOL</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c10m1_start_feed</id>
+			<name>s1c10m1_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c10m1_start_feed_01</id>
+					<author>The Thing</author>
+					<profilePic>a/fs/FeedThing.png</profilePic>
+					<username>@EverLovinBlueEyed</username>
+					<text>Looks like the wannabe Fantastic 4 team is in town. Hey Irondork, rock is harder than steel.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c10m1_mb_reveal_feed</id>
+			<name>s1c10m1_mb_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c10m1_mb_reveal_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>Hey Doom. Is one of your friends here bubble gum taffy? I've never had taffy before but I'll try anything once!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c10m1_complete_feed</id>
+			<name>s1c10m1_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c10m1_complete_feed_01</id>
+					<author>Daredevil</author>
+					<profilePic>a/fs/FeedDaredevil.png</profilePic>
+					<username>@ManWithoutFear</username>
+					<text>Thanks @SHIELD for helping clear off the docks. Hells Kitchen doesn't need anymore trouble</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c10m2_start_feed</id>
+			<name>s1c10m2_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c10m2_start_feed_01</id>
+					<author>Office of the Mayor of New York</author>
+					<profilePic>a/fs/FeedNYCMayor.png</profilePic>
+					<username>@NYCMayor</username>
+					<text>If anybody isn't too busy, I'm seeing some puffs of smoke around these Maggia stooges outside of Gracie Mansion. Little help up here?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c10m2_complete_feed</id>
+			<name>s1c10m2_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c10m2_complete_feed_01</id>
+					<author>Hammerhead</author>
+					<profilePic>a/fs/FeedHammerhead.png</profilePic>
+					<username>@ItsHammertime</username>
+					<text>You'll never take me alive coppers, see? My adamantium is too strong myah!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c10m3_start_feed</id>
+			<name>s1c10m3_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c10m3_start_feed_01</id>
+					<author>Professor Charles Xavier</author>
+					<profilePic>a/fs/FeedProfessorX.png</profilePic>
+					<username>@XavierSchool</username>
+					<text>@WeatherQueen I think Spider-Man could use your help is mopping up a small mess he made in NYC</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c10m3_deploy1_complete_feed</id>
+			<name>s1c10m3_deploy1_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c10m3_deploy1_complete_feed_01</id>
+					<author>Nightcrawler</author>
+					<profilePic>a/fs/FeedNightcrawler.png</profilePic>
+					<username>@BAMF</username>
+					<text>Greetings meine freunde! Not everything that looks like the devil should be shot at. Mein Gott!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c10m3_boss_reveal_feed</id>
+			<name>s1c10m3_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c10m3_boss_reveal_feed_01</id>
+					<author>Sandman</author>
+					<profilePic>a/fs/FeedSandman.png</profilePic>
+					<username>@EnterSandman</username>
+					<text>Oh no. Hydro-Man AND Spider-Man in town? I'm outta here. I know what happened the last Hydro-Man was around.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c10m4_start_feed</id>
+			<name>s1c10m4_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c10m4_start_feed_01</id>
+					<author>Jessica Drew</author>
+					<profilePic>a/fs/FeedSpiderWoman.png</profilePic>
+					<username>@SpiderWoman</username>
+					<text>Hey @SHIELD Can I do something other than fly jets off the Helicarrier for a change?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c10m4_deploy1_complete_feed</id>
+			<name>s1c10m4_deploy1_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c10m4_deploy1_complete_feed_01</id>
+					<author>Luke Cage</author>
+					<profilePic>a/fs/FeedLukeCage.png</profilePic>
+					<username>@PowerMan</username>
+					<text>Finally got you a little bit of fun now did 'ya? @SpiderWoman</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c10m4_epic_reveal_feed</id>
+			<name>s1c10m4_epic_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c10m4_epic_reveal_feed_01</id>
+					<author>Doctor Strange</author>
+					<profilePic>a/fs/FeedDrStrange.png</profilePic>
+					<username>@StephenStrangeMD</username>
+					<text>While NYC is known for a lot of bargins, we're fresh out this time. This reality is protected.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c10m5_start_feed</id>
+			<name>s1c10m5_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c10m5_start_feed_01</id>
+					<author>NY Public Library</author>
+					<profilePic>a/fs/FeedNYPL.png</profilePic>
+					<username>@NYPublicLibrary</username>
+					<text>All current late fees will be waived as a number of Doom bots have taken over after our repairs were completed. Sadly, they are not becoming smarter</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c10m5_mb1_reveal_feed</id>
+			<name>s1c10m5_mb1_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c10m5_mb1_reveal_feed_01</id>
+					<author>WNEX Weather</author>
+					<profilePic>a/fs/FeedWNEX.png</profilePic>
+					<username>@WNEXWeatherNY</username>
+					<text>A green cloud was seen moving rapidly into NYC from New Jersey. We do not think it originated in NJ as there is no smell.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c10m5_boss_reveal_feed</id>
+			<name>s1c10m5_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c10m5_boss_reveal_feed_01</id>
+					<author>Doctor Doom</author>
+					<profilePic>a/fs/FeedDoctorDoom.png</profilePic>
+					<username>@KneelBeforeDoom</username>
+					<text>All shall bow before Doom! That includes you, Yankees!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c10m6_start_feed</id>
+			<name>s1c10m6_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c10m6_start_feed_01</id>
+					<author>She-Hulk</author>
+					<profilePic>a/fs/FeedSheHulk.png</profilePic>
+					<username>@JenWaltersESQ</username>
+					<text>Hey @Elektra. You can do better than hanging out with a bunch of guys who sound like they are part of a Transformers combiner.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c10m6_mb2_reveal_feed</id>
+			<name>s1c10m6_mb2_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c10m6_mb2_reveal_feed_01</id>
+					<author>Thor</author>
+					<profilePic>a/fs/FeedThor.png</profilePic>
+					<username>@StrongestAvenger</username>
+					<text>Who enchants a crowbar these days? Seriously, what a waste of good Asgardian magic. If I ever want to change a stubborn tire...</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c10m6_boss_complete_feed</id>
+			<name>s1c10m6_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c10m6_boss_complete_feed_01</id>
+					<author>Elektra</author>
+					<profilePic>a/fs/FeedElektra.png</profilePic>
+					<username>@Elektra</username>
+					<text>@PowerMan Stick to the streets. This is way bigger than you.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c11m1_start_feed</id>
+			<name>s1c11m1_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c11m1_start_feed_01</id>
+					<author>Cyclops</author>
+					<profilePic>a/fs/FeedCyclops.png</profilePic>
+					<username>@LeaderOfX</username>
+					<text>Hate to say "I told you so"...</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c11m1_deploy2_reveal_feed</id>
+			<name>s1c11m1_deploy2_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c11m1_deploy2_reveal_feed_01</id>
+					<author>Karen Page</author>
+					<profilePic>a/fs/FeedKarenPage.png</profilePic>
+					<username>@turnthepage</username>
+					<text>Had an appointment in Jersey City today and now I can't get back into the city. Anyone know what's going on?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c11m1_boss_complete_feed</id>
+			<name>s1c11m1_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c11m1_boss_complete_feed_01</id>
+					<author>Cyclops</author>
+					<profilePic>a/fs/FeedCyclops.png</profilePic>
+					<username>@LeaderOfX</username>
+					<text>@quakermaker Is that the only thing you say on Feed?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c11m2_deploy2_complete_feed</id>
+			<name>s1c11m2_deploy2_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c11m2_deploy2_complete_feed_01</id>
+					<author>Luke Cage</author>
+					<profilePic>a/fs/FeedLukeCage.png</profilePic>
+					<username>@PowerMan</username>
+					<text>Best kind of work out</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c11m2_deploy3_reveal_feed</id>
+			<name>s1c11m2_deploy3_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c11m2_deploy3_reveal_feed_01</id>
+					<author>HYDRA</author>
+					<profilePic>a/fs/FeedHYDRA.png</profilePic>
+					<username>@HailHYDRA</username>
+					<text>When it comes to Mutants, it is kill or be killed. Join HYDRA and protect Humanity!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c11m2_boss_reveal_feed</id>
+			<name>s1c11m2_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c11m2_boss_reveal_feed_01</id>
+					<author>Toad</author>
+					<profilePic>a/fs/FeedToad.png</profilePic>
+					<username>@hopalongmorty</username>
+					<text>and people have the nerve to call us the bad guys</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c11m3_boss_reveal_feed</id>
+			<name>s1c11m3_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c11m3_boss_reveal_feed_01</id>
+					<author>Mystique</author>
+					<profilePic>a/fs/FeedMystique.png</profilePic>
+					<username>@WhoAmI</username>
+					<text>Maybe it's time for a family reunion...</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c11m3_boss_complete_feed</id>
+			<name>s1c11m3_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c11m3_boss_complete_feed_01</id>
+					<author>Nightcrawler</author>
+					<profilePic>a/fs/FeedNightcrawler.png</profilePic>
+					<username>@BAMF</username>
+					<text>They say you can't choose your family. I respectfully disagree.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c11m3_epic_reveal_feed</id>
+			<name>s1c11m3_epic_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c11m3_epic_reveal_feed_01</id>
+					<author>Baron Helmut Zemo</author>
+					<profilePic>a/fs/FeedBaronZemo.png</profilePic>
+					<username>@THE13thBaronZemo</username>
+					<text>Alle Untermensch müssen sterben!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c11m4_start_feed</id>
+			<name>s1c11m4_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c11m4_start_feed_01</id>
+					<author>Claire Temple</author>
+					<profilePic>a/fs/FeedClaireTemple.png</profilePic>
+					<username>@OnTheNightShift</username>
+					<text>Robots, human experiments, and now demons? What the hell is going on in Manhattan today?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c11m4_mb_reveal_feed</id>
+			<name>s1c11m4_mb_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c11m4_mb_reveal_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<image>a/fs/DeadpoolChimichanga.jpg</image>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c11m4_mb_complete_feed</id>
+			<name>s1c11m4_mb_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c11m4_mb_complete_feed_01</id>
+					<author>Kitty Pryde</author>
+					<profilePic>a/fs/FeedKittyPryde.png</profilePic>
+					<username>@nekochan</username>
+					<text>@SpiderWoman I'm starting to understand what you mean about them teleporting away</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c11m4_boss_reveal_feed</id>
+			<name>s1c11m4_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c11m4_boss_reveal_feed_01</id>
+					<author>The Blob</author>
+					<profilePic>a/fs/FeedBlob.png</profilePic>
+					<username>@ImmovableObject</username>
+					<text>ain't that the truth @hopalongmorty. you couldn't think of something better for an @?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c11m5_start_feed</id>
+			<name>s1c11m5_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c11m5_start_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>Sure feels like the plot of a movie I saw once. Well, maybe twice. I only watched Origins once. Totally assassinated my character. Which is odd, because I'm the one doing the assassinating!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c11m5_deploy3_complete_feed</id>
+			<name>s1c11m5_deploy3_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c11m5_deploy3_complete_feed_01</id>
+					<author>Happy Hogan</author>
+					<profilePic>a/fs/FeedHappyHogan.png</profilePic>
+					<username>@thatguyhappy</username>
+					<text>I could have swore the weather guy said there wouldn't be rain today!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c11m5_boss_complete_feed</id>
+			<name>s1c11m5_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c11m5_boss_complete_feed_01</id>
+					<author>Magneto</author>
+					<profilePic>a/fs/FeedMagneto.png</profilePic>
+					<username>@ForAllMutantkind</username>
+					<text>I told you so, @LeaderOfX</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c11m5_complete_feed</id>
+			<name>s1c11m5_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c11m5_complete_feed_01</id>
+					<author>Betty Brant</author>
+					<profilePic>a/fs/FeedBettyBrant.png</profilePic>
+					<username>@BettyBrantDB</username>
+					<text>Magneto has joined S.H.I.E.L.D. and the X-Men. What does this mean for the group known as the Brotherhood of Mutants? New Blog post on What's the Fuss? presented by The Daily Bugle.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c11m6_deploy1_reveal_feed</id>
+			<name>s1c11m6_deploy1_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c11m6_deploy1_reveal_feed_01</id>
+					<author>Turk Barrett</author>
+					<profilePic>a/fs/FeedTurkBarrett.png</profilePic>
+					<username>@Tbarrett1</username>
+					<text>some kind of costume party going on round here?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c11m6_mb2_reveal_feed</id>
+			<name>s1c11m6_mb2_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c11m6_mb2_reveal_feed_01</id>
+					<author>Baron Helmut Zemo</author>
+					<profilePic>a/fs/FeedBaronZemo.png</profilePic>
+					<username>@THE13thBaronZemo</username>
+					<text>I've been looking forward to this.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c11m6_boss_complete_feed</id>
+			<name>s1c11m6_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c11m6_boss_complete_feed_01</id>
+					<author>Turk Barrett</author>
+					<profilePic>a/fs/FeedTurkBarrett.png</profilePic>
+					<username>@Tbarrett1</username>
+					<text>Must be a crazy party. Saw someone dressed up as the Red Skull running around.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m1_start_feed</id>
+			<name>s1c12m1_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m1_start_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>Oooh! Boss rush! Since I'm not busy with Team Ups, I think I'm going to live tweet Chapter 12!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m1_boss_reveal_feed</id>
+			<name>s1c12m1_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m1_boss_reveal_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>Asgard on Earth? This is New York, not Oklahoma!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m1_boss_complete_feed</id>
+			<name>s1c12m1_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m1_boss_complete_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>Man, Thor vs Loki again? Haven't they done this in the movies enough? Know who would have been an awesome choice as the Team-up here? Me, obviously.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m2_start_feed</id>
+			<name>s1c12m2_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m2_start_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>Hydra? All in one place? But where will the other heads come from? Wait a second...Why is Boomerang here? He's not part of Hydra. I bet he doesn't even have a dialogue.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m2_deploy_reveal_feed</id>
+			<name>s1c12m2_deploy_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m2_deploy_reveal_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>Hey, don 't forget to do that deploy! There's an Epic Boss in his mission!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m2_epic_reveal_feed</id>
+			<name>s1c12m2_epic_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m2_epic_reveal_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>See, I told ya!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m3_deploy1_complete_feed</id>
+			<name>s1c12m3_deploy1_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m3_deploy1_complete_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>A Kingpin reference! I wonder when we'll see him *cough* Season 2 *cough*</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m3_mb3_complete_feed</id>
+			<name>s1c12m3_mb3_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m3_mb3_complete_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>Heh..."hammer time"...You have no idea what's about to come, 'Ol Hammy-boy</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m3_boss_reveal_feed</id>
+			<name>s1c12m3_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m3_boss_reveal_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>"Dormammu! I've come to bargain!" - Doom, probably</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m3_complete_feed</id>
+			<name>s1c12m3_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m3_complete_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>Man, I really wish I could get one of those rings that opens portals to wherever. I'd never have to leave Blind Al's for a chimichanga!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m4_start_feed</id>
+			<name>s1c12m4_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m4_start_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>Illuminati tease. Possibly. Maybe. Probably not.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m4_boss_complete_feed</id>
+			<name>s1c12m4_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m4_boss_complete_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>With all the A.I.M. baddies they could have used, that battle feels very underwhelming. The first Scientist Supreme, the second Scientist Supreme, the third Scientist Supreme...</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m4_complete_feed</id>
+			<name>s1c12m4_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m4_complete_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>The fourth Scientist Supreme...</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m5_start_feed</id>
+			<name>s1c12m5_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m5_start_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>Feed doesn't allow gifs? Hey, Bridgetterocks! We need an update!</text>
+					<image>a/fs/WeNeedGifs.jpg</image>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m5_boss_reveal_feed</id>
+			<name>s1c12m5_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m5_boss_reveal_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>Is that the ominous boss music I hear?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m5_boss_complete_feed</id>
+			<name>s1c12m5_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m5_boss_complete_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>Man, Mack Daddy Mags is a total bad ass. Which makes sense considering how many Lockboxes I had to open to unlock him.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m6_start_feed</id>
+			<name>s1c12m6_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m6_start_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>Oh snap! Premium mission time! Hope you have Mr. Fantastic unlocked for the low, low price of 33 Command Points!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m6_mb1_reveal_feed</id>
+			<name>s1c12m6_mb1_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m6_mb1_reveal_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>Why do I still hear the ominous boss music?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m6_mb3_reveal_feed</id>
+			<name>s1c12m6_mb3_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m6_mb3_reveal_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>It's getting louder...</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m6_boss_reveal_feed</id>
+			<name>s1c12m6_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m6_boss_reveal_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>Holy cow! I did not see that coming! It was Doom all along!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>s1c12m6_complete_feed</id>
+			<name>s1c12m6_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>s1c12m6_complete_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>And so ends Season 1 of MAAR! I would have featured more of yours truly, but Season 2 is just around the corner. Oh, and Rescue is coming too, and you know how annoying she is in PVP.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so1m1_mb_reveal_feed</id>
+			<name>so1m1_mb_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so1m1_mb_reveal_feed_01</id>
+					<author>Happy Hogan</author>
+					<profilePic>a/fs/FeedHappyHogan.png</profilePic>
+					<username>@thatguyhappy</username>
+					<text>Maybe they are in the Maggia? RT: @thatguyhappy So are the Wrecking Crew some sort of strangely dressed mafia clique that really aren't in the mafia? Sorry, “Maggia”</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so1m2_start_feed</id>
+			<name>so1m2_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so1m2_start_feed_01</id>
+					<author>Bellevue Hospital</author>
+					<profilePic>a/fs/FeedTBH.png</profilePic>
+					<username>@BellevueHosp</username>
+					<text>Uh…we could use some help over here @SHIELD @NYPD @FBI</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so1m3_boss_complete_feed</id>
+			<name>so1m3_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so1m3_boss_complete_feed_01</id>
+					<author>Bobbi Morse</author>
+					<profilePic>a/fs/FeedMockingbird.png</profilePic>
+					<username>@Mockingbird</username>
+					<text>Looking forward to getting home tonight. Maybe @MariaHillSHIELD will do this over drinks?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so1m3_complete_feed</id>
+			<name>so1m3_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so1m3_complete_feed_01</id>
+					<author>Maria Hill</author>
+					<profilePic>a/fs/FeedMariaHill.png</profilePic>
+					<username>@MariaHillSHIELD</username>
+					<text>Sorry @Mockingbird not tonight</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so2m1_start_feed</id>
+			<name>so2m1_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so2m1_start_feed_01</id>
+					<author>Emma Frost</author>
+					<profilePic>a/fs/FeedEmmaFrost.png</profilePic>
+					<username>@WhiteQueen</username>
+					<text>I hate posers</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so2m1_deploy3_complete_feed</id>
+			<name>so2m1_deploy3_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so2m1_deploy3_complete_feed_01</id>
+					<author>Maria Hill</author>
+					<profilePic>a/fs/FeedMariaHill.png</profilePic>
+					<username>@MariaHillSHIELD</username>
+					<text>It's nice to have friends in high places sometimes.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so2m1_boss_reveal_feed</id>
+			<name>so2m1_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so2m1_boss_reveal_feed_01</id>
+					<author>Emma Frost</author>
+					<profilePic>a/fs/FeedEmmaFrost.png</profilePic>
+					<username>@WhiteQueen</username>
+					<text>Looks like @HellfireClubLondon has lowered its standards</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so2m2_start_feed</id>
+			<name>so2m2_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so2m2_start_feed_01</id>
+					<author>Professor Charles Xavier</author>
+					<profilePic>a/fs/FeedProfessorX.png</profilePic>
+					<username>@XavierSchool</username>
+					<text>Current events will not prevent me from my planned open forum on Mutant-Human relations being held at @ESUOfficial</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so2m2_deploy4_complete_feed</id>
+			<name>so2m2_deploy4_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so2m2_deploy4_complete_feed_01</id>
+					<author>Happy Hogan</author>
+					<profilePic>a/fs/FeedHappyHogan.png</profilePic>
+					<username>@thatguyhappy</username>
+					<text>Seriously, what is up with the weather in New York lately? It was clear, then a heavy fog, now clear 5 minutes later.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so2m2_boss_reveal_feed</id>
+			<name>so2m2_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so2m2_boss_reveal_feed_01</id>
+					<author>Bolivar Trask</author>
+					<profilePic>a/fs/FeedBolivarTrask.png</profilePic>
+					<username>@TraskSecurity</username>
+					<text>Don't look at me @SHIELD. Not one of mine.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so2m2_boss_complete_feed</id>
+			<name>so2m2_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so2m2_boss_complete_feed_01</id>
+					<author>Wanda Maximoff</author>
+					<profilePic>a/fs/FeedScarletWitch.png</profilePic>
+					<username>@ScarletWitch</username>
+					<text>Sentinels always come back to you @TraskSecurity. You'll get yours soon enough.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so2m3_mb_complete_feed</id>
+			<name>so2m3_mb_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so2m3_mb_complete_feed_01</id>
+					<author>Emma Frost</author>
+					<profilePic>a/fs/FeedEmmaFrost.png</profilePic>
+					<username>@WhiteQueen</username>
+					<text>You wanna play @WhoAmI? We can play.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so2m3_boss_complete_feed</id>
+			<name>so2m3_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so2m3_boss_complete_feed_01</id>
+					<author>Mystique</author>
+					<profilePic>a/fs/FeedMystique.png</profilePic>
+					<username>@WhoAmI</username>
+					<text>Let's play @WhiteQueen</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so2m3_epic_complete_feed</id>
+			<name>so2m3_epic_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so2m3_epic_complete_feed_01</id>
+					<author>Emma Frost</author>
+					<profilePic>a/fs/FeedEmmaFrost.png</profilePic>
+					<username>@WhiteQueen</username>
+					<text>Long live the Queen. You're next @BlackKing</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so3m1a_deploy4_complete_feed</id>
+			<name>so3m1a_deploy4_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so3m1a_deploy4_complete_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIronMan</username>
+					<text>And I thought New York had a lot of Iso-8…</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so3m1a_mb_reveal_feed</id>
+			<name>so3m1a_mb_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so3m1a_mb_reveal_feed_01</id>
+					<author>Sadie Sinclair</author>
+					<profilePic>a/fs/FeedSadieSinclair.png</profilePic>
+					<username>@SFMayor</username>
+					<text>Did anyone else feel that tremor?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so3m1a_complete_feed</id>
+			<name>so3m1a_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so3m1a_complete_feed_01</id>
+					<author>Hank Pym</author>
+					<profilePic>a/fs/FeedHankPym.png</profilePic>
+					<username>@DoctorHankPym</username>
+					<text>This isn't going to be pretty…</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so3m1x_start_feed</id>
+			<name>so3m1x_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so3m1x_start_feed_01</id>
+					<author>Cyclops</author>
+					<profilePic>a/fs/FeedCyclops.png</profilePic>
+					<username>@LeaderOfX</username>
+					<text>With friends like these…</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so3m1x_boss_reveal_feed</id>
+			<name>so3m1x_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so3m1x_boss_reveal_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIronMan</username>
+					<text>“Paranoid” by Black Sabbath just came up on my playlist. If anyone knows irony, it's the guy in iron.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so3m1x_complete_feed</id>
+			<name>so3m1x_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so3m1x_complete_feed_01</id>
+					<author>Kitty Pryde</author>
+					<profilePic>a/fs/FeedKittyPryde.png</profilePic>
+					<username>@nekochan</username>
+					<text>This is going to be eventful…</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so3m2a_start_feed</id>
+			<name>so3m2a_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so3m2a_start_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIronMan</username>
+					<text>@KingOfWakanda It was you who told me you have to think two steps ahead of your enemies and three steps ahead of your friends, right?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so3m2a_mb_reveal_feed</id>
+			<name>so3m2a_mb_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so3m2a_mb_reveal_feed_01</id>
+					<author>Thor</author>
+					<profilePic>a/fs/FeedThor.png</profilePic>
+					<username>@StrongestAvenger</username>
+					<text>Always the worst of times with you, isn't it @SkurgeAndTheBloodaxe?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so3m2a_boss_complete_feed</id>
+			<name>so3m2a_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so3m2a_boss_complete_feed_01</id>
+					<author>Magik</author>
+					<profilePic>a/fs/FeedMagik.png</profilePic>
+					<username>@LimboQueen</username>
+					<text>I'd hate to see how you treat your enemies…</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so3m2x_deploy1_reveal_feed</id>
+			<name>so3m2x_deploy1_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so3m2x_deploy1_reveal_feed_01</id>
+					<author>WHiH World News</author>
+					<profilePic>a/fs/FeedWHiH.png</profilePic>
+					<username>@WHiH</username>
+					<text>S.H.I.E.L.D. is sitting quietly while the X-Men try to contain the power known as the “Phoenix Force”. A sign or respect, or cowardice? Full panel on Newsfront at 7.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so3m2x_mb_reveal_feed</id>
+			<name>so3m2x_mb_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so3m2x_mb_reveal_feed_01</id>
+					<author>Johnny Storm</author>
+					<profilePic>a/fs/FeedHumanTorch.png</profilePic>
+					<username>@GreatBallofFire</username>
+					<text>Emma Frost and Enchantress? In one place? That's either really good…or really…not good.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so3m2x_boss_complete_feed</id>
+			<name>so3m2x_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so3m2x_boss_complete_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIronMan</username>
+					<text>At least they didn't leave a burning bag of dog pop on the front step…</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so3m3a_deploy2_reveal_feed</id>
+			<name>so3m3a_deploy2_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so3m3a_deploy2_reveal_feed_01</id>
+					<author>Shuri</author>
+					<profilePic>a/fs/FeedShuri.png</profilePic>
+					<username>@PrincessofWakanda</username>
+					<text>I. Am. A. Genius!!!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so3m3a_boss_reveal_feed</id>
+			<name>so3m3a_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so3m3a_boss_reveal_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIronMan</username>
+					<text>I'm either really smart, or this is gonna suck…</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so3m3x_mb_complete_feed</id>
+			<name>so3m3x_mb_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so3m3x_mb_complete_feed_01</id>
+					<author>Scott Lang</author>
+					<profilePic>a/fs/FeedScottLang.png</profilePic>
+					<username>@ihateants</username>
+					<text>I sometimes look out at Alcatraz Island and am thankful that place isn't open anymore. Today I look and I see a bunch of people fighting and am *really* thankful that place isn't open anymore.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so3m3x_boss_reveal_feed</id>
+			<name>so3m3x_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so3m3x_boss_reveal_feed_01</id>
+					<author>Emma Frost</author>
+					<profilePic>a/fs/FeedEmmaFrost.png</profilePic>
+					<username>@WhiteQueen</username>
+					<text>Never thought I'd see Captain America in Alcatraz…</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so3m3x_complete_feed</id>
+			<name>so3m3x_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so3m3x_complete_feed_01</id>
+					<author>Cyclops</author>
+					<profilePic>a/fs/FeedCyclops.png</profilePic>
+					<username>@LeaderOfX</username>
+					<text>Some days are harder than others. Just when you think you have it all, it's yanked off your fingertips.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so4m1_start_feed</id>
+			<name>so4m1_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so4m1_start_feed_01</id>
+					<author>Daimon Hellstrom</author>
+					<profilePic>a/fs/FeedDaimonHellstrom.png</profilePic>
+					<username>@SonOfSatan</username>
+					<text>Siblings are the absolute WORST. I can't get the rotten egg smell out of the carpet.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so4m1_complete_feed</id>
+			<name>so4m1_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so4m1_complete_feed_01</id>
+					<author>Ghost Rider</author>
+					<profilePic>a/fs/FeedGhostRider.png</profilePic>
+					<username>@JohnnyBlaze</username>
+					<text>Yours might be the worst, @SonOfSatan</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so4m2_mb2_reveal_feed</id>
+			<name>so4m2_mb2_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so4m2_mb2_reveal_feed_01</id>
+					<author>Moonstone</author>
+					<profilePic>a/fs/FeedMoonstone.png</profilePic>
+					<username>@ksofenmd</username>
+					<text>I don't think the sanctums understand the gravity of their current situation</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so4m2_boss_reveal_feed</id>
+			<name>so4m2_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so4m2_boss_reveal_feed_01</id>
+					<author>Doctor Strange</author>
+					<profilePic>a/fs/FeedDrStrange.png</profilePic>
+					<username>@StephenStrangeMD</username>
+					<text>I appreciate you telling me the wifi password @RockMeAmadeus but poisoning our teacher must be answered for!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so4m3_deploy1_complete_feed</id>
+			<name>so4m3_deploy1_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so4m3_deploy1_complete_feed_01</id>
+					<author>Luke Cage</author>
+					<profilePic>a/fs/FeedLukeCage.png</profilePic>
+					<username>@PowerMan</username>
+					<text>Things are looking pretty grim here. I think you're all worthy of my help though.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so4m3_mb1_reveal_feed</id>
+			<name>so4m3_mb1_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so4m3_mb1_reveal_feed_01</id>
+					<author>Satana</author>
+					<profilePic>a/fs/FeedSatana.png</profilePic>
+					<username>@HellsButterfly</username>
+					<text>Haha. Nobody can stop me. Not Strange, not Jericho, not any wet dogs or little bitty kitties and especially not my older brother!</text>
+				</entry>
+				<entry>
+					<id>so4m3_mb1_reveal_feed_02</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>Sheez a spicy meatball! Hubba hubba. I think I see my new wife!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so4m3_boss_complete_feed</id>
+			<name>so4m3_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so4m3_boss_complete_feed_01</id>
+					<author>Ghost Rider</author>
+					<profilePic>a/fs/FeedGhostRider.png</profilePic>
+					<username>@JohnnyBlaze</username>
+					<text>Take it from me: never make a deal with the devil</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so5m2_start_feed</id>
+			<name>so5m2_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so5m2_start_feed_01</id>
+					<author>WNEX Weather</author>
+					<profilePic>a/fs/FeedWNEX.png</profilePic>
+					<username>@WNEXWeatherNY</username>
+					<text>A sudden burst of thunder storms that swamped NYC finally seems to have let up. We'll have more at 11!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so5m1_deploy4_complete_feed</id>
+			<name>so5m1_deploy4_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so5m1_deploy4_complete_feed_01</id>
+					<author>Wolverine</author>
+					<profilePic>a/fs/FeedWolverine.png</profilePic>
+					<username>@TheBestThereIs</username>
+					<text>The smells of this place are overwhelming. I smell hot dogs, pizza, rats and Asgardians all at the same time</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so5m1_mb1_reveal_feed</id>
+			<name>so5m1_mb1_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so5m1_mb1_reveal_feed_01</id>
+					<author>She-Hulk</author>
+					<profilePic>a/fs/FeedSheHulk.png</profilePic>
+					<username>@JenWaltersESQ</username>
+					<text>@StrongestAvenger Did these guys raid your armory or something?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so5m1_epic_complete_feed</id>
+			<name>so5m1_epic_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so5m1_epic_complete_feed_01</id>
+					<author>Thor</author>
+					<profilePic>a/fs/FeedThor.png</profilePic>
+					<username>@StrongestAvenger</username>
+					<text>By Odin's beard that armor packs a punch. Who's controlling it this time?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so5m2_boss_reveal_feed</id>
+			<name>so5m2_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so5m2_boss_reveal_feed_01</id>
+					<author>Amora</author>
+					<profilePic>a/fs/FeedEnchantress.png</profilePic>
+					<username>@TheEnchantress</username>
+					<text>@SkurgeAndTheBloodaxe, it is time. You know what to do.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so5m2_complete_feed</id>
+			<name>so5m2_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so5m2_complete_feed_01</id>
+					<author>Sif</author>
+					<profilePic>a/fs/FeedSif.png</profilePic>
+					<username>@LadySif</username>
+					<text>See you in Hel, @SkurgeAndTheBloodaxe</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so5m3_start_feed</id>
+			<name>so5m3_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so5m3_start_feed_01</id>
+					<author>J. Jonah Jameson</author>
+					<profilePic>a/fs/FeedJJJ.png</profilePic>
+					<username>@JJJ</username>
+					<text>Where is @TypicalParkerLuck?! There's ice giants freezing over Central Park IN THE SUMMER!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so5m3_medium_threat_complete_feed</id>
+			<name>so5m3_medium_threat_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so5m3_medium_threat_complete_feed_01</id>
+					<author>Iceman</author>
+					<profilePic>a/fs/FeedIceman.png</profilePic>
+					<username>@ColdasIce</username>
+					<text>It's Christmas in July in downtown NYC! I love it!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so5m3_complete_feed</id>
+			<name>so5m3_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so5m3_complete_feed_01</id>
+					<author>Valkyrie</author>
+					<profilePic>a/fs/FeedValkyrie.png</profilePic>
+					<username>@shieldmaiden</username>
+					<text>@StrongestAvenger I hate having to help you out every time there's a family squabble. Aragorn is hungry now</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so6m1_start_feed</id>
+			<name>so6m1_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so6m1_start_feed_01</id>
+					<author>Cyclops</author>
+					<profilePic>a/fs/FeedCyclops.png</profilePic>
+					<username>@LeaderOfX</username>
+					<text>Sentinels and the Hellfire Club. Could things get worse?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so6m1_deploy4_complete_feed</id>
+			<name>so6m1_deploy4_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so6m1_deploy4_complete_feed_01</id>
+					<author>Hercules</author>
+					<profilePic>a/fs/FeedHercules.png</profilePic>
+					<username>@SonOfOlympus</username>
+					<text>Thank you San Francisco for your hospitality. Where is @StrongestAvenger? I wish to drink him under the table again!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so6m2_start_feed</id>
+			<name>so6m2_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so6m2_start_feed_01</id>
+					<author>Juggernaut</author>
+					<profilePic>a/fs/FeedJuggernaut.png</profilePic>
+					<username>@imtheJUGGERNAUT</username>
+					<text>Hah! No getting in my head this time Chuck! This helmet ain't tin foil!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so6m2_deploy1_complete_feed</id>
+			<name>so6m2_deploy1_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so6m2_deploy1_complete_feed_01</id>
+					<author>Kamala Khan</author>
+					<profilePic>a/fs/FeedSlothBaby.png</profilePic>
+					<username>@SlothBaby</username>
+					<text>They really have to postpone our Museum trip again? Must be something BIG!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so6m2_boss_complete_feed</id>
+			<name>so6m2_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so6m2_boss_complete_feed_01</id>
+					<author>Havok</author>
+					<profilePic>a/fs/FeedHavok.png</profilePic>
+					<username>@wreakHavok</username>
+					<text>Now I wonder where Magneto is...</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so6m3_start_feed</id>
+			<name>so6m3_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so6m3_start_feed_01</id>
+					<author>Reed Richards</author>
+					<profilePic>a/fs/FeedMrFantastic.png</profilePic>
+					<username>@MrFantastic</username>
+					<text>These energy readings are fascinating!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so6m3_high_threat_complete_feed</id>
+			<name>so6m3_high_threat_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so6m3_high_threat_complete_feed_01</id>
+					<author>New York Police Department</author>
+					<profilePic>a/fs/FeedNYPD.png</profilePic>
+					<username>@NYPD</username>
+					<text>Reports of Sentinels are coming in. All people, especially mutants, should stay indoors</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so6m3_complete_feed</id>
+			<name>so6m3_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so6m3_complete_feed_01</id>
+					<author>Havok</author>
+					<profilePic>a/fs/FeedHavok.png</profilePic>
+					<username>@wreakHavok</username>
+					<text>The Summers Brothers getting it done! Sorry for the damage @NYPDofficial. Send the bill to @HellfireClubLondon</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so7m1_start_feed</id>
+			<name>so7m1_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so7m1_start_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIronMan</username>
+					<text>Look who finally decided to come to work...</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so7m1_deploy3_complete_feed</id>
+			<name>so7m1_deploy3_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so7m1_deploy3_complete_feed_01</id>
+					<author>Colonel James Rhodes</author>
+					<profilePic>a/fs/FeedWarMachine.png</profilePic>
+					<username>@WARMACHINEROX</username>
+					<text>Hey Tony Stank! I got you some shawarma from that place you like uptown. Let's eat some lunch.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so7m1_boss_reveal_feed</id>
+			<name>so7m1_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so7m1_boss_reveal_feed_01</id>
+					<author>New York Police Department</author>
+					<profilePic>a/fs/FeedNYPD.png</profilePic>
+					<username>@NYPD</username>
+					<text>New Yorkers should be careful down in the Meat Packing District. Reports have come in stating a giant, ugly head is giving people extremely bad headaches.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so7m2_start_feed</id>
+			<name>so7m2_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so7m2_start_feed_01</id>
+					<author>Hank Pym</author>
+					<profilePic>a/fs/FeedHankPym.png</profilePic>
+					<username>@DoctorHankPym</username>
+					<text>Won't be long and we won't have to worry about these robot attacks...</text>
+				</entry>
+				<entry>
+					<id>so7m2_start_feed_02</id>
+					<author>New York Police Department</author>
+					<profilePic>a/fs/FeedNYPD.png</profilePic>
+					<username>@NYPD</username>
+					<text>A 6PM curfew is in effect until further notice. Sentinels have been spotted at Bellevue increasing the risk that inmates may escape. Do not open your doors for any strangers!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so7m2_deploy4_complete_feed</id>
+			<name>so7m2_deploy4_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so7m2_deploy4_complete_feed_01</id>
+					<author>Invisible Woman</author>
+					<profilePic>a/fs/FeedInvisibleWoman.png</profilePic>
+					<username>@SueStormF4</username>
+					<text>I've seen more than my fair share of scary gargoyles in the city today. Some were in places you don't expect.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so7m2_complete_feed</id>
+			<name>so7m2_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so7m2_complete_feed_01</id>
+					<author>Fixer</author>
+					<profilePic>a/fs/FeedFixer.png</profilePic>
+					<username>@Fixer</username>
+					<text>Watch where you step heroes. You haven't seen the last of me</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so7m3_start_feed</id>
+			<name>so7m3_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so7m3_start_feed_01</id>
+					<author>Empire State University</author>
+					<profilePic>a/fs/FeedESU.png</profilePic>
+					<username>@ESUOfficial</username>
+					<text>Two different sets of Avengers have been spotted on campus. It is recommended to avoid contact with all of them until campus is clear.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so7m3_high_threat_complete_feed</id>
+			<name>so7m3_high_threat_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so7m3_high_threat_complete_feed_01</id>
+					<author>Kang</author>
+					<profilePic>a/fs/FeedKang.png</profilePic>
+					<username>@TheConqueror</username>
+					<text>I have seen your futures and it scares even me. Submit and I will guide you through the tangled web of your futures.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so7m3_deploy2_complete_feed</id>
+			<name>so7m3_deploy2_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so7m3_deploy2_complete_feed_01</id>
+					<author>Office of Damage Control</author>
+					<profilePic>a/fs/FeedDamageControl.png</profilePic>
+					<username>@ODC</username>
+					<text>The ODC will be in the area of Empire State University tonight. A metal armed mutant with several pouches and excessively large guns was spotted.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so7m3_complete_feed</id>
+			<name>so7m3_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so7m3_complete_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIronMan</username>
+					<text>Who couldn't have seen this coming?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so8m1_start_feed</id>
+			<name>so8m1_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so8m1_start_feed_01</id>
+					<author>Ultron</author>
+					<profilePic>a/fs/FeedUltron.png</profilePic>
+					<username>@Ultron</username>
+					<text>What is this? You post pictures of blueberry muffins and lattes for the world to see? Seeking attention that your parents didn't give you. Humanity bores me.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so8m1_any_deploy_complete_feed</id>
+			<name>so8m1_any_deploy_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so8m1_any_deploy_complete_feed_01</id>
+					<author>Ultron</author>
+					<profilePic>a/fs/FeedUltron.png</profilePic>
+					<username>@Ultron</username>
+					<text>Humanity has failed. Prepare for extinction.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so8m1_boss_reveal_feed</id>
+			<name>so8m1_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so8m1_boss_reveal_feed_01</id>
+					<author>Ultron</author>
+					<profilePic>a/fs/FeedUltron.png</profilePic>
+					<username>@Ultron</username>
+					<text>My Vision will soon commence it's mission: the destruction of the human race. And in it's wake, I birth a new species, a mirror image of yours truly.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so8m1_group_boss_reveal_feed</id>
+			<name>so8m1_group_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so8m1_group_boss_reveal_feed_01</id>
+					<author>Ultron</author>
+					<profilePic>a/fs/FeedUltron.png</profilePic>
+					<username>@Ultron</username>
+					<text>You have my Vision? Then I'll destroy you myself.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so8m2_start_feed</id>
+			<name>so8m2_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so8m2_start_feed_01</id>
+					<author>Ultron</author>
+					<profilePic>a/fs/FeedUltron.png</profilePic>
+					<username>@Ultron</username>
+					<text>You must wonder why you're not seeing your funny cat videos and your positive affirmations. The firewalls of your...what do you call this? Social media platform, are the equivalent of Swiss cheese.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so8m2_any_deploy_complete_feed</id>
+			<name>so8m2_any_deploy_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so8m2_any_deploy_complete_feed_01</id>
+					<author>Ultron</author>
+					<profilePic>a/fs/FeedUltron.png</profilePic>
+					<username>@Ultron</username>
+					<text>Humanity has failed. Prepare for extinction.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so8m2_complete_feed</id>
+			<name>so8m2_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so8m2_complete_feed_01</id>
+					<author>Ultron</author>
+					<profilePic>a/fs/FeedUltron.png</profilePic>
+					<username>@Ultron</username>
+					<text>You turn him against me? Perhaps humanity showed it final trick. It matters not. Nothing can stop me from completing my mission. You ensured that, didn't you @DoctorHankPym? The only path to peace is humanity's extinction.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so8m3_start_feed</id>
+			<name>so8m3_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so8m3_start_feed_01</id>
+					<author>Ultron</author>
+					<profilePic>a/fs/FeedUltron.png</profilePic>
+					<username>@Ultron</username>
+					<text>Why do you continue to post your talking dog videos and baby pictures? No one cares. But perhaps I indulge you in your final hour. Pictures of Corgis will be alllowed.</text>
+				</entry>
+				<entry>
+					<id>so8m3_start_feed_02</id>
+					<author>Bobbi Morse</author>
+					<profilePic>a/fs/FeedMockingbird.png</profilePic>
+					<username>@Mockingbird</username>
+					<text>Can't turn down this opportunity...</text>
+					<image>a/fs/KaZarCorgi.png</image>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so8m3_any_deploy_complete_feed</id>
+			<name>so8m3_any_deploy_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so8m3_any_deploy_complete_feed_01</id>
+					<author>Ultron</author>
+					<profilePic>a/fs/FeedUltron.png</profilePic>
+					<username>@Ultron</username>
+					<text>Humanity has failed. Prepare for extinction.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so8m3_boss_complete_feed</id>
+			<name>so8m3_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so8m3_boss_complete_feed_01</id>
+					<author>Ultron</author>
+					<profilePic>a/fs/FeedUltron.png</profilePic>
+					<username>@Ultron</username>
+					<text>You have failed me, Vision. You may have destroyed one body, but I will not be so easily defeated. We will meet again.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so8m3_complete_feed</id>
+			<name>so8m3_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so8m3_complete_feed_01</id>
+					<author>Deadpool</author>
+					<profilePic>a/fs/FeedDeadpool.png</profilePic>
+					<username>@DEADPOOL</username>
+					<text>Am I too late for the Corgis?</text>
+					<image>a/fs/DeadpoolCorgi.jpg</image>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so9m1_deploy3_complete_feed</id>
+			<name>so9m1_deploy3_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so9m1_deploy3_complete_feed_01</id>
+					<author>S.H.I.E.L.D.</author>
+					<profilePic>a/fs/FeedSHIELD.png</profilePic>
+					<username>@SHIELD</username>
+					<text>EMERGENCY UPDATE: We have elevated the NTAS level to "Imminent" for the city of New York. Please remain inside your homes at this time.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so9m1_deploy5_reveal_feed</id>
+			<name>so9m1_deploy5_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so9m1_deploy5_reveal_feed_01</id>
+					<author>Benjamin Urich</author>
+					<profilePic>a/fs/FeedBenUrich.png</profilePic>
+					<username>@BenUrich</username>
+					<text>Most days, I go to the park and eat my lunch, looking out toward Liberty Island. Today, I see a bunch of goo floating in the river. Looked like a smack of jellyfish stuck together.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so9m1_boss_complete_feed</id>
+			<name>so9m1_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so9m1_boss_complete_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIronMan</username>
+					<text>Not feeling the love from all these Russians. Now I know how James Bond felt.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so9m2_deploy3_complete_feed</id>
+			<name>so9m2_deploy3_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so9m2_deploy3_complete_feed_01</id>
+					<author>WHiH World News</author>
+					<profilePic>a/fs/FeedWHiH.png</profilePic>
+					<username>@WHiH</username>
+					<text>America has a new weapon against anyone who chooses to threaten her: the Iron Patriot Armor. A profile on it, and it's pilot, Colonel James Rhodes, tonight on Newsfront with Christine Everhart!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so9m2_mb2_complete_feed</id>
+			<name>so9m2_mb2_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so9m2_mb2_complete_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIronMan</username>
+					<text>HIRING: New Executive Assistance who won't drive my cars</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so9m2_boss_complete_feed</id>
+			<name>so9m2_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so9m2_boss_complete_feed_01</id>
+					<author>Pepper Potts</author>
+					<profilePic>a/fs/FeedPepperPotts.png</profilePic>
+					<username>@StarkAndPepper</username>
+					<text>@IAmIronMan Don't you feel you're being a bit overdramatic? I'm not sure Stark could run without me.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so9m2_epic_complete_feed</id>
+			<name>so9m2_epic_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so9m2_epic_complete_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIronMan</username>
+					<text>@StarkAndPepper You're not wrong...</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so9m3_deploy1_complete_feed</id>
+			<name>so9m3_deploy1_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so9m3_deploy1_complete_feed_01</id>
+					<author>WHiH World News</author>
+					<profilePic>a/fs/FeedWHiH.png</profilePic>
+					<username>@WHiH</username>
+					<text>BREAKING NEWS! Stark Industries' Pepper Potts debuts the new "Rescue" Armor. Coverage now on the WHiH World News app!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so9m3_mb1_complete_feed</id>
+			<name>so9m3_mb1_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so9m3_mb1_complete_feed_01</id>
+					<author>Pepper Potts</author>
+					<profilePic>a/fs/FeedPepperPotts.png</profilePic>
+					<username>@StarkAndPepper</username>
+					<text>Call holding for Whiplash and Crimson Dynamo. It's the hospital, they're wondering how long you'd like to stay after I'm done with you for calling me SECRETARY!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so9m3_mb2_complete_feed</id>
+			<name>so9m3_mb2_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so9m3_mb2_complete_feed_01</id>
+					<author>Tony Stark</author>
+					<profilePic>a/fs/FeedTonyStark.png</profilePic>
+					<username>@IAmIronMan</username>
+					<text>@StarkAndPepper we really need to work on the trash talk, hun.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so9m3_boss_complete_feed</id>
+			<name>so9m3_boss_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so9m3_boss_complete_feed_01</id>
+					<author>S.H.I.E.L.D.</author>
+					<profilePic>a/fs/FeedSHIELD.png</profilePic>
+					<username>@SHIELD</username>
+					<text>UPDATE: We have lowered the NTAS level to "Normal". We have found and neutralized the threat. It is now safe to leave your homes.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so9m3_complete_feed</id>
+			<name>so9m3_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so9m3_complete_feed_01</id>
+					<author>The Mandarin</author>
+					<profilePic>a/fs/FeedMandarin.png</profilePic>
+					<username>@TheMandarin</username>
+					<text>For now...</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so10m1_start_feed</id>
+			<name>so10m1_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so10m1_start_feed_01</id>
+					<author>Echidna Capital Management</author>
+					<profilePic>a/fs/FeedEchidnaCapital.png</profilePic>
+					<username>@EchindaCapital</username>
+					<text>Echidna Capital Management is proud to announce its bid to acquire @WilliamsInnovations via a buyout of its shares. We feel the services WI provides will be a wonderful addition to our growing portfolio of assets!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so10m1_mb1_reveal_feed</id>
+			<name>so10m1_mb1_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so10m1_mb1_reveal_feed_01</id>
+					<author>Dr. Doublecross</author>
+					<profilePic>a/fs/FeedDrDoublecross.png</profilePic>
+					<username>@DoublecrossMovie</username>
+					<text>Don't miss the world premier of Dr. Doublecross 2: Caught In the Crossfire! Be sure to enter for a chance to win VIP tickets to the premiere, and to meet with the Hollywood Hammer @WonderMan himself! #sweepstakes #DrDoublecross</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so10m2_start_feed</id>
+			<name>so10m2_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so10m2_start_feed_01</id>
+					<author>Dr. Doublecross</author>
+					<profilePic>a/fs/FeedDrDoublecross.png</profilePic>
+					<username>@DoublecrossMovie</username>
+					<text>With news that Simon Williams has been injuried in an explosion, it is with heavy hearts that we must announce the cancellation of our VIP Sweepstakes. Stay tuned for more updates.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so10m2_mb1_reveal_feed</id>
+			<name>so10m2_mb1_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so10m2_mb1_reveal_feed_01</id>
+					<author>flowerboytoy</author>
+					<profilePic>a/fs/FeedFlowerboytoy.png</profilePic>
+					<username>@flowerboytoy</username>
+					<text>Coulda sworn I saw a big blue, furry thing with a bunch of special agents, wheeling a glowing man on a stretcher past some doors. My wife is giving birth soon, should we be worried about possible exposure??</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so10m2_complete_feed</id>
+			<name>so10m2_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so10m2_complete_feed_01</id>
+					<author>Simon Williams</author>
+					<profilePic>a/fs/FeedWonderMan.png</profilePic>
+					<username>@WonderMan</username>
+					<text>For all my fans, letting you know I've been given a clean bill of health and am getting back to work. Thank you for all the thoughts and prayers you've sent my way.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so10m3_start_feed</id>
+			<name>so10m3_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so10m3_start_feed_01</id>
+					<author>Dr. Doublecross</author>
+					<profilePic>a/fs/FeedDrDoublecross.png</profilePic>
+					<username>@DoublecrossMovie</username>
+					<text>With the news from the man himself, we're proud to announce the VIP Sweepstakes is back on!</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so10m3_boss_reveal_feed</id>
+			<name>so10m3_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so10m3_boss_reveal_feed_01</id>
+					<author>Williams Innovations</author>
+					<profilePic>a/fs/FeedWilliamsInnovations.png</profilePic>
+					<username>@WilliamsInnovations</username>
+					<text>Contrary to some reports, WI is not for sale. And if you have a problem with that, you can take it up with @WonderMan personally</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so11m1_mb2_complete_feed</id>
+			<name>so11m1_mb2_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so11m1_mb2_complete_feed_01</id>
+					<author>Esteban Corazón de Ablo</author>
+					<profilePic>a/fs/FeedDiablo.png</profilePic>
+					<username>@ElDiablo</username>
+					<text>I must reobtain my Philosopher's Stone once more, and cement myself as the greatest alchemical user to have ever existed! And maybe even break the red devil that still has my soul; being an all-powerful immortal means nothing without my soul under my own control</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so11m2_epic_complete_feed</id>
+			<name>so11m2_epic_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so11m2_epic_complete_feed_01</id>
+					<author>Blackheart</author>
+					<profilePic>a/fs/FeedBlackheart.png</profilePic>
+					<username>@Blackheart</username>
+					<text>Catch me if you can, SHIELD puppets! Nothing will stop my rule of the infernal realms #backinblack #hellweek #daddyissues</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so11m3_start_feed</id>
+			<name>so11m3_start_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so11m3_start_feed_01</id>
+					<author>Daimon Hellstrom</author>
+					<profilePic>a/fs/FeedDaimonHellstrom.png</profilePic>
+					<username>@SonOfSatan</username>
+					<text>Are we really going to gloss over the fact that Blackheart is on feed?</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so11m3_boss_reveal_feed</id>
+			<name>so11m3_boss_reveal_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so11m3_boss_reveal_feed_01</id>
+					<author>Satana</author>
+					<profilePic>a/fs/FeedSatana.png</profilePic>
+					<username>@HellsButterfly</username>
+					<text>Why don't you ask him about it yourself, @SonOfSatan</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so11_task12_complete_feed</id>
+			<name>so11_task12_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so11_task12_complete_feed_01</id>
+					<author>San Francisco Cupcake Company</author>
+					<profilePic>a/fs/FeedSanFranCupcakeCo.png</profilePic>
+					<username>@SanFranCupcakeCo</username>
+					<text>There's a lot more people in spandex and costumes running around for this time of year. Is there a special Pride thing going on? Oooooooo maybe some Halloween big bash businesses could be vendors at?? #timetobake #madewithmagic</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>so11_task24_complete_feed</id>
+			<name>so11_task24_complete_feed</name>
+			<feedEntries>
+				<entry>
+					<id>so11_task24_complete_feed_01</id>
+					<author>Taskmaster</author>
+					<profilePic>a/fs/FeedTaskmaster.png</profilePic>
+					<username>@Master4Hire</username>
+					<text>I've had just about enough of those fiery little morons. HYDRA, next time you cut me a check, keep it far away from your little magic shows.</text>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+		<feedEntryGroup>
+			<id>solaf_feed</id>
+			<name>solaf_feed</name>
+			<feedEntries>
+				<entry>
+					<id>solaf_feed_01</id>
+					<author>Dazzler</author>
+					<profilePic>a/fs/FeedDazzlerSoLaF.png</profilePic>
+					<username>@DazzlerMusic</username>
+					<text>My new album, "Sounds of Light and Fury (Alison's Version)", is available everywhere October 3rd! You'll get to hear it how I originally envisioned it for the first time!</text>
+				</entry>
+				<entry>
+					<id>solaf_feed_02</id>
+					<author>Dazzler Nation</author>
+					<profilePic>a/fs/FeedDazzlerNation.png</profilePic>
+					<username>@DazzlerNation130</username>
+					<text>For all little girls who'd love to go back, "Sounds of Light and Fury (Alison's Version)" out October 3rd!</text>
+					<image>a/fs/SoundsOfLightAndFuryAlisonsVersion.jpg</image>
+				</entry>
+			</feedEntries>
+		</feedEntryGroup>
+	</feedEntryGroups>
+</data>

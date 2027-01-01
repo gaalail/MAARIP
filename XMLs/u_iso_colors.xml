@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+	<uIsoColors>
+		<color>
+			<id>black</id>
+			<iconAssetId>a/fs/Unstable Iso-8 Black Icon.png</iconAssetId>
+			<smallAssetId>a/fs/Unstable Iso-8 Black Icon.png</smallAssetId>
+			<largeAssetId>a/fs/Unstable Iso-8 Black.png</largeAssetId>
+			<bundleAssetId>a/fs/3 Unstable Iso-8 Black.png</bundleAssetId>
+			<crateAssetId>a/fs/5-10 Unstable Iso-8 Black.png</crateAssetId>
+			<circleIconAssetId>a/fs/UISO8 Black Task Icon Border.png</circleIconAssetId>
+			<squareIconAssetId>a/fs/UISO8 Black Map Icon Border.png</squareIconAssetId>
+		</color>
+		<color>
+			<id>blue</id>
+			<iconAssetId>a/fs/4mx0011.png</iconAssetId>
+			<smallAssetId>a/fs/4mx0011.png</smallAssetId>
+			<largeAssetId>a/fs/4mx0009.png</largeAssetId>
+			<bundleAssetId>a/fs/55z0010.png</bundleAssetId>
+			<crateAssetId>a/fs/55v0010.png</crateAssetId>
+			<circleIconAssetId>a/fs/54w0008.png</circleIconAssetId>
+			<squareIconAssetId>a/fs/5450010.png</squareIconAssetId>
+		</color>
+		<color>
+			<id>green</id>
+			<iconAssetId>a/fs/a6k0011.png</iconAssetId>
+			<smallAssetId>a/fs/a6k0011.png</smallAssetId>
+			<largeAssetId>a/fs/a6k0009.png</largeAssetId>
+			<bundleAssetId>a/fs/55l0010.png</bundleAssetId>
+			<crateAssetId>a/fs/55k0010.png</crateAssetId>
+			<circleIconAssetId>a/fs/5500008.png</circleIconAssetId>
+			<squareIconAssetId>a/fs/5550010.png</squareIconAssetId>
+		</color>
+		<color>
+			<id>indigo</id>
+			<iconAssetId>a/fs/b4f0011.png</iconAssetId>
+			<smallAssetId>a/fs/b4f0011.png</smallAssetId>
+			<largeAssetId>a/fs/b4f0009.png</largeAssetId>
+			<bundleAssetId>a/fs/55g0010.png</bundleAssetId>
+			<crateAssetId>a/fs/55f0010.png</crateAssetId>
+			<circleIconAssetId>a/fs/b4w0003.png</circleIconAssetId>
+			<squareIconAssetId>a/fs/5750010.png</squareIconAssetId>
+		</color>
+		<color>
+			<id>prismatic</id>
+			<iconAssetId>a/fs/9dj0011.png</iconAssetId>
+			<smallAssetId>a/fs/9dj0011.png</smallAssetId>
+			<largeAssetId>a/fs/9dj0009.png</largeAssetId>
+			<bundleAssetId>a/fs/55i0010.png</bundleAssetId>
+			<crateAssetId>a/fs/55j0010.png</crateAssetId>
+			<circleIconAssetId>a/fs/54n0008.png</circleIconAssetId>
+			<squareIconAssetId>a/fs/5050010.png</squareIconAssetId>
+		</color>
+		<color>
+			<id>purple</id>
+			<iconAssetId>a/fs/4mo0011.png</iconAssetId>
+			<smallAssetId>a/fs/4mo0011.png</smallAssetId>
+			<largeAssetId>a/fs/4mt0011.png</largeAssetId>
+			<bundleAssetId>a/fs/55s0010.png</bundleAssetId>
+			<crateAssetId>a/fs/55q0010.png</crateAssetId>
+			<circleIconAssetId>a/fs/54q0010.png</circleIconAssetId>
+			<squareIconAssetId>a/fs/5650010.png</squareIconAssetId>
+		</color>
+		<color>
+			<id>red</id>
+			<iconAssetId>a/fs/45q0011.png</iconAssetId>
+			<smallAssetId>a/fs/45q0011.png</smallAssetId>
+			<largeAssetId>a/fs/45q0009.png</largeAssetId>
+			<bundleAssetId>a/fs/55t0010.png</bundleAssetId>
+			<crateAssetId>a/fs/55r0010.png</crateAssetId>
+			<circleIconAssetId>a/fs/54m0008.png</circleIconAssetId>
+			<squareIconAssetId>a/fs/5150010.png</squareIconAssetId>
+		</color>
+		<color>
+			<id>yellow</id>
+			<iconAssetId>a/fs/4mw0011.png</iconAssetId>
+			<smallAssetId>a/fs/4mw0011.png</smallAssetId>
+			<largeAssetId>a/fs/4mw0009.png</largeAssetId>
+			<bundleAssetId>a/fs/55x0010.png</bundleAssetId>
+			<crateAssetId>a/fs/55w0010.png</crateAssetId>
+			<circleIconAssetId>a/fs/54v0008.png</circleIconAssetId>
+			<squareIconAssetId>a/fs/5250010.png</squareIconAssetId>
+		</color>
+	</uIsoColors>
+</data>
