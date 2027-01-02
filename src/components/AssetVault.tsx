@@ -73,13 +73,25 @@ export const AssetVault: React.FC<AssetVaultProps> = ({
       if (identifiedOnly && !item.isIdentified) return false;
       if (hideDuplicates && item.duplicateOf !== null) return false;
       if (q) {
+        const wiki = item.wikiMeta;
         return (
           item.displayName.toLowerCase().includes(q) ||
           item.name.toLowerCase().includes(q) ||
           item.group.toLowerCase().includes(q) ||
           item.notes.toLowerCase().includes(q) ||
           item.waveLabel.toLowerCase().includes(q) ||
-          (item.assetNumericId !== null && String(item.assetNumericId).includes(q))
+          (item.assetNumericId !== null && String(item.assetNumericId).includes(q)) ||
+          Boolean(
+            wiki &&
+              (wiki.owner.toLowerCase().includes(q) ||
+                wiki.abilityName.toLowerCase().includes(q) ||
+                wiki.heroClass.toLowerCase().includes(q) ||
+                wiki.types.some((t) => t.toLowerCase().includes(q)) ||
+                wiki.passives.some((p) => p.name.toLowerCase().includes(q)) ||
+                wiki.effects.some(
+                  (ef) => ef.name.toLowerCase().includes(q) || ef.description.toLowerCase().includes(q),
+                )),
+          )
         );
       }
       return true;
@@ -485,10 +497,10 @@ export const AssetVault: React.FC<AssetVaultProps> = ({
           onClick={() => setInspected(null)}
         >
           <div
-            className="bg-[#0d1422] border border-slate-700 rounded-2xl max-w-3xl w-full overflow-hidden shadow-2xl"
+            className="bg-[#0d1422] border border-slate-700 rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="flex items-center justify-between px-5 py-3.5 border-b border-slate-800 bg-[#0a101b]">
+            <div className="flex items-center justify-between px-5 py-3.5 border-b border-slate-800 bg-[#0a101b] sticky top-0 z-10">
               <div className="min-w-0">
                 <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-wider text-sky-400">
                   <span>{inspected.group}</span>
@@ -640,6 +652,130 @@ export const AssetVault: React.FC<AssetVaultProps> = ({
                 </div>
               </div>
             </div>
+
+            {/* Structured Wiki Moveset, Passives & Effects Card */}
+            {inspected.wikiMeta && (
+              <div className="border-t border-slate-800 bg-[#090e18] p-5 space-y-4 text-xs">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="text-[11px] font-bold uppercase tracking-wider text-amber-300">
+                      {inspected.wikiMeta.owner}
+                    </span>
+                    <span className="text-slate-600">•</span>
+                    <span className="text-sky-300 font-semibold">
+                      {inspected.wikiMeta.heroClass}
+                    </span>
+                    <span className="text-slate-600">•</span>
+                    <span className="text-slate-300 font-mono">
+                      Lv.{inspected.wikiMeta.unlockLevel} Unlock
+                    </span>
+                  </div>
+                  {inspected.wikiMeta.mae !== undefined && (
+                    <span className="font-mono text-[11px] text-emerald-300">
+                      Wiki Pixel Match MAE {inspected.wikiMeta.mae.toFixed(2)}
+                    </span>
+                  )}
+                </div>
+
+                <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2">
+                  <div className="rounded-lg bg-[#0d1422] border border-slate-800 p-2">
+                    <div className="text-[10px] uppercase text-slate-500 font-semibold">Types</div>
+                    <div className="text-slate-200 font-medium mt-0.5 truncate" title={inspected.wikiMeta.types.join(', ')}>
+                      {inspected.wikiMeta.types.join(', ') || '—'}
+                    </div>
+                  </div>
+                  <div className="rounded-lg bg-[#0d1422] border border-slate-800 p-2">
+                    <div className="text-[10px] uppercase text-slate-500 font-semibold">Target</div>
+                    <div className="text-slate-200 font-medium mt-0.5 truncate">
+                      {inspected.wikiMeta.target || '—'}
+                    </div>
+                  </div>
+                  <div className="rounded-lg bg-[#0d1422] border border-slate-800 p-2">
+                    <div className="text-[10px] uppercase text-slate-500 font-semibold">Stamina</div>
+                    <div className="text-sky-300 font-mono font-semibold mt-0.5">
+                      {inspected.wikiMeta.stamina || '—'}
+                    </div>
+                  </div>
+                  <div className="rounded-lg bg-[#0d1422] border border-slate-800 p-2">
+                    <div className="text-[10px] uppercase text-slate-500 font-semibold">Cooldown</div>
+                    <div className="text-slate-200 font-mono mt-0.5">
+                      {inspected.wikiMeta.cooldown || 'None'}
+                    </div>
+                  </div>
+                  <div className="rounded-lg bg-[#0d1422] border border-slate-800 p-2">
+                    <div className="text-[10px] uppercase text-slate-500 font-semibold">Hits</div>
+                    <div className="text-slate-200 font-mono mt-0.5">
+                      {inspected.wikiMeta.hits || '1'}
+                    </div>
+                  </div>
+                  <div className="rounded-lg bg-[#0d1422] border border-slate-800 p-2">
+                    <div className="text-[10px] uppercase text-slate-500 font-semibold">Hit / Crit</div>
+                    <div className="text-amber-200 font-mono mt-0.5 truncate">
+                      {inspected.wikiMeta.hitCrit || '—'}
+                    </div>
+                  </div>
+                </div>
+
+                {inspected.wikiMeta.effects.length > 0 && (
+                  <div className="space-y-2">
+                    <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                      Ability Effects, Buffs &amp; Debuffs ({inspected.wikiMeta.effects.length})
+                    </div>
+                    <div className="grid sm:grid-cols-2 gap-2">
+                      {inspected.wikiMeta.effects.map((ef, i) => {
+                        const tone =
+                          ef.kind === 'debuff'
+                            ? 'border-rose-500/45 bg-rose-950/35 text-rose-100'
+                            : ef.kind === 'buff'
+                              ? 'border-emerald-500/45 bg-emerald-950/35 text-emerald-100'
+                              : ef.kind === 'heroic'
+                                ? 'border-amber-400/50 bg-amber-950/35 text-amber-100'
+                                : 'border-sky-500/40 bg-sky-950/30 text-sky-100';
+                        return (
+                          <div
+                            key={`${ef.name}-${i}`}
+                            className={`rounded-lg border p-2.5 space-y-1 ${tone}`}
+                          >
+                            <div className="flex items-center justify-between gap-2">
+                              <span className="font-bold">{ef.name}</span>
+                              <span className="text-[10px] uppercase tracking-wider opacity-80 font-mono shrink-0">
+                                {ef.scope ? `${ef.scope} · ` : ''}
+                                {ef.turns ? `${ef.turns}t ` : ''}
+                                {ef.kind}
+                              </span>
+                            </div>
+                            <p className="text-[11px] leading-relaxed text-slate-200/90">
+                              {ef.description || 'Verified MAA Wiki effect.'}
+                            </p>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </div>
+                )}
+
+                {inspected.wikiMeta.passives.length > 0 && (
+                  <div className="space-y-2">
+                    <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                      Hero Passives ({inspected.wikiMeta.passives.length})
+                    </div>
+                    <div className="grid sm:grid-cols-2 gap-2">
+                      {inspected.wikiMeta.passives.map((p, i) => (
+                        <div
+                          key={`${p.name}-${i}`}
+                          className="rounded-lg border border-indigo-500/35 bg-indigo-950/25 p-2.5 space-y-1"
+                        >
+                          <div className="font-bold text-indigo-200">{p.name}</div>
+                          <p className="text-[11px] leading-relaxed text-slate-300">
+                            {p.description}
+                          </p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </div>
+            )}
           </div>
         </div>
       )}

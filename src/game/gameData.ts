@@ -621,8 +621,8 @@ export const HERO_ROSTER: HeroDefinition[] = [
     cpCost: 0,
     starter: true,
     baseStats: { health: 420, stamina: 120, attack: 98, defense: 66, accuracy: 96, evasion: 78 },
-    passiveName: 'Arc Reactor',
-    passiveDesc: 'Starts shielded. Unibeam & Missile Barrage scale with Lock-On.',
+    passiveName: 'Auto-Targeting Interface · Flying',
+    passiveDesc: 'Chance for attacks to have 100% chance to hit and crit with True Strike. Immune to most ground attacks.',
     abilities: [
       {
         id: 'im-1',
@@ -688,8 +688,8 @@ export const HERO_ROSTER: HeroDefinition[] = [
     cpCost: 0,
     starter: true,
     baseStats: { health: 400, stamina: 118, attack: 90, defense: 64, accuracy: 100, evasion: 90 },
-    passiveName: 'Mock Combat',
-    passiveDesc: 'Changes class to counter attackers and exploits debuffs.',
+    passiveName: 'Mock Combat · Tactical Insight',
+    passiveDesc: "When attacked, changes class to the attacker's counter-class. Chance to gain an extra turn when changing classes.",
     abilities: [
       {
         id: 'mb-1',
@@ -765,8 +765,8 @@ export const HERO_ROSTER: HeroDefinition[] = [
     cpCost: 15,
     starter: false,
     baseStats: { health: 485, stamina: 118, attack: 92, defense: 84, accuracy: 96, evasion: 84 },
-    passiveName: 'Sentinel of Liberty',
-    passiveDesc: 'Tactician extra turn vs Blasters & Heroic Shield Guard.',
+    passiveName: 'Defensive Stance · Inspiring Leadership',
+    passiveDesc: 'Chance to block attacks for reduced damage. Grants all allies bonus Attack, Defense, Accuracy, and Evasion.',
     abilities: [
       {
         id: 'ca-1',
@@ -836,8 +836,8 @@ export const HERO_ROSTER: HeroDefinition[] = [
     cpCost: 25,
     starter: false,
     baseStats: { health: 415, stamina: 126, attack: 95, defense: 62, accuracy: 102, evasion: 108 },
-    passiveName: 'Spider-Sense',
-    passiveDesc: 'Elite Evasion and Combat Reflexes counter-attacks vs Tacticians.',
+    passiveName: 'Great Responsibility · Great Power',
+    passiveDesc: 'Chance to protect allies by taking single-target attacks and countering. Grants stacking stat bonuses after Spider-Man actions.',
     abilities: [
       {
         id: 'sm-1',
@@ -906,8 +906,8 @@ export const HERO_ROSTER: HeroDefinition[] = [
     cpCost: 20,
     starter: false,
     baseStats: { health: 435, stamina: 118, attack: 99, defense: 68, accuracy: 108, evasion: 96 },
-    passiveName: 'Man Without Fear',
-    passiveDesc: 'Radar Sense accuracy & Scrapper Follow-Up vs Infiltrators.',
+    passiveName: 'Blindsight · Man Without Fear',
+    passiveDesc: 'Immune to blind and can hit invisible or hidden targets. Immune to Fear effects.',
     abilities: [
       {
         id: 'dd-1',
@@ -981,8 +981,8 @@ export const HERO_ROSTER: HeroDefinition[] = [
     cpCost: 20,
     starter: false,
     baseStats: { health: 475, stamina: 118, attack: 95, defense: 74, accuracy: 96, evasion: 84 },
-    passiveName: 'Generalized',
-    passiveDesc: 'Agile Generalist scientist with literary-named combat moves.',
+    passiveName: 'Bleak House · Catch-22',
+    passiveDesc: "After any enemy attacks, chance to make all allies' next attack a guaranteed crit. Gains Attack on non-attacking turns.",
     abilities: [
       {
         id: 'be-1',
@@ -1050,8 +1050,8 @@ export const HERO_ROSTER: HeroDefinition[] = [
     cpCost: 30,
     starter: false,
     baseStats: { health: 430, stamina: 130, attack: 106, defense: 64, accuracy: 100, evasion: 92 },
-    passiveName: 'Soul Charge',
-    passiveDesc: 'Scrapper ruler of Limbo. Builds Heroic Soul Charges for Unleash Hell.',
+    passiveName: 'Ruler of Limbo · Phoenix Potential',
+    passiveDesc: 'Chance when attacking or attacked to summon a demon. Allies may unleash Phoenix fire damage each turn.',
     abilities: [
       {
         id: 'mg-1',
@@ -1124,8 +1124,8 @@ export const HERO_ROSTER: HeroDefinition[] = [
     cpCost: 28,
     starter: false,
     baseStats: { health: 465, stamina: 120, attack: 102, defense: 60, accuracy: 96, evasion: 84 },
-    passiveName: 'Healing Factor Thingie',
-    passiveDesc: 'Regenerates every mission. Master of multi-hit & Boon Buster.',
+    passiveName: 'Healing Factor Thingie · Laptop',
+    passiveDesc: 'Grants regeneration when hit and may survive lethal blows at 1% HP. Checking the net while waiting for his turn.',
     abilities: [
       {
         id: 'dp-1',
@@ -1195,8 +1195,8 @@ export const HERO_ROSTER: HeroDefinition[] = [
     cpCost: 26,
     starter: false,
     baseStats: { health: 495, stamina: 118, attack: 98, defense: 76, accuracy: 96, evasion: 84 },
-    passiveName: 'Absorb Class',
-    passiveDesc: 'Generalist who copies target class with Absorb Power.',
+    passiveName: 'Flying · Southern Hospitality · Ubiquitous Power',
+    passiveDesc: 'Immune to most ground attacks. Chance to counter with Absorb Power. Increases all stats.',
     abilities: [
       {
         id: 'rg-1',
@@ -1266,8 +1266,8 @@ export const HERO_ROSTER: HeroDefinition[] = [
     cpCost: 22,
     starter: false,
     baseStats: { health: 445, stamina: 126, attack: 90, defense: 74, accuracy: 100, evasion: 86 },
-    passiveName: 'Calculated Genius',
-    passiveDesc: 'Tactician extra turns vs Blasters & Bifurcator team energize.',
+    passiveName: 'Critical Thinking · Malleable',
+    passiveDesc: 'Attacks have a chance to cause Weak Point, making the next attack a crit. May reduce damage from non-energy attacks.',
     abilities: [
       {
         id: 'mr-1',

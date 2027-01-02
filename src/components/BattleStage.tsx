@@ -22,6 +22,8 @@ import type {
   MissionDefinition,
   ScoreBreakdownItem,
   StatusEffectKey,
+  WikiHeroMoveset,
+  WikiStatusEffect,
 } from '../types';
 import {
   assetAbilityUrl,
@@ -507,7 +509,30 @@ export const BattleStage: React.FC<BattleStageProps> = ({
   );
   const [activeUid, setActiveUid] = useState<string | null>(null);
   const [selectedAbilityId, setSelectedAbilityId] = useState<string | null>(null);
+  const [hoveredAbilityId, setHoveredAbilityId] = useState<string | null>(null);
+  const [wikiCatalog, setWikiCatalog] = useState<{
+    movesets: Record<string, WikiHeroMoveset>;
+    statusEffects: Record<string, WikiStatusEffect>;
+  } | null>(null);
   const [popups, setPopups] = useState<FloatingPopup[]>([]);
+
+  useEffect(() => {
+    let alive = true;
+    fetch('/api/wiki-catalog')
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (alive && data && data.movesets && data.statusEffects) {
+          setWikiCatalog({
+            movesets: data.movesets,
+            statusEffects: data.statusEffects,
+          });
+        }
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, []);
   const [animMap, setAnimMap] = useState<Record<string, 'lunge-r' | 'lunge-l' | 'shake'>>({});
   const [combatLog, setCombatLog] = useState<string[]>([
     `Deployed to ${mission.code}: ${mission.title} (${mission.location})`,
@@ -1811,105 +1836,220 @@ export const BattleStage: React.FC<BattleStageProps> = ({
       {/* Bottom Tactical Action Bar */}
       <div className="px-4 py-3.5 bg-[#0a111d] border-t border-slate-800">
         {activeUnit && activeUnit.side === 'ally' && !['victory', 'defeat', 'roulette'].includes(phase) ? (
-          <div className="flex flex-col lg:flex-row items-stretch lg:items-center gap-4">
-            <div className="flex items-center gap-3 shrink-0 lg:w-52">
-              <Shield className="w-5 h-5 text-sky-400 shrink-0" />
-              <div className="min-w-0">
-                <p className="text-xs font-bold text-white truncate">{activeUnit.name}&apos;s Turn</p>
-                <p className="text-[11px] text-slate-400 truncate">
-                  {activeUnit.usedQuickActionThisTurn
-                    ? 'Quick Action used · pick attack'
-                    : selectedAbility?.isQuickAction
-                      ? 'Quick Action: keeps your turn!'
-                      : 'Click target or press Execute'}
-                </p>
-              </div>
-            </div>
+          (() => {
+            const inspectedAbility =
+              activeUnit.abilities.find((a) => a.id === hoveredAbilityId) ?? selectedAbility ?? null;
+            const wikiHeroKey =
+              activeUnit.name === 'Mister Fantastic' ? 'Mr. Fantastic' : activeUnit.name;
+            const wikiHero = wikiCatalog?.movesets[wikiHeroKey];
+            const wikiAbility = wikiHero?.abilities.find(
+              (a) => a.name.toLowerCase() === inspectedAbility?.name.toLowerCase(),
+            );
+            const fallbackHero = !activeUnit.isAgent ? HERO_BY_ID.get(activeUnit.templateId) : undefined;
+            const passiveChips = wikiHero
+              ? wikiHero.passives.map((pName) => ({
+                  name: pName,
+                  desc: wikiCatalog?.statusEffects[pName]?.description ?? fallbackHero?.passiveDesc ?? '',
+                }))
+              : fallbackHero
+                ? [{ name: fallbackHero.passiveName, desc: fallbackHero.passiveDesc }]
+                : [];
+            const effectChips = wikiAbility
+              ? wikiAbility.effects.map((ef) => {
+                  const meta = wikiCatalog?.statusEffects[ef.name];
+                  return {
+                    key: `${ef.name}-${ef.scope}`,
+                    name: ef.name,
+                    scope: ef.scope,
+                    kind: meta?.kind ?? 'special',
+                    turns: meta?.turns ?? '',
+                    desc: meta?.description ?? '',
+                  };
+                })
+              : (inspectedAbility?.effects ?? []).map((ef, i) => {
+                  const meta = STATUS_META[ef.key];
+                  return {
+                    key: `${ef.key}-${i}`,
+                    name: meta?.label ?? ef.key,
+                    scope: ef.target === 'target' ? '1 Foe' : ef.target === 'self' ? 'Self' : ef.target === 'all_enemies' ? 'All Foes' : 'All Allies',
+                    kind: meta?.isDebuff ? 'debuff' : meta?.category === 'heroic' ? 'heroic' : 'buff',
+                    turns: ef.turns ? String(ef.turns) : '',
+                    desc: meta?.desc ?? '',
+                  };
+                });
 
-            <div className="flex-1 grid grid-cols-2 sm:grid-cols-4 gap-2">
-              {activeUnit.abilities.map((ab, idx) => {
-                const cd = activeUnit.cooldowns[ab.id] ?? 0;
-                const noStam = activeUnit.stamina < ab.staminaCost;
-                const quickUsed = Boolean(ab.isQuickAction && activeUnit.usedQuickActionThisTurn);
-                const disabled = cd > 0 || noStam || quickUsed || phase !== 'active';
-                const isSelected = selectedAbilityId === ab.id;
-                return (
-                  <button
-                    key={ab.id}
-                    disabled={disabled}
-                    onClick={() => {
-                      playClick();
-                      setSelectedAbilityId(ab.id);
-                      if (
-                        isSelected &&
-                        (ab.target === 'self' || ab.target === 'all_allies' || ab.target === 'all_enemies')
-                      ) {
-                        executeAbility(activeUnit.uid, ab, activeUnit.uid);
-                      }
-                    }}
-                    className={`p-2 rounded-lg border text-left flex items-center gap-2.5 transition cursor-pointer disabled:opacity-45 disabled:cursor-not-allowed ${
-                      isSelected
-                        ? 'border-amber-400 bg-amber-500/15'
-                        : 'border-slate-700 bg-slate-900/90 hover:border-sky-400/70'
-                    }`}
-                  >
-                    <div className="relative w-10 h-10 rounded overflow-hidden border border-slate-700 shrink-0 bg-slate-950">
-                      <img src={assetAbilityUrl(ab.iconFile)} alt={ab.name} referrerPolicy="no-referrer" className="w-full h-full object-cover pixelated" />
-                      {cd > 0 && (
-                        <div className="absolute inset-0 bg-slate-950/80 flex items-center justify-center text-xs font-bold text-amber-300">
-                          {cd}
+            return (
+              <div className="space-y-2.5">
+                <div className="flex flex-col lg:flex-row items-stretch lg:items-center gap-4">
+                  <div className="flex items-center gap-3 shrink-0 lg:w-52">
+                    <Shield className="w-5 h-5 text-sky-400 shrink-0" />
+                    <div className="min-w-0">
+                      <p className="text-xs font-bold text-white truncate">{activeUnit.name}&apos;s Turn</p>
+                      <p className="text-[11px] text-slate-400 truncate">
+                        {activeUnit.usedQuickActionThisTurn
+                          ? 'Quick Action used · pick attack'
+                          : selectedAbility?.isQuickAction
+                            ? 'Quick Action: keeps your turn!'
+                            : 'Click target or press Execute'}
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="flex-1 grid grid-cols-2 sm:grid-cols-4 gap-2">
+                    {activeUnit.abilities.map((ab, idx) => {
+                      const cd = activeUnit.cooldowns[ab.id] ?? 0;
+                      const noStam = activeUnit.stamina < ab.staminaCost;
+                      const quickUsed = Boolean(ab.isQuickAction && activeUnit.usedQuickActionThisTurn);
+                      const disabled = cd > 0 || noStam || quickUsed || phase !== 'active';
+                      const isSelected = selectedAbilityId === ab.id;
+                      return (
+                        <button
+                          key={ab.id}
+                          disabled={disabled}
+                          onMouseEnter={() => setHoveredAbilityId(ab.id)}
+                          onMouseLeave={() => setHoveredAbilityId(null)}
+                          onClick={() => {
+                            playClick();
+                            setSelectedAbilityId(ab.id);
+                            if (
+                              isSelected &&
+                              (ab.target === 'self' || ab.target === 'all_allies' || ab.target === 'all_enemies')
+                            ) {
+                              executeAbility(activeUnit.uid, ab, activeUnit.uid);
+                            }
+                          }}
+                          className={`p-2 rounded-lg border text-left flex items-center gap-2.5 transition cursor-pointer disabled:opacity-45 disabled:cursor-not-allowed ${
+                            isSelected
+                              ? 'border-amber-400 bg-amber-500/15'
+                              : 'border-slate-700 bg-slate-900/90 hover:border-sky-400/70'
+                          }`}
+                        >
+                          <div className="relative w-10 h-10 rounded overflow-hidden border border-slate-700 shrink-0 bg-slate-950">
+                            <img src={assetAbilityUrl(ab.iconFile)} alt={ab.name} referrerPolicy="no-referrer" className="w-full h-full object-cover pixelated" />
+                            {cd > 0 && (
+                              <div className="absolute inset-0 bg-slate-950/80 flex items-center justify-center text-xs font-bold text-amber-300">
+                                {cd}
+                              </div>
+                            )}
+                          </div>
+                          <div className="min-w-0 flex-1">
+                            <div className="flex items-center justify-between gap-1">
+                              <span className="text-[11px] font-bold text-white truncate">{ab.name}</span>
+                              <span className="text-[10px] font-mono text-slate-400">{idx + 1}</span>
+                            </div>
+                            <p className="text-[10px] text-slate-400 truncate">
+                              {ab.isQuickAction ? 'QUICK · ' : ''}{ab.staminaCost} STA
+                            </p>
+                            <p className="text-[10px] text-sky-300 truncate">
+                              {ab.target === 'all_enemies'
+                                ? 'All Foes'
+                                : ab.target === 'all_allies'
+                                  ? 'All Allies'
+                                  : ab.target === 'self'
+                                    ? 'Self'
+                                    : ab.target === 'ally'
+                                      ? '1 Ally'
+                                      : '1 Foe'}
+                            </p>
+                          </div>
+                        </button>
+                      );
+                    })}
+                  </div>
+
+                  <div className="flex sm:flex-col gap-2 shrink-0">
+                    {selectedAbility &&
+                      (selectedAbility.target === 'self' ||
+                        selectedAbility.target === 'all_allies' ||
+                        selectedAbility.target === 'all_enemies') && (
+                        <button
+                          disabled={phase !== 'active'}
+                          onClick={() => executeAbility(activeUnit.uid, selectedAbility, activeUnit.uid)}
+                          className="flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-extrabold cursor-pointer whitespace-nowrap"
+                        >
+                          <Zap className="w-3.5 h-3.5" />
+                          Execute
+                        </button>
+                      )}
+                    <button
+                      disabled={phase !== 'active'}
+                      onClick={handleRecharge}
+                      className="flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-600 text-sky-200 text-xs font-semibold cursor-pointer whitespace-nowrap"
+                    >
+                      <BatteryCharging className="w-3.5 h-3.5" />
+                      Recharge (R)
+                    </button>
+                  </div>
+                </div>
+
+                {/* Passive & Ability Descriptor / Debuff Strip */}
+                {(inspectedAbility || passiveChips.length > 0) && (
+                  <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-2 pt-2 border-t border-slate-800/80 text-[11px]">
+                    <div className="min-w-0 flex-1 space-y-1">
+                      {inspectedAbility && (
+                        <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                          <span className="font-bold text-amber-200">{inspectedAbility.name}</span>
+                          <span className="text-slate-400 font-mono">
+                            {wikiAbility?.types.length
+                              ? wikiAbility.types.join(' / ')
+                              : inspectedAbility.damageType}
+                            {wikiAbility?.hits ? ` · ${wikiAbility.hits}` : inspectedAbility.hits && inspectedAbility.hits > 1 ? ` · ${inspectedAbility.hits} hits` : ''}
+                            {wikiAbility?.hitCrit ? ` · ${wikiAbility.hitCrit}` : ''}
+                            {inspectedAbility.cooldown > 0 ? ` · ${inspectedAbility.cooldown}t CD` : ''}
+                          </span>
+                          <span className="text-slate-300 truncate max-w-xl" title={inspectedAbility.description}>
+                            — {inspectedAbility.description}
+                          </span>
+                        </div>
+                      )}
+                      {effectChips.length > 0 && (
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          {effectChips.map((ef) => {
+                            const tone =
+                              ef.kind === 'debuff'
+                                ? 'border-rose-500/50 bg-rose-950/45 text-rose-200'
+                                : ef.kind === 'buff'
+                                  ? 'border-emerald-500/50 bg-emerald-950/40 text-emerald-200'
+                                  : ef.kind === 'heroic'
+                                    ? 'border-amber-400/55 bg-amber-950/40 text-amber-200'
+                                    : 'border-sky-500/45 bg-sky-950/35 text-sky-200';
+                            return (
+                              <span
+                                key={ef.key}
+                                title={ef.desc || ef.name}
+                                className={`px-2 py-0.5 rounded border text-[10px] font-semibold cursor-help ${tone}`}
+                              >
+                                {ef.name}
+                                {ef.turns ? ` (${ef.turns}t)` : ''}
+                                {ef.scope ? ` · ${ef.scope}` : ''}
+                              </span>
+                            );
+                          })}
                         </div>
                       )}
                     </div>
-                    <div className="min-w-0 flex-1">
-                      <div className="flex items-center justify-between gap-1">
-                        <span className="text-[11px] font-bold text-white truncate">{ab.name}</span>
-                        <span className="text-[10px] font-mono text-slate-400">{idx + 1}</span>
-                      </div>
-                      <p className="text-[10px] text-slate-400 truncate">
-                        {ab.isQuickAction ? 'QUICK · ' : ''}{ab.staminaCost} STA
-                      </p>
-                      <p className="text-[10px] text-sky-300 truncate">
-                        {ab.target === 'all_enemies'
-                          ? 'All Foes'
-                          : ab.target === 'all_allies'
-                            ? 'All Allies'
-                            : ab.target === 'self'
-                              ? 'Self'
-                              : ab.target === 'ally'
-                                ? '1 Ally'
-                                : '1 Foe'}
-                      </p>
-                    </div>
-                  </button>
-                );
-              })}
-            </div>
 
-            <div className="flex sm:flex-col gap-2 shrink-0">
-              {selectedAbility &&
-                (selectedAbility.target === 'self' ||
-                  selectedAbility.target === 'all_allies' ||
-                  selectedAbility.target === 'all_enemies') && (
-                  <button
-                    disabled={phase !== 'active'}
-                    onClick={() => executeAbility(activeUnit.uid, selectedAbility, activeUnit.uid)}
-                    className="flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-extrabold cursor-pointer whitespace-nowrap"
-                  >
-                    <Zap className="w-3.5 h-3.5" />
-                    Execute
-                  </button>
+                    {passiveChips.length > 0 && (
+                      <div className="flex flex-wrap items-center gap-1.5 shrink-0">
+                        <span className="text-[10px] uppercase tracking-wider text-slate-500 font-bold">
+                          Passives:
+                        </span>
+                        {passiveChips.map((p) => (
+                          <span
+                            key={p.name}
+                            title={p.desc || p.name}
+                            className="px-2 py-0.5 rounded border border-indigo-400/40 bg-indigo-950/40 text-indigo-200 text-[10px] font-semibold cursor-help"
+                          >
+                            {p.name}
+                          </span>
+                        ))}
+                      </div>
+                    )}
+                  </div>
                 )}
-              <button
-                disabled={phase !== 'active'}
-                onClick={handleRecharge}
-                className="flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-600 text-sky-200 text-xs font-semibold cursor-pointer whitespace-nowrap"
-              >
-                <BatteryCharging className="w-3.5 h-3.5" />
-                Recharge (R)
-              </button>
-            </div>
-          </div>
+              </div>
+            );
+          })()
         ) : (
           <div className="flex items-center justify-between text-xs text-slate-400 py-1.5">
             <span>{activeUnit ? `${activeUnit.name} is acting...` : 'Preparing turn order...'}</span>

@@ -1,0 +1,3560 @@
+{
+  "A Clean Slate": {
+    "description": "While I'm at it, might as well get rid of all those nasty debuffs",
+    "kind": "special",
+    "name": "A Clean Slate",
+    "turns": ""
+  },
+  "A Shot At Redemption": {
+    "description": "Returns to full Health and grants Become The Hero when attacked and Health is reduced to 0; Consumed when Health is reduced to 0",
+    "kind": "special",
+    "name": "A Shot At Redemption",
+    "turns": ""
+  },
+  "Absorb Class": {
+    "description": "Gains the positive aspects of the target's class, Chance to stun target",
+    "kind": "buff",
+    "name": "Absorb Class",
+    "turns": ""
+  },
+  "Absorb Energy": {
+    "description": "Reduces incoming Energy damage and converts a portion into restored Stamina or boosted Attack.",
+    "kind": "buff",
+    "name": "Absorb Energy",
+    "turns": ""
+  },
+  "Acorn Power": {
+    "description": "Increases attack; Chance per stack to counter when any ally is attacked; Stacks up to 5 times",
+    "kind": "buff",
+    "name": "Acorn Power",
+    "turns": "3 rounds"
+  },
+  "Act of Valor": {
+    "description": "Deals extra damage for each stack of Valor",
+    "kind": "special",
+    "name": "Act of Valor",
+    "turns": ""
+  },
+  "Adamantium": {
+    "description": "Attacks ignore the defense stat; Attacks do not bypass shields",
+    "kind": "special",
+    "name": "Adamantium",
+    "turns": ""
+  },
+  "Advantage": {
+    "description": "Deals additional damage to enemies with Flustered, Perplexed, Immobilized and Shaken",
+    "kind": "special",
+    "name": "Advantage",
+    "turns": ""
+  },
+  "Afterburners": {
+    "description": "Grants an extra turn",
+    "kind": "buff",
+    "name": "Afterburners",
+    "turns": ""
+  },
+  "Aftershock": {
+    "description": "Deals Ground Damage to affected character's team before the next action; Removed after Aftershock is triggered",
+    "kind": "debuff",
+    "name": "Aftershock",
+    "turns": "2 rounds"
+  },
+  "Agile": {
+    "description": "Evasion increased by 25%",
+    "kind": "buff",
+    "name": "Agile",
+    "turns": "3 rounds"
+  },
+  "Agony": {
+    "description": "Suppresses most effects that prevent or remove debuffs",
+    "kind": "debuff",
+    "name": "Agony",
+    "turns": "1 round"
+  },
+  "Always Prepared": {
+    "description": "Gains a random buff at the start of each round",
+    "kind": "special",
+    "name": "Always Prepared",
+    "turns": ""
+  },
+  "Amazing Spider-Sense": {
+    "description": "Chance to Evade and apply Dizzy",
+    "kind": "special",
+    "name": "Amazing Spider-Sense",
+    "turns": ""
+  },
+  "Amber": {
+    "description": "Petrifies the target in amber over time; Prevents Counter-Attacks, Follow-Ups, and Protects; Second application causes Exhausted; Third application causes Stun and guaranteed critical hits",
+    "kind": "debuff",
+    "name": "Amber",
+    "turns": ""
+  },
+  "Ambient Particles": {
+    "description": "Reduces damage received by 5%; This effect stacks up to 10 times",
+    "kind": "buff",
+    "name": "Ambient Particles",
+    "turns": ""
+  },
+  "Ammo Cell": {
+    "description": "Ammunition for some weapons, very technical; Grants an Extra Turn on actions that require Ammo Cells",
+    "kind": "buff",
+    "name": "Ammo Cell",
+    "turns": ""
+  },
+  "Anger Management": {
+    "description": "Anger Management -",
+    "kind": "special",
+    "name": "Anger Management",
+    "turns": ""
+  },
+  "Anger Unleashed": {
+    "description": "Consumes one Hulk Up to deal extra damage",
+    "kind": "special",
+    "name": "Anger Unleashed",
+    "turns": ""
+  },
+  "Anti-Matter Reserve": {
+    "description": "Consumes all stacks of Anti-Matter",
+    "kind": "special",
+    "name": "Anti-Matter Reserve",
+    "turns": ""
+  },
+  "Antimatter": {
+    "description": "Reduces damage and increases evasion",
+    "kind": "buff",
+    "name": "Antimatter",
+    "turns": ""
+  },
+  "Antimatter Generator": {
+    "description": "Generates Antimatter per turn",
+    "kind": "special",
+    "name": "Antimatter Generator",
+    "turns": ""
+  },
+  "Antimatter Reconstruction": {
+    "description": "{{{Section 2}}}",
+    "kind": "buff",
+    "name": "Antimatter Reconstruction",
+    "turns": ""
+  },
+  "Antimatter Stabilization": {
+    "description": "{{{Section 2}}}",
+    "kind": "buff",
+    "name": "Antimatter Stabilization",
+    "turns": ""
+  },
+  "Ants!": {
+    "description": "Ant attacks have a high chance to crit and do not trigger counter or retaliation effects; This counts as a Summon ability",
+    "kind": "special",
+    "name": "Ants!",
+    "turns": ""
+  },
+  "Apply Pressure": {
+    "description": "Bleeding only persists for a single turn.",
+    "kind": "special",
+    "name": "Apply Pressure",
+    "turns": ""
+  },
+  "Arc Lightning": {
+    "description": "Applies Static Charge to all enemies if Storm has Elemental Mastery",
+    "kind": "special",
+    "name": "Arc Lightning",
+    "turns": ""
+  },
+  "Art of the Hunt": {
+    "description": "Chance to pre-emptively counter an enemy attack, applying Bleeding; Counter-attacks when an enemy with Mark of the Huntress attacks, applying Flanked",
+    "kind": "special",
+    "name": "Art of the Hunt",
+    "turns": ""
+  },
+  "Asgard's Assassin": {
+    "description": "Immune to Burning, Chilled, Poisoned, and Radiation; Gains health and stamina whenever an enemy is defeated",
+    "kind": "special",
+    "name": "Asgard's Assassin",
+    "turns": ""
+  },
+  "Asgardian": {
+    "description": "Immune to Burning, Chilled, Poison, and Radiation",
+    "kind": "special",
+    "name": "Asgardian",
+    "turns": ""
+  },
+  "Asgardian Ambassador": {
+    "description": "Immune to Burning, Chilled, Poisoned, and Radiation",
+    "kind": "special",
+    "name": "Asgardian Ambassador",
+    "turns": ""
+  },
+  "At the Crossroads": {
+    "description": "Heals all allies",
+    "kind": "buff",
+    "name": "At the Crossroads",
+    "turns": ""
+  },
+  "Attuned": {
+    "description": "Takes reduced damage from follow-up and counter attacks.",
+    "kind": "special",
+    "name": "Attuned",
+    "turns": ""
+  },
+  "Auto-Targeting Interface": {
+    "description": "Chance for attacks to have 100% chance to hit and crit and gain True Strike",
+    "kind": "special",
+    "name": "Auto-Targeting Interface",
+    "turns": ""
+  },
+  "Avatar of Oblivion": {
+    "description": "Immune to Demise, Despair and Doom",
+    "kind": "special",
+    "name": "Avatar of Oblivion",
+    "turns": ""
+  },
+  "Aw, Nuts!": {
+    "description": "• Has a 25% chance to miss",
+    "kind": "debuff",
+    "name": "Aw, Nuts!",
+    "turns": ""
+  },
+  "Babe With the Power": {
+    "description": "Replaces Macabre Fandango with Dance Magic Dance; Returns to Macabre Fandango after using Dance Magic Dance",
+    "kind": "special",
+    "name": "Babe With the Power",
+    "turns": ""
+  },
+  "Bane": {
+    "description": "Taking additional damage from Magic attacks and effects",
+    "kind": "debuff",
+    "name": "Bane",
+    "turns": "3 turns"
+  },
+  "Bared Fangs": {
+    "description": "Ka-Zar and Zabu counter enemy attacks",
+    "kind": "buff",
+    "name": "Bared Fangs",
+    "turns": ""
+  },
+  "Battle Ready": {
+    "description": "Counts as both a Infiltrator and a Scrapper, gaining the advantages and disadvantages of both",
+    "kind": "special",
+    "name": "Battle Ready",
+    "turns": ""
+  },
+  "Benediction": {
+    "description": "Restores stamina when applied",
+    "kind": "buff",
+    "name": "Benediction",
+    "turns": ""
+  },
+  "Berserker Rage": {
+    "description": "Gains extra additional follow-up attacks as HP is reduced",
+    "kind": "special",
+    "name": "Berserker Rage",
+    "turns": ""
+  },
+  "Bifurcation": {
+    "description": "Reduces an enemy's remaining health by a fraction; Has reduced effect against bosses and players",
+    "kind": "debuff",
+    "name": "Bifurcation",
+    "turns": "1 turn"
+  },
+  "Bio Attack": {
+    "description": "Does not work against mechanical targets",
+    "kind": "special",
+    "name": "Bio Attack",
+    "turns": ""
+  },
+  "Biofeedback": {
+    "description": "Bioelectric energy deals damage every turn; Counts as poison",
+    "kind": "debuff",
+    "name": "Biofeedback",
+    "turns": "2 turns"
+  },
+  "Black Nova Helmet": {
+    "description": "Early Warning chance to dodge and counter enemy attacks",
+    "kind": "special",
+    "name": "Black Nova Helmet",
+    "turns": ""
+  },
+  "Black Suit": {
+    "description": "Attacks gain Exploits Webs, dealing extra damage against Webbed targets",
+    "kind": "special",
+    "name": "Black Suit",
+    "turns": ""
+  },
+  "Blade Master": {
+    "description": "Attacks against Tenderized targets Ignore Defense and have a high chance to crit",
+    "kind": "special",
+    "name": "Blade Master",
+    "turns": ""
+  },
+  "Blast Bias": {
+    "description": "Attacks ignore defense and are guaranteed to crit",
+    "kind": "buff",
+    "name": "Blast Bias",
+    "turns": "2 Rounds"
+  },
+  "Blazing Speed": {
+    "description": "20% chance to avoid Melee or Ranged attacks",
+    "kind": "special",
+    "name": "Blazing Speed",
+    "turns": ""
+  },
+  "Bleak House": {
+    "description": "After any enemy attacks, has a chance to make all allies' next attack a guaranteed critical hit",
+    "kind": "special",
+    "name": "Bleak House",
+    "turns": ""
+  },
+  "Bleeding": {
+    "description": "Taking damage every round or after performing hostile actions; This effect can be applied 3 times",
+    "kind": "debuff",
+    "name": "Bleeding",
+    "turns": "3 rounds"
+  },
+  "Blessed Bullets": {
+    "description": "150% Damage to Undead, Vampires, Demons and targets with the Hunter's Mark; Ignores Avoidance and Incorporeal effects",
+    "kind": "special",
+    "name": "Blessed Bullets",
+    "turns": ""
+  },
+  "Blessing": {
+    "description": "Increases the effect of healing received",
+    "kind": "buff",
+    "name": "Blessing",
+    "turns": ""
+  },
+  "Blindsight": {
+    "description": "Immune to blind; Can hit targets that are invisible or hidden",
+    "kind": "special",
+    "name": "Blindsight",
+    "turns": ""
+  },
+  "Blood Debt": {
+    "description": "Attacks against enemies with Mark of the Huntress gain Exploits Bleeds; Defeating an opponent with Mark of the Huntress grants an Extra Turn",
+    "kind": "special",
+    "name": "Blood Debt",
+    "turns": ""
+  },
+  "Blood for Blood": {
+    "description": "{{{Section 2}}}",
+    "kind": "special",
+    "name": "Blood for Blood",
+    "turns": ""
+  },
+  "Bloodgem Choker": {
+    "description": "Takes reduced damage from Magic attacks and effects; Remove one negative Magic effect every round ;Restores some health after Recharge ;Removes harmful status effects after Recharge",
+    "kind": "special",
+    "name": "Bloodgem Choker",
+    "turns": ""
+  },
+  "Bodyguard": {
+    "description": "Protects an ally by intercepting single-target attacks meant for them.",
+    "kind": "buff",
+    "name": "Bodyguard",
+    "turns": ""
+  },
+  "Boomerang Arrow": {
+    "description": "A Boomerang Arrow is fired before Kate Bishop's next action;The arrow targets the next enemy that takes an action",
+    "kind": "special",
+    "name": "Boomerang Arrow",
+    "turns": ""
+  },
+  "Boon Buster": {
+    "description": "Deals increased damage against targets with Strengthened, Fortified, Focused, Agile, Shield, or Regen effects",
+    "kind": "special",
+    "name": "Boon Buster",
+    "turns": ""
+  },
+  "Breakthrough": {
+    "description": "The next attack that hits is guaranteed to be a critical hit",
+    "kind": "buff",
+    "name": "Breakthrough",
+    "turns": "1 round"
+  },
+  "Bright Blade": {
+    "description": "Remove and prevent Doom and Despair",
+    "kind": "buff",
+    "name": "Bright Blade",
+    "turns": "2 rounds"
+  },
+  "Bring Down the House": {
+    "description": "Consumes all stacks of Knuckle-Up; Applies one stack of Collapsing Infrastructure for each Knuckle-Up",
+    "kind": "special",
+    "name": "Bring Down the House",
+    "turns": ""
+  },
+  "Broken Will": {
+    "description": "Reduces damage done on next attack",
+    "kind": "debuff",
+    "name": "Broken Will",
+    "turns": "2 rounds"
+  },
+  "Brutal Strike": {
+    "description": "Damage cannot be prevented by resurrection effects",
+    "kind": "special",
+    "name": "Brutal Strike",
+    "turns": ""
+  },
+  "Buff Blocker": {
+    "description": "Removes beneficial status effects from the target and prevents new applications",
+    "kind": "debuff",
+    "name": "Buff Blocker",
+    "turns": "1 round"
+  },
+  "Burning": {
+    "description": "Taking damage every turn; Defense reduced; Cancelled by chilled",
+    "kind": "debuff",
+    "name": "Burning",
+    "turns": "2 rounds"
+  },
+  "Burst of Speed": {
+    "description": "Take two actions this turn",
+    "kind": "buff",
+    "name": "Burst of Speed",
+    "turns": ""
+  },
+  "Call to Asgard": {
+    "description": "Transports combatants to the Bifrost Bridge",
+    "kind": "buff",
+    "name": "Call to Asgard",
+    "turns": ""
+  },
+  "Calm Before the Storm": {
+    "description": "Refreshes the duration of Protective Shroud on all allies",
+    "kind": "special",
+    "name": "Calm Before the Storm",
+    "turns": ""
+  },
+  "Car-tastrophic": {
+    "description": "Can't be Protected against; Ignores most Avoidance effects; Guaranteed to hit",
+    "kind": "special",
+    "name": "Car-tastrophic",
+    "turns": ""
+  },
+  "Cast Iron Stomach": {
+    "description": "Taking reduced damage from damage over time effects",
+    "kind": "buff",
+    "name": "Cast Iron Stomach",
+    "turns": "2 rounds"
+  },
+  "Cat-astrophic": {
+    "description": "Can't be Protected against; Ignores most Avoidance effects; Guaranteed to hit",
+    "kind": "special",
+    "name": "Cat-astrophic",
+    "turns": ""
+  },
+  "Catastrophic": {
+    "description": "Can't be Protected against; Ignores most Avoidance effects; Guaranteed to hit",
+    "kind": "special",
+    "name": "Catastrophic",
+    "turns": ""
+  },
+  "Catch-22": {
+    "description": "Gains a bonus to Attack on any turn Beast does not attack; This effect goes away the next turn Beast attacks",
+    "kind": "special",
+    "name": "Catch-22",
+    "turns": ""
+  },
+  "Cerberus Bite": {
+    "description": "Melee damage reduced by 40%",
+    "kind": "debuff",
+    "name": "Cerberus Bite",
+    "turns": "1 round"
+  },
+  "Chain Teleport": {
+    "description": "Has a 60% chance to perform a follow-up Ambush against each enemy with Weakened, Exposed, Dizzy, or Slowed",
+    "kind": "special",
+    "name": "Chain Teleport",
+    "turns": ""
+  },
+  "Channeled Energy": {
+    "description": "The next attack is guaranteed to be a critical hit",
+    "kind": "buff",
+    "name": "Channeled Energy",
+    "turns": ""
+  },
+  "Channeling": {
+    "description": "Holding an enemy in place; Attacking Faiza can stop the channel",
+    "kind": "debuff",
+    "name": "Channeling",
+    "turns": "expires next round"
+  },
+  "Chaos Shield": {
+    "description": "The next attack will restore health instead of causing damage; Many harmful status effects become replaced by their opposite; Has a chance to fail",
+    "kind": "buff",
+    "name": "Chaos Shield",
+    "turns": ""
+  },
+  "Chaotic Catalyst": {
+    "description": "Consumes Hexed from targets to deal extra damage and cause random damage over time effects",
+    "kind": "special",
+    "name": "Chaotic Catalyst",
+    "turns": ""
+  },
+  "Charged Attack": {
+    "description": "Triggers Static Charge when used",
+    "kind": "special",
+    "name": "Charged Attack",
+    "turns": ""
+  },
+  "Charged Capacitors": {
+    "description": "Increases damage of Energy attacks by 10%; Ammo for War Machine's attacks; Increases charge each round",
+    "kind": "buff",
+    "name": "Charged Capacitors",
+    "turns": ""
+  },
+  "Charging Attack": {
+    "description": "Removes all applications of Quickness to deal extra damage",
+    "kind": "special",
+    "name": "Charging Attack",
+    "turns": ""
+  },
+  "Charging Energy": {
+    "description": "Gains an increasing damage buff whenever an electric attack is used; Consumed when Jane Foster performs an attack",
+    "kind": "special",
+    "name": "Charging Energy",
+    "turns": ""
+  },
+  "Chemical Reaction": {
+    "description": "Applies random buffs to affected characters; Chance to apply random harmful effects due to unknown reactions; Drains stamina when applied",
+    "kind": "special",
+    "name": "Chemical Reaction",
+    "turns": ""
+  },
+  "Chilled": {
+    "description": "Taking damage every turn; Evasion reduced; Cancelled by burning",
+    "kind": "debuff",
+    "name": "Chilled",
+    "turns": "2 rounds"
+  },
+  "Chromatic Crash": {
+    "description": "Adds Shield Slam to all attacks",
+    "kind": "buff",
+    "name": "Chromatic Crash",
+    "turns": "1 round"
+  },
+  "Cleansing Fire": {
+    "description": "Removes harmful status effects from heroes and helpful status effects from enemies",
+    "kind": "special",
+    "name": "Cleansing Fire",
+    "turns": ""
+  },
+  "Cluster Mines": {
+    "description": "Chance to apply Magnetic Blast Mines to all enemies",
+    "kind": "special",
+    "name": "Cluster Mines",
+    "turns": ""
+  },
+  "Coldsnap": {
+    "description": "Attacks against Chilled targets are guaranteed to crit",
+    "kind": "special",
+    "name": "Coldsnap",
+    "turns": ""
+  },
+  "Collapsing Infrastructure": {
+    "description": "Deals damage each round; Stacks are increased by Ground attacks; Stacks up to 5 times; Cannot be removed by status removal effects",
+    "kind": "debuff",
+    "name": "Collapsing Infrastructure",
+    "turns": "2 rounds"
+  },
+  "Combat Awareness": {
+    "description": "Performs a counter against the next attack",
+    "kind": "buff",
+    "name": "Combat Awareness",
+    "turns": "2 turns"
+  },
+  "Combat Expertise": {
+    "description": "Counter-attacks when attacked by any attack",
+    "kind": "buff",
+    "name": "Combat Expertise",
+    "turns": ""
+  },
+  "Combo Breaker": {
+    "description": "When an enemy attempts to perform a counter-attack or follow-up attack, Iron Fist has a chance to prevent and counter that attack.",
+    "kind": "special",
+    "name": "Combo Breaker",
+    "turns": ""
+  },
+  "Combo Setup": {
+    "description": "The next unarmed attack against this target deals extra damage",
+    "kind": "debuff",
+    "name": "Combo Setup",
+    "turns": "3 turns"
+  },
+  "Combustible": {
+    "description": "Attack against Burning targets are guaranteed to crit",
+    "kind": "special",
+    "name": "Combustible",
+    "turns": ""
+  },
+  "Come At Me, Bub": {
+    "description": "Chance to protect allies from single target attacks; Chance to protect scales as health increases",
+    "kind": "special",
+    "name": "Come At Me, Bub",
+    "turns": ""
+  },
+  "Cone of Silence": {
+    "description": "Has a chance to spawn a Shield aroundCable before an attack",
+    "kind": "special",
+    "name": "Cone of Silence",
+    "turns": ""
+  },
+  "Controlled Aim": {
+    "description": "Gains Guaranteed Hit and Stealthy if Nova has Nova Force Control",
+    "kind": "special",
+    "name": "Controlled Aim",
+    "turns": ""
+  },
+  "Cornered": {
+    "description": "Removes and prevents Protect effects (4 Cosmic Energy)",
+    "kind": "debuff",
+    "name": "Cornered",
+    "turns": "1 round"
+  },
+  "Cosmic Burn": {
+    "description": "Deals damage every turn based on how high the character's health is",
+    "kind": "debuff",
+    "name": "Cosmic Burn",
+    "turns": "3 rounds"
+  },
+  "Cosmic Cocoon": {
+    "description": "Returns to full Health and activates Cosmic Detonation when attacked and Health is reduced to 0; Consumed when Health is reduced to 0",
+    "kind": "special",
+    "name": "Cosmic Cocoon",
+    "turns": ""
+  },
+  "Cosmic Detonation": {
+    "description": "Deals damage to all characters when KO'ed",
+    "kind": "special",
+    "name": "Cosmic Detonation",
+    "turns": ""
+  },
+  "Cosmic Energy": {
+    "description": "Increases defense; Stacks up to 5 times",
+    "kind": "buff",
+    "name": "Cosmic Energy",
+    "turns": ""
+  },
+  "Cosmic Force": {
+    "description": "Gains Cosmic Strength after an action",
+    "kind": "special",
+    "name": "Cosmic Force",
+    "turns": ""
+  },
+  "Cosmic Glow": {
+    "description": "Attacks against the target are guaranteed to hit and crit.; Energy attacks deal increased damage.",
+    "kind": "debuff",
+    "name": "Cosmic Glow",
+    "turns": "2 rounds"
+  },
+  "Cosmic Strength": {
+    "description": "Increases Attack and defense; Removed by Neutralized; Stacks to 10",
+    "kind": "buff",
+    "name": "Cosmic Strength",
+    "turns": ""
+  },
+  "Covered": {
+    "description": "Taking 50% damage from all attacks",
+    "kind": "buff",
+    "name": "Covered",
+    "turns": "1 round"
+  },
+  "Cower": {
+    "description": "20% Chance for attacks to fail and cower in fear; Can only occur once per round",
+    "kind": "debuff",
+    "name": "Cower",
+    "turns": ""
+  },
+  "Crackle": {
+    "description": "Chance to trigger an electric shock after performing a hostile action; Removes 1 Crackle when triggered; This effect can be applied 3 times",
+    "kind": "debuff",
+    "name": "Crackle",
+    "turns": ""
+  },
+  "Crackling Shield": {
+    "description": "Shield effect absorbs incoming damage; Deals Electricity damage to melee attackers",
+    "kind": "buff",
+    "name": "Crackling Shield",
+    "turns": ""
+  },
+  "Cravings": {
+    "description": "Becomes a Quick Action while affected by Hunger; Consumes a Hunger when used",
+    "kind": "special",
+    "name": "Cravings",
+    "turns": ""
+  },
+  "Critical Intel": {
+    "description": "Mockingbird changes to her target's counter-class before attacking",
+    "kind": "buff",
+    "name": "Critical Intel",
+    "turns": "1 round"
+  },
+  "Critical Thinking": {
+    "description": "Attacks have a chance to cause Weak Point, making the next attack a crit",
+    "kind": "special",
+    "name": "Critical Thinking",
+    "turns": ""
+  },
+  "Cybernetic": {
+    "description": "Immune to Bleeding, Burning, Chilled, and Obsolete Tech; Very high crit resistance",
+    "kind": "special",
+    "name": "Cybernetic",
+    "turns": ""
+  },
+  "Cycle of Life": {
+    "description": "Cannot be used until an ally is defeated or revived with Death and Rebirth",
+    "kind": "special",
+    "name": "Cycle of Life",
+    "turns": ""
+  },
+  "Dancing Queen": {
+    "description": "Chance to avoid an enemy's or ally's attack; Gains an extra turn when an attack is dodged this way but only once per round; Counter-attacks with Macabre Fandango when an attack is dodged this way and Spiral is under Combat Reflexes",
+    "kind": "special",
+    "name": "Dancing Queen",
+    "turns": ""
+  },
+  "Danger Sense": {
+    "description": "Chance to dodge attacks from Bleeding attackers",
+    "kind": "special",
+    "name": "Danger Sense",
+    "turns": ""
+  },
+  "Danger-Sense": {
+    "description": "Chance to avoid incoming attacks; Pre-emptively counters Stealthy enemy attacks; This is not triggered by attacks made by Symbiotes",
+    "kind": "special",
+    "name": "Danger-Sense",
+    "turns": ""
+  },
+  "Dark Forces": {
+    "description": "Chance to cause a harmful Dark effect, including Apprehension, Bane, Dark Void, Doom, Falter, Sin, and Shadowgraft",
+    "kind": "debuff",
+    "name": "Dark Forces",
+    "turns": ""
+  },
+  "Dark Void": {
+    "description": "Taking Magic damage every turn; Accuracy reduced",
+    "kind": "debuff",
+    "name": "Dark Void",
+    "turns": "2 rounds"
+  },
+  "Daywalker": {
+    "description": "Immune to Mind Control and Disoriented",
+    "kind": "special",
+    "name": "Daywalker",
+    "turns": ""
+  },
+  "Dead of Winter": {
+    "description": "The next time Iceman is KO'ed, he is restored to 10% Health, clears all debuffs, and gains Absolute Zero; This effect can be applied 3 times",
+    "kind": "buff",
+    "name": "Dead of Winter",
+    "turns": ""
+  },
+  "Deadly Crits": {
+    "description": "Deals extra damage on critical hits",
+    "kind": "special",
+    "name": "Deadly Crits",
+    "turns": ""
+  },
+  "Deadly Presence": {
+    "description": "All allies' attacks gain True Strike",
+    "kind": "special",
+    "name": "Deadly Presence",
+    "turns": ""
+  },
+  "Death and Rebirth": {
+    "description": "An ally is guaranteed to survive being KO'ed once and restored to 25% Health",
+    "kind": "special",
+    "name": "Death and Rebirth",
+    "turns": ""
+  },
+  "Deathfrost": {
+    "description": "Losing Stamina every turn; Evasion lowered",
+    "kind": "debuff",
+    "name": "Deathfrost",
+    "turns": "2 rounds"
+  },
+  "Deathglow": {
+    "description": "Grants Health to Valkyrie and her allies when this enemy is KO'ed",
+    "kind": "debuff",
+    "name": "Deathglow",
+    "turns": ""
+  },
+  "Deathwatch": {
+    "description": "Grants Deathwatch to Valkyrie and has a chance to grant it to her allies; The next time this character would be KO'ed, they are instead healed to 25% Health",
+    "kind": "buff",
+    "name": "Deathwatch",
+    "turns": "3 rounds"
+  },
+  "Defensive Stance": {
+    "description": "Has a chance to block attacks, taking reduced damage",
+    "kind": "special",
+    "name": "Defensive Stance",
+    "turns": ""
+  },
+  "DefiANT": {
+    "description": "Chance to be immune to Ant attacks",
+    "kind": "special",
+    "name": "DefiANT",
+    "turns": ""
+  },
+  "Deflector Shield": {
+    "description": "Absorbs incoming damage; Prevents stun effects while active",
+    "kind": "buff",
+    "name": "Deflector Shield",
+    "turns": "2 rounds"
+  },
+  "Deinonychus Denouement": {
+    "description": "Old Lace joins in with attacks against this target",
+    "kind": "debuff",
+    "name": "Deinonychus Denouement",
+    "turns": ""
+  },
+  "Demise": {
+    "description": "Causes Doom to trigger immediately; Prevents Doom from being applied",
+    "kind": "debuff",
+    "name": "Demise",
+    "turns": "1 round"
+  },
+  "Density Shift": {
+    "description": "Alters body density to alternate between Intangible (Phased) evasion and Diamond-hard defense.",
+    "kind": "buff",
+    "name": "Density Shift",
+    "turns": ""
+  },
+  "Depower": {
+    "description": "The next offensive action no longer applies harmful or beneficial effects",
+    "kind": "debuff",
+    "name": "Depower",
+    "turns": "1 round"
+  },
+  "Despair": {
+    "description": "Removes and prevents resurrection effects while active; Prevents most healing while active",
+    "kind": "debuff",
+    "name": "Despair",
+    "turns": "2 rounds"
+  },
+  "Desperation Attack": {
+    "description": "The lower this character's Health, the more damage this attack does",
+    "kind": "special",
+    "name": "Desperation Attack",
+    "turns": ""
+  },
+  "Determination Attack": {
+    "description": "The higher this character's Health, the more damage this attack does",
+    "kind": "special",
+    "name": "Determination Attack",
+    "turns": ""
+  },
+  "Determined": {
+    "description": "Resistant to Stun and Incapacitation; Immune to Fear effects",
+    "kind": "special",
+    "name": "Determined",
+    "turns": ""
+  },
+  "Detonator": {
+    "description": "Detonates explosives on enemy targets",
+    "kind": "special",
+    "name": "Detonator",
+    "turns": ""
+  },
+  "Diamond Body": {
+    "description": "Chance to predict the next attack, taking less damage",
+    "kind": "special",
+    "name": "Diamond Body",
+    "turns": ""
+  },
+  "Diminished Resolve": {
+    "description": "Reduces damage dealt by all attacks",
+    "kind": "debuff",
+    "name": "Diminished Resolve",
+    "turns": "2 rounds"
+  },
+  "Disabled": {
+    "description": "The next action executed becomes locked out for two rounds; This does not lock out counter-attacks or trigger off of counter-attacks",
+    "kind": "debuff",
+    "name": "Disabled",
+    "turns": ""
+  },
+  "Disadvantage": {
+    "description": "Creates a negative effect according to the class of the target",
+    "kind": "debuff",
+    "name": "Disadvantage",
+    "turns": ""
+  },
+  "Disembiggen Defense": {
+    "description": "High chance to evade single target attacks; Rising Up is applied when attacked",
+    "kind": "buff",
+    "name": "Disembiggen Defense",
+    "turns": ""
+  },
+  "Disengage": {
+    "description": "Dodging melee attacks grants Manyshot, increasing the damage of the next ranged attack",
+    "kind": "special",
+    "name": "Disengage",
+    "turns": ""
+  },
+  "Disoriented": {
+    "description": "Single-target attacks have a chance of hitting allies; Removed after attacking an ally",
+    "kind": "debuff",
+    "name": "Disoriented",
+    "turns": "1 round"
+  },
+  "Displacement Wave": {
+    "description": "Chance to Evade Ranged Attacks",
+    "kind": "special",
+    "name": "Displacement Wave",
+    "turns": ""
+  },
+  "Distraction": {
+    "description": "Next attack has a high chance to miss",
+    "kind": "debuff",
+    "name": "Distraction",
+    "turns": "1 round"
+  },
+  "Disturbing": {
+    "description": "Allies may become Disturbed by this action, lowering all stats slightly",
+    "kind": "debuff",
+    "name": "Disturbing",
+    "turns": ""
+  },
+  "Divine Inspiration": {
+    "description": "Increases Attack, Defense, Accuracy and Evasion",
+    "kind": "buff",
+    "name": "Divine Inspiration",
+    "turns": ""
+  },
+  "Dizzy": {
+    "description": "Accuracy reduced by 25%",
+    "kind": "debuff",
+    "name": "Dizzy",
+    "turns": "3 rounds"
+  },
+  "Doom": {
+    "description": "Removes a large amount of current health when removed by duration or removal effects; Removes and Prevents resurrection effects; Removed by resting",
+    "kind": "debuff",
+    "name": "Doom",
+    "turns": "2 rounds"
+  },
+  "Downgrade": {
+    "description": "Prevents Technology attacks; Removes beneficial Technology status effects; Affected metal targets gain Magnetized",
+    "kind": "debuff",
+    "name": "Downgrade",
+    "turns": "1 round"
+  },
+  "Drain Life": {
+    "description": "Attacking Bleeding targets restores health",
+    "kind": "special",
+    "name": "Drain Life",
+    "turns": ""
+  },
+  "E.V.A.": {
+    "description": "Chance for E.V.A. to counter when an ally attacks or is attacked",
+    "kind": "buff",
+    "name": "E.V.A.",
+    "turns": ""
+  },
+  "Edge of Mortality": {
+    "description": "Grants Immunity to Fatal Blow and Brutal Strike; Faiza has a chance to prevent each ally from KO once per combat; Allies who are saved in this way are guaranteed healing over time, have all debuffs removed, and receive bonus healing from Beneficence action",
+    "kind": "special",
+    "name": "Edge of Mortality",
+    "turns": ""
+  },
+  "Electrified": {
+    "description": "Deals Electricity damage to Attackers",
+    "kind": "buff",
+    "name": "Electrified",
+    "turns": ""
+  },
+  "Electromagnet": {
+    "description": "Attacks against Magnetized targets are guaranteed to critically hit",
+    "kind": "special",
+    "name": "Electromagnet",
+    "turns": ""
+  },
+  "Electromagnetic Energy": {
+    "description": "Deals increased damage on the next Photon Blast",
+    "kind": "buff",
+    "name": "Electromagnetic Energy",
+    "turns": "2 rounds"
+  },
+  "Electron Harnessing": {
+    "description": "Grants Ambient Particles to allies when they attack or are attacked; All Ambient Particles are removed when Black Bolt is KO'ed",
+    "kind": "special",
+    "name": "Electron Harnessing",
+    "turns": ""
+  },
+  "Elemental Mastery": {
+    "description": "Increases Storm's Elemental damage; Unlocks additional offensive benefits on Storm's attacks",
+    "kind": "buff",
+    "name": "Elemental Mastery",
+    "turns": ""
+  },
+  "Elixir of Recovery": {
+    "description": "Restores health and stamina",
+    "kind": "buff",
+    "name": "Elixir of Recovery",
+    "turns": ""
+  },
+  "Empathic Bond": {
+    "description": "Increases Attack; This effect can be applied up to 5 times; Can only be removed by Psychic Attacks",
+    "kind": "buff",
+    "name": "Empathic Bond",
+    "turns": ""
+  },
+  "Empathic Link": {
+    "description": "Chase Stein and Old Lace are Emphathically Linked; Attacking grants a stack of Empathic Bond",
+    "kind": "special",
+    "name": "Empathic Link",
+    "turns": ""
+  },
+  "Empyrean Energy": {
+    "description": "Attack increased; Nearby Energy Attacks generate Stamina; Stacks up to 5 times",
+    "kind": "buff",
+    "name": "Empyrean Energy",
+    "turns": "3 rounds"
+  },
+  "En Garde!": {
+    "description": "Preemptively counter any enemy attack; This attack applies Depower, causing the action to no longer apply statuses",
+    "kind": "buff",
+    "name": "En Garde!",
+    "turns": ""
+  },
+  "Encore": {
+    "description": "Chance to Follow-Up with Webline Stage Dive after single target attack against Webbed targets",
+    "kind": "special",
+    "name": "Encore",
+    "turns": ""
+  },
+  "Energize": {
+    "description": "Restores stamina to all party members when used",
+    "kind": "buff",
+    "name": "Energize",
+    "turns": ""
+  },
+  "Energy Charge": {
+    "description": "Increases the damage of the next Energy attack; This effect can be applied 5 times; All stacks are consumed on the next Energy attack",
+    "kind": "buff",
+    "name": "Energy Charge",
+    "turns": ""
+  },
+  "Energy Conduit": {
+    "description": "High chance to Protect allies from Energy and Magic attacks while negating the damage of the attack; Attacks protected this way are countered, attacking all enemies and applying Melt Armor and Internal Bleeding",
+    "kind": "special",
+    "name": "Energy Conduit",
+    "turns": ""
+  },
+  "Energy Drain": {
+    "description": "Restores Health and Stamina",
+    "kind": "buff",
+    "name": "Energy Drain",
+    "turns": ""
+  },
+  "Energy Manipulation": {
+    "description": "Takes half damage and gains an extra turn from kinetic, energy, psychic, and elemental attacks; Chance to protect against kinetic, energy, and elemental attacks; Gains Potential Energy when attacked by kinetic, energy, psychic, and elemental attacks",
+    "kind": "special",
+    "name": "Energy Manipulation",
+    "turns": ""
+  },
+  "Energy Suppression": {
+    "description": "Prevents most Energy resistances and reductions from functioning",
+    "kind": "debuff",
+    "name": "Energy Suppression",
+    "turns": "1 round"
+  },
+  "Energy Warding": {
+    "description": "Taking less damage from Energy attacks and effects; Removes one negative Energy effect every round",
+    "kind": "special",
+    "name": "Energy Warding",
+    "turns": ""
+  },
+  "Epiphany": {
+    "description": "The next attack is guaranteed to be a critical hit",
+    "kind": "buff",
+    "name": "Epiphany",
+    "turns": "2 rounds"
+  },
+  "Escort of Souls": {
+    "description": "Gains health when an ally is KO'ed or is saved by Deathwatch",
+    "kind": "special",
+    "name": "Escort of Souls",
+    "turns": ""
+  },
+  "Essence Reading": {
+    "description": "Chance to preemptively place Generalized on attackers",
+    "kind": "special",
+    "name": "Essence Reading",
+    "turns": ""
+  },
+  "Ethereal Strike": {
+    "description": "Ignores Avoidance and Incorporeal effects",
+    "kind": "special",
+    "name": "Ethereal Strike",
+    "turns": ""
+  },
+  "Exhausted": {
+    "description": "Cannot take extra turns; Quick Actions become normal actions",
+    "kind": "debuff",
+    "name": "Exhausted",
+    "turns": "1 round"
+  },
+  "Exploit Attrition": {
+    "description": "Deals increased damage against targets with Bleeding, Burning, Chilled, Dark Void, Iso-8 Corruption, Poisoned, or Radiation Exposure.",
+    "kind": "special",
+    "name": "Exploit Attrition",
+    "turns": ""
+  },
+  "Exploit Empyrean Energy": {
+    "description": "Consumes all stacks of Empyrean Energy for extra damage",
+    "kind": "special",
+    "name": "Exploit Empyrean Energy",
+    "turns": ""
+  },
+  "Exploit Opportunity": {
+    "description": "Deals extra damage against opponents with Cornered, Exhausted, Impaired, Neutralized, Off-balance, Staggered or Winded",
+    "kind": "special",
+    "name": "Exploit Opportunity",
+    "turns": ""
+  },
+  "Exploit Radiation": {
+    "description": "Deals extra damage against targets with Radiation Exposure",
+    "kind": "special",
+    "name": "Exploit Radiation",
+    "turns": ""
+  },
+  "Exploit Webbing": {
+    "description": "Deals extra damage against webbed targets",
+    "kind": "special",
+    "name": "Exploit Webbing",
+    "turns": ""
+  },
+  "Exploitation": {
+    "description": "Gains Paragon Exploiter, Exploit Attrition, Exploit Opportunity, and Exploit Exploitation, exploiting everything exploitable for fun and profit; ... but only if Deadpool is Totally Broken",
+    "kind": "special",
+    "name": "Exploitation",
+    "turns": ""
+  },
+  "Exploits Bleeds": {
+    "description": "Deals extra damage against Bleeding targets",
+    "kind": "special",
+    "name": "Exploits Bleeds",
+    "turns": ""
+  },
+  "Exploits Chill": {
+    "description": "Deals extra damage against Chilled targets",
+    "kind": "special",
+    "name": "Exploits Chill",
+    "turns": ""
+  },
+  "Exploits Combos": {
+    "description": "Deals extra damage against targets with Combot Setup",
+    "kind": "special",
+    "name": "Exploits Combos",
+    "turns": ""
+  },
+  "Exploits Cosmic": {
+    "description": "Deals extra damage against targets with Cosmic Glow, Burn, or Fury",
+    "kind": "special",
+    "name": "Exploits Cosmic",
+    "turns": ""
+  },
+  "Exploits Delirium": {
+    "description": "Deals extra damage against targets with Disoriented, Mind Control, and Possessed",
+    "kind": "special",
+    "name": "Exploits Delirium",
+    "turns": ""
+  },
+  "Exploits Exposure": {
+    "description": "Deals extra damage against Exposed targets",
+    "kind": "special",
+    "name": "Exploits Exposure",
+    "turns": ""
+  },
+  "Exploits Flying": {
+    "description": "Deals extra damage against Flying targets",
+    "kind": "special",
+    "name": "Exploits Flying",
+    "turns": ""
+  },
+  "Exploits Magnetism": {
+    "description": "Deals extra damage against Magnetized targets",
+    "kind": "special",
+    "name": "Exploits Magnetism",
+    "turns": ""
+  },
+  "Exploits Protection": {
+    "description": "Deals extra damage against targets that are Protecting",
+    "kind": "special",
+    "name": "Exploits Protection",
+    "turns": ""
+  },
+  "Exploits Shields": {
+    "description": "Bypasses and deals extra damage against targets that are protected by Shields",
+    "kind": "special",
+    "name": "Exploits Shields",
+    "turns": ""
+  },
+  "Exploits Slow": {
+    "description": "Deals extra damage against Slow targets",
+    "kind": "special",
+    "name": "Exploits Slow",
+    "turns": ""
+  },
+  "Exploits Stun": {
+    "description": "Deals extra damage against Stunned targets",
+    "kind": "special",
+    "name": "Exploits Stun",
+    "turns": ""
+  },
+  "Exploits Tenderize": {
+    "description": "Deals extra damage against Tenderized targets",
+    "kind": "special",
+    "name": "Exploits Tenderize",
+    "turns": ""
+  },
+  "Exposed": {
+    "description": "Defense reduced by 25%",
+    "kind": "debuff",
+    "name": "Exposed",
+    "turns": "3 rounds"
+  },
+  "Extreme Reflexes": {
+    "description": "Has a chance to generate Mirror Images when targeted by single-target attacks",
+    "kind": "special",
+    "name": "Extreme Reflexes",
+    "turns": ""
+  },
+  "Eye of the Panther": {
+    "description": "Increases Evasion",
+    "kind": "buff",
+    "name": "Eye of the Panther",
+    "turns": "2 rounds"
+  },
+  "Face Melter": {
+    "description": "Deals extra damage, is guaranteed to crit, and gains Ignore Defense, but only if Deadpool is Imba",
+    "kind": "special",
+    "name": "Face Melter",
+    "turns": ""
+  },
+  "Far Sight": {
+    "description": "Most enemy attacks cannot be Stealthy; Chance to negate preemptive counter-attacks",
+    "kind": "special",
+    "name": "Far Sight",
+    "turns": ""
+  },
+  "Fatal Blow": {
+    "description": "Defeats normal enemies with less than 30% health; Greatly damages bosses with less than 30% health",
+    "kind": "debuff",
+    "name": "Fatal Blow",
+    "turns": "1 turn"
+  },
+  "Feel The Vibrations": {
+    "description": "Chance to gain Rising Up after anyone's Sonic Action",
+    "kind": "special",
+    "name": "Feel The Vibrations",
+    "turns": ""
+  },
+  "Feeling Ducky": {
+    "description": "Chance to evade attacks, counter enemy attacks, follow-up after ally attacks and ignore enemy defense when attacking;Gains Grit and a small amount of Stamina when the above triggers",
+    "kind": "buff",
+    "name": "Feeling Ducky",
+    "turns": "3 Rounds"
+  },
+  "Feral Instincts": {
+    "description": "Grants a follow-up attack to single-target attacks if the target is Bleeding",
+    "kind": "buff",
+    "name": "Feral Instincts",
+    "turns": ""
+  },
+  "Field Medic": {
+    "description": "Chance to heal allies who are attacked",
+    "kind": "special",
+    "name": "Field Medic",
+    "turns": ""
+  },
+  "Finest Hour!": {
+    "description": "Deals extra damage while affected by Agile, Focused, Fortified, and Strengthened",
+    "kind": "special",
+    "name": "Finest Hour!",
+    "turns": ""
+  },
+  "Fists of Fury": {
+    "description": "Number of hits depends on Retribution; Consumes all Retribution when used",
+    "kind": "special",
+    "name": "Fists of Fury",
+    "turns": ""
+  },
+  "Flame On!": {
+    "description": "Increases attack; Restores Health every round",
+    "kind": "buff",
+    "name": "Flame On!",
+    "turns": "2 rounds"
+  },
+  "Flanked": {
+    "description": "Single-target attacks against this target grant a follow-up attack",
+    "kind": "debuff",
+    "name": "Flanked",
+    "turns": "1 round"
+  },
+  "Flying": {
+    "description": "Immune to most ground attacks",
+    "kind": "special",
+    "name": "Flying",
+    "turns": ""
+  },
+  "Focal Point": {
+    "description": "Attacks against this target are guaranteed to hit and crit",
+    "kind": "debuff",
+    "name": "Focal Point",
+    "turns": "1 round"
+  },
+  "Focus Energy": {
+    "description": "Focus the stored energy from previous attacks; Unlocks Focus Actions",
+    "kind": "special",
+    "name": "Focus Energy",
+    "turns": ""
+  },
+  "Focused": {
+    "description": "Accuracy increased by 25%",
+    "kind": "buff",
+    "name": "Focused",
+    "turns": "3 turns"
+  },
+  "Force Cage": {
+    "description": "Can only use subtle or defensive abilities; Can only be hit by subtle or defensive abilities; Can't protect or counter attacks",
+    "kind": "debuff",
+    "name": "Force Cage",
+    "turns": "1 turn"
+  },
+  "Force Field": {
+    "description": "Shield effect absorbs incoming damage",
+    "kind": "buff",
+    "name": "Force Field",
+    "turns": "2 rounds"
+  },
+  "Foreshock": {
+    "description": "Ground attacks against this target deal extra damage",
+    "kind": "debuff",
+    "name": "Foreshock",
+    "turns": "2 rounds"
+  },
+  "Fortified": {
+    "description": "Defense increased by 25%",
+    "kind": "buff",
+    "name": "Fortified",
+    "turns": "3 turns"
+  },
+  "Free Action": {
+    "description": "Grants an immediate free turn after using; Does not trigger follow-up attacks",
+    "kind": "special",
+    "name": "Free Action",
+    "turns": ""
+  },
+  "Fried Circuits": {
+    "description": "Stuns enemies with Mechanical Bodies, and leaves them vulnerable to critical attacks.",
+    "kind": "debuff",
+    "name": "Fried Circuits",
+    "turns": "1 round"
+  },
+  "Frozen": {
+    "description": "Ice Giants are immune to being chilled, but vulnerable to fire",
+    "kind": "special",
+    "name": "Frozen",
+    "turns": ""
+  },
+  "Full Charge: Dark Void": {
+    "description": "Consumes two Soul Charges to cause Soulfire and Dark Void: Taking Magic damage every turn; Accuracy reduced",
+    "kind": "debuff",
+    "name": "Full Charge: Dark Void",
+    "turns": ""
+  },
+  "Full Charge: Exploit Attrition": {
+    "description": "Consumes two Soul Charges to gain Paragon Exploiter and Exploit Attrition: Deals extra damage against targets with Bleeding, Burning, Chilled, Dark Void, Iso-8 Corruption, Poisoned, or Radiation Exposure.",
+    "kind": "special",
+    "name": "Full Charge: Exploit Attrition",
+    "turns": ""
+  },
+  "Full Round Action": {
+    "description": "This action cannot be used in the same round another action has been used; Cannot use any other actions in the same round once this action is used",
+    "kind": "special",
+    "name": "Full Round Action",
+    "turns": ""
+  },
+  "Fully Automatic": {
+    "description": "Fires until ammunition is depleted",
+    "kind": "special",
+    "name": "Fully Automatic",
+    "turns": ""
+  },
+  "Fumbling": {
+    "description": "Single-target attacks provoke a counter-attack",
+    "kind": "debuff",
+    "name": "Fumbling",
+    "turns": "1 round"
+  },
+  "Gaining Ground": {
+    "description": "Taking 2 actions after a full round",
+    "kind": "buff",
+    "name": "Gaining Ground",
+    "turns": ""
+  },
+  "Gathering Energy": {
+    "description": "Grants an Energy Charge every round; Nearby Energy attacks generate one Energy Charge",
+    "kind": "special",
+    "name": "Gathering Energy",
+    "turns": ""
+  },
+  "Generalized": {
+    "description": "Removes effects from Class bonuses; Prevents this character from gaining Class benefits",
+    "kind": "debuff",
+    "name": "Generalized",
+    "turns": "2 turns"
+  },
+  "Get Lucky": {
+    "description": "Chance to manipulate probability, dodging attacks, countering attacks, following-up attacks, ignoring enemy defense, or avoiding debuffs; Chance to make Hold Up a Quick Action",
+    "kind": "special",
+    "name": "Get Lucky",
+    "turns": ""
+  },
+  "Get Ready!": {
+    "description": "Gains Grit when attacked by a single-target attack; Chance to get an Extra Turn when attacked by a single-target attack",
+    "kind": "special",
+    "name": "Get Ready!",
+    "turns": ""
+  },
+  "Getting Angry": {
+    "description": "Gains Hulk Up when attacked",
+    "kind": "special",
+    "name": "Getting Angry",
+    "turns": ""
+  },
+  "Gift of Battle": {
+    "description": "Protects allies from single target or area attacks; Counters melee attacks with Pankration Pummel; Counters ranged attacks with Rock of Ages",
+    "kind": "buff",
+    "name": "Gift of Battle",
+    "turns": "expires next round"
+  },
+  "Gladiatorial Carnage": {
+    "description": "Take an Extra Turn next round with increased stats",
+    "kind": "buff",
+    "name": "Gladiatorial Carnage",
+    "turns": ""
+  },
+  "Gold Nova Helmet": {
+    "description": "Early Warning chance to pre-emptively counter single target and area attacks",
+    "kind": "heroic",
+    "name": "Gold Nova Helmet",
+    "turns": ""
+  },
+  "Great Power": {
+    "description": "Grants stacking bonus Attack, Defense, Accuracy, and Evasion after using Spider-Man actions.",
+    "kind": "buff",
+    "name": "Great Power",
+    "turns": "Passive"
+  },
+  "Great Responsibility": {
+    "description": "Chance to protect allies by taking single-target attacks for them and countering the attacker.",
+    "kind": "special",
+    "name": "Great Responsibility",
+    "turns": ""
+  },
+  "Grit": {
+    "description": "Increases Attack, Defense, Accuracy and Evasion; Stacks up to 5 times",
+    "kind": "buff",
+    "name": "Grit",
+    "turns": ""
+  },
+  "Ground Attack": {
+    "description": "Ignores most protect and Avoidance effects",
+    "kind": "special",
+    "name": "Ground Attack",
+    "turns": ""
+  },
+  "Grounded": {
+    "description": "Flying characters are no longer immune to Ground attacks; Ignores most evasion effects; Ground attacks are guaranteed to be critical hits",
+    "kind": "debuff",
+    "name": "Grounded",
+    "turns": "2 rounds"
+  },
+  "Guaranteed Crit": {
+    "description": "This attack will crit if possible",
+    "kind": "special",
+    "name": "Guaranteed Crit",
+    "turns": ""
+  },
+  "Guaranteed Hit": {
+    "description": "100% chance to hit... usually",
+    "kind": "special",
+    "name": "Guaranteed Hit",
+    "turns": ""
+  },
+  "Guardian Angel": {
+    "description": "The next time this character would be KO'ed, they are instead healed to 25% Health",
+    "kind": "buff",
+    "name": "Guardian Angel",
+    "turns": ""
+  },
+  "Guardian of the Galaxy": {
+    "description": "High chance to interrupt Follow-Ups and Counter-Attacks when paired with another Guardian of the Galaxy",
+    "kind": "special",
+    "name": "Guardian of the Galaxy",
+    "turns": ""
+  },
+  "Guile of the Panther": {
+    "description": "Passive stance that increases Evasion and lets Black Panther counter-attack missed strikes.",
+    "kind": "buff",
+    "name": "Guile of the Panther",
+    "turns": ""
+  },
+  "Half-Cocked": {
+    "description": "Starts combat with 3 Ammo Cells",
+    "kind": "special",
+    "name": "Half-Cocked",
+    "turns": ""
+  },
+  "Hallowed": {
+    "description": "150% Damage to Undead, Vampires & Demons; Only affects those with Hallowed Vulnerability",
+    "kind": "special",
+    "name": "Hallowed",
+    "turns": ""
+  },
+  "Hard Justice": {
+    "description": "Consumes 1 Retribution",
+    "kind": "special",
+    "name": "Hard Justice",
+    "turns": ""
+  },
+  "Hawkeye, Too": {
+    "description": "Attacks almost never miss;Attacks against marked targets are guaranteed to crit;Chance to gain an Extra Turn when attacking targets with Pinpoint Target",
+    "kind": "special",
+    "name": "Hawkeye, Too",
+    "turns": ""
+  },
+  "Heal": {
+    "description": "Restores some health",
+    "kind": "buff",
+    "name": "Heal",
+    "turns": ""
+  },
+  "Healing Factor": {
+    "description": "Healing Factor -",
+    "kind": "buff",
+    "name": "Healing Factor",
+    "turns": ""
+  },
+  "Healing Factor Thingie": {
+    "description": "Grants regeneration each time Deadpool is hit; Attacks that would reduce health to 0 have a chance to reduce health to 1% instead; Better than Wolverine!",
+    "kind": "special",
+    "name": "Healing Factor Thingie",
+    "turns": ""
+  },
+  "Heart of Shou-Lao": {
+    "description": "Increases all stats; Removes harmful effects",
+    "kind": "buff",
+    "name": "Heart of Shou-Lao",
+    "turns": "Expires next round"
+  },
+  "Heart of the Panther": {
+    "description": "Increases Accuracy",
+    "kind": "buff",
+    "name": "Heart of the Panther",
+    "turns": "2 rounds"
+  },
+  "Hemorrhaging Attack": {
+    "description": "Causes all applications of Bleeding to trigger",
+    "kind": "special",
+    "name": "Hemorrhaging Attack",
+    "turns": ""
+  },
+  "Heroic Feats": {
+    "description": "Grants Super Heroic, but only if Deadpool is a Level 16 Ranger",
+    "kind": "special",
+    "name": "Heroic Feats",
+    "turns": ""
+  },
+  "Hexed": {
+    "description": "Attacks have a chance to backfire",
+    "kind": "debuff",
+    "name": "Hexed",
+    "turns": "2 turns"
+  },
+  "Hidden Potential": {
+    "description": "Energy damage received is reduced by 50%; Energy attacks directed at Ms. Marvel restore 20% stamina",
+    "kind": "special",
+    "name": "Hidden Potential",
+    "turns": ""
+  },
+  "High Crits": {
+    "description": "Increased chance of critical hits",
+    "kind": "special",
+    "name": "High Crits",
+    "turns": ""
+  },
+  "Hippocratic Oath": {
+    "description": "Cannot use any action this round except Recharge; Has a chance to be removed when attacking Faiza",
+    "kind": "debuff",
+    "name": "Hippocratic Oath",
+    "turns": "1 Round"
+  },
+  "Hobbled": {
+    "description": "Attacks cannot be Stealthy",
+    "kind": "debuff",
+    "name": "Hobbled",
+    "turns": ""
+  },
+  "Hold Up": {
+    "description": "Domino shoots upward, knocking debris onto enemies and causing random debuffs",
+    "kind": "debuff",
+    "name": "Hold Up",
+    "turns": ""
+  },
+  "Honed Edge": {
+    "description": "Sif's next attack is guaranteed to be a critical hit",
+    "kind": "buff",
+    "name": "Honed Edge",
+    "turns": "3 rounds"
+  },
+  "Houngan Supreme": {
+    "description": "Grants all allies Magic Warding",
+    "kind": "special",
+    "name": "Houngan Supreme",
+    "turns": ""
+  },
+  "Hubbled": {
+    "description": "Attacks cannot be Stealthy",
+    "kind": "debuff",
+    "name": "Hubbled",
+    "turns": "1 round"
+  },
+  "Hulk Up": {
+    "description": "Increases Hulk's attack and accuracy; This effect can be applied up to 5 times",
+    "kind": "buff",
+    "name": "Hulk Up",
+    "turns": ""
+  },
+  "Hunter's Senses": {
+    "description": "Takes 10% less damage for each application of Bleeding on attacker",
+    "kind": "special",
+    "name": "Hunter's Senses",
+    "turns": ""
+  },
+  "Hunter-Gatherer": {
+    "description": "Reduces incoming damage from poisoned attackers by 20%. Performs a follow-up attack on single-target attacks against poisoned targets",
+    "kind": "special",
+    "name": "Hunter-Gatherer",
+    "turns": ""
+  },
+  "Hyper Reflexes": {
+    "description": "Block, Gain Rising Up, and Counter with Webbed against Generalists and Generalized targets",
+    "kind": "special",
+    "name": "Hyper Reflexes",
+    "turns": ""
+  },
+  "Hyperfocus": {
+    "description": "Deals extra damage while Focused",
+    "kind": "special",
+    "name": "Hyperfocus",
+    "turns": ""
+  },
+  "I Have A Plan": {
+    "description": "Chance to grant an Extra Turn and a Morale Boost when an ally attacks or is attacked",
+    "kind": "special",
+    "name": "I Have A Plan",
+    "turns": ""
+  },
+  "I am Groot": {
+    "description": "20% Chance to perform a second attack when attacking; Chance increases to 60% against an enemy with Dizzy, Exposed, Slowed, or Weakened",
+    "kind": "special",
+    "name": "I am Groot",
+    "turns": ""
+  },
+  "Ice Wall": {
+    "description": "Shield effect absorbs incoming damage",
+    "kind": "buff",
+    "name": "Ice Wall",
+    "turns": ""
+  },
+  "Ignore Defense": {
+    "description": "Damage ignores enemy's Defense stat; Attacks penetrate Shield statuses",
+    "kind": "special",
+    "name": "Ignore Defense",
+    "turns": ""
+  },
+  "Imba": {
+    "description": "It's what all the cool kids call it",
+    "kind": "buff",
+    "name": "Imba",
+    "turns": "3 rounds"
+  },
+  "Immobilized": {
+    "description": "Unable to use Melee abilities.",
+    "kind": "debuff",
+    "name": "Immobilized",
+    "turns": "1 round"
+  },
+  "Immortal Blood": {
+    "description": "Grants Quickening when attacking Bleeding targets",
+    "kind": "special",
+    "name": "Immortal Blood",
+    "turns": ""
+  },
+  "Impact Webbing": {
+    "description": "Has a chance to Apply Webbed to all enemies",
+    "kind": "special",
+    "name": "Impact Webbing",
+    "turns": ""
+  },
+  "Impaired": {
+    "description": "Attacks from target enemy do 20% less damage and cannot crit; Cancelled by Restrain or Subdue",
+    "kind": "debuff",
+    "name": "Impaired",
+    "turns": ""
+  },
+  "Impending Doom": {
+    "description": "Impending Doom -",
+    "kind": "buff",
+    "name": "Impending Doom",
+    "turns": ""
+  },
+  "In Control": {
+    "description": "Gains Catastrophic if Nova has Nova Force Control",
+    "kind": "special",
+    "name": "In Control",
+    "turns": ""
+  },
+  "In Your Face": {
+    "description": "Protects allies by drawing enemy single-target attacks and reducing incoming damage.",
+    "kind": "special",
+    "name": "In Your Face",
+    "turns": ""
+  },
+  "In the Fray": {
+    "description": "Deals increased damage; Restores more from Drain Essence; Increased chance to stun with Absorb Power",
+    "kind": "buff",
+    "name": "In the Fray",
+    "turns": "1 round"
+  },
+  "Incapacitation": {
+    "description": "Chance to lose a turn; Counts as Stun for actions that affect those targets",
+    "kind": "debuff",
+    "name": "Incapacitation",
+    "turns": "3 rounds"
+  },
+  "Infiltration Impulse": {
+    "description": "Performs a counter-attack against enemy attacks",
+    "kind": "buff",
+    "name": "Infiltration Impulse",
+    "turns": "2 Rounds"
+  },
+  "Inspiration": {
+    "description": "All Buff Action Cooldowns are reduced to 0; Does not affect War Stories",
+    "kind": "buff",
+    "name": "Inspiration",
+    "turns": "1 round"
+  },
+  "Inspiring Leadership": {
+    "description": "Grants all allies bonus Attack, Defense, Accuracy, and Evasion at the start of combat.",
+    "kind": "special",
+    "name": "Inspiring Leadership",
+    "turns": ""
+  },
+  "Intensive Training": {
+    "description": "Rising Up applied to all allies at the beginning of their turn; All Inhumans become immune to Dizzy, Exposed, Slowed, Weakened",
+    "kind": "special",
+    "name": "Intensive Training",
+    "turns": ""
+  },
+  "Interlocking Stones": {
+    "description": "Immune to Bleeding, Burning, and Chilled; Very high crit resistance",
+    "kind": "special",
+    "name": "Interlocking Stones",
+    "turns": ""
+  },
+  "Internal Bleeding": {
+    "description": "Taking damage every round or after performing hostile actions; Cannot be removed; Counts as and stacks with Bleeding",
+    "kind": "debuff",
+    "name": "Internal Bleeding",
+    "turns": "3 rounds"
+  },
+  "Intimidated": {
+    "description": "Reduces Attack. Accuracy, and Evasion",
+    "kind": "debuff",
+    "name": "Intimidated",
+    "turns": "2 rounds"
+  },
+  "Intimidating Presence": {
+    "description": "40% chance to apply Intimidated and Demoralize to all enemies before any action",
+    "kind": "special",
+    "name": "Intimidating Presence",
+    "turns": ""
+  },
+  "Invisibility": {
+    "description": "20% chance to avoid single-target attacks and gain Surprise Attack, granting a bonus to accuracy on next attack",
+    "kind": "special",
+    "name": "Invisibility",
+    "turns": ""
+  },
+  "Ionized": {
+    "description": "Taking additional damage from Radiation Exposure",
+    "kind": "debuff",
+    "name": "Ionized",
+    "turns": ""
+  },
+  "Jade Tiger Amulet": {
+    "description": "Immune to all Damage Over Time effects; Restores Health and Stamina every round; All Enemies gain Primal Fear, reducing Accuracy, Attack, Defense, and Evasion while preventing stat increasing effects",
+    "kind": "special",
+    "name": "Jade Tiger Amulet",
+    "turns": ""
+  },
+  "Jade Tiger God": {
+    "description": "Greatly increases Accuracy, Attack, Defense, and Evasion; Attacks gain Ethereal Strike and Hemorrhaging Attack; Taming the Tiger God becomes Challenge of the Tiger God",
+    "kind": "buff",
+    "name": "Jade Tiger God",
+    "turns": "1 round"
+  },
+  "Keen Senses": {
+    "description": "Grants Heightened Awareness when attacked, increasing Defense and Evasion",
+    "kind": "special",
+    "name": "Keen Senses",
+    "turns": ""
+  },
+  "Kicks Like a Mule": {
+    "description": "Lose next turn",
+    "kind": "debuff",
+    "name": "Kicks Like a Mule",
+    "turns": "2 turns"
+  },
+  "Kindred Spirit": {
+    "description": "Counts as both a Scrapper and Bruiser, gaining the advantages and disadvantages of both; Attacking grants a stack of Empathic Bond",
+    "kind": "special",
+    "name": "Kindred Spirit",
+    "turns": ""
+  },
+  "Kinetic Burst": {
+    "description": "Consumes all Kinetic Charges to deal extra damage; The more Kinetic Charges consumed, the more extra damage is applied",
+    "kind": "special",
+    "name": "Kinetic Burst",
+    "turns": ""
+  },
+  "Kinetic Charge": {
+    "description": "Grants 2-4 applications of Kinetic Charge; Increases chance to critical hit; Not consumed by Bo Roulette; Can be applied up to 4 times",
+    "kind": "buff",
+    "name": "Kinetic Charge",
+    "turns": ""
+  },
+  "Kinetic Energy": {
+    "description": "Deals increased damage on the next Brawl",
+    "kind": "buff",
+    "name": "Kinetic Energy",
+    "turns": "2 rounds"
+  },
+  "Kinetic Release": {
+    "description": "Consumes one Kinetic Charge to grant an extra turn",
+    "kind": "special",
+    "name": "Kinetic Release",
+    "turns": ""
+  },
+  "King of the Inhumans": {
+    "description": "Chance to summon a member of the Royal Family, granting a temporary benefit",
+    "kind": "special",
+    "name": "King of the Inhumans",
+    "turns": ""
+  },
+  "Knockout Punch": {
+    "description": "Stuns targets that have Combo Setup",
+    "kind": "special",
+    "name": "Knockout Punch",
+    "turns": ""
+  },
+  "Knuckle-Up": {
+    "description": "Reduces damage taken; Stacks up to 5 times",
+    "kind": "buff",
+    "name": "Knuckle-Up",
+    "turns": ""
+  },
+  "Korbinite Guardian": {
+    "description": "Protects allies that have low on Health from single-target attacks; Take less damage from enemy attacks; Stamina is restored every round",
+    "kind": "special",
+    "name": "Korbinite Guardian",
+    "turns": ""
+  },
+  "Kree Speed": {
+    "description": "Taking two actions after a full round",
+    "kind": "buff",
+    "name": "Kree Speed",
+    "turns": "expires next round"
+  },
+  "Land of Opportunity": {
+    "description": "Chance to Interrupt incoming enemy attacks, applying Focal Point to the enemy; Counters Focal Point debuffed enemies with Rolling Riposte (Desperation Attack, Act of Valor, Concentrated Efforts)",
+    "kind": "special",
+    "name": "Land of Opportunity",
+    "turns": ""
+  },
+  "Laptop": {
+    "description": "Checking the net while waiting for my turn",
+    "kind": "special",
+    "name": "Laptop",
+    "turns": ""
+  },
+  "Lead by Light": {
+    "description": "Every time Lead by Light is activated Faiza and her allies gain bonuses to their attacks",
+    "kind": "buff",
+    "name": "Lead by Light",
+    "turns": ""
+  },
+  "Lead the Charge": {
+    "description": "Loses a turn next round; Allies gain an extra turn next round",
+    "kind": "buff",
+    "name": "Lead the Charge",
+    "turns": ""
+  },
+  "Leader of the Hunt": {
+    "description": "Enemies with Mark of the Huntress gain Intimidate and Cower",
+    "kind": "special",
+    "name": "Leader of the Hunt",
+    "turns": ""
+  },
+  "Leather Jacket": {
+    "description": "Always in style",
+    "kind": "special",
+    "name": "Leather Jacket",
+    "turns": ""
+  },
+  "Legendary Outlaw": {
+    "description": "Chance to counter-attack enemies with Opportunity Debuffs that attack an ally. Chance increases if an ally is member of Guardians of the Galaxy, affects Guardians Uniforms only",
+    "kind": "special",
+    "name": "Legendary Outlaw",
+    "turns": ""
+  },
+  "Life of the Party": {
+    "description": "Chance to use Elixir of Recovery when attacked",
+    "kind": "special",
+    "name": "Life of the Party",
+    "turns": ""
+  },
+  "Like A Bullet": {
+    "description": "Follow-Ups with Pint-Sized Surprise on a single-target attack against Intimidated enemies",
+    "kind": "special",
+    "name": "Like A Bullet",
+    "turns": ""
+  },
+  "Like a Ninja": {
+    "description": "Deals extra damage and gains Stealthy and True Strike, but only if Deadpool is OP",
+    "kind": "special",
+    "name": "Like a Ninja",
+    "turns": ""
+  },
+  "Likes It Rough": {
+    "description": "Chance to restore Stamina when hit by attacks",
+    "kind": "special",
+    "name": "Likes It Rough",
+    "turns": ""
+  },
+  "Liquid Courage": {
+    "description": "Consumes all Well Fed to do extra damage; However, this also increases the chance to miss",
+    "kind": "special",
+    "name": "Liquid Courage",
+    "turns": ""
+  },
+  "Lock-On": {
+    "description": "Taking additional damage from ranged attacks",
+    "kind": "debuff",
+    "name": "Lock-On",
+    "turns": "3 turns"
+  },
+  "Locked Potential": {
+    "description": "Unlock with Potential Energy",
+    "kind": "special",
+    "name": "Locked Potential",
+    "turns": ""
+  },
+  "Lockheed": {
+    "description": "Protected by a dragon friend",
+    "kind": "special",
+    "name": "Lockheed",
+    "turns": ""
+  },
+  "Lots of Red Boxes": {
+    "description": "Causes Weakened, Exposed, Slowed, Dizzy, Combo Setup, and a bunch of other random debuffs, but only if Deadpool is Imba",
+    "kind": "debuff",
+    "name": "Lots of Red Boxes",
+    "turns": ""
+  },
+  "Lunar Lunatic": {
+    "description": "Chance to gain a new personality every round; Changes Moon Knight’s class, counter-attacks, follow-up attacks, and abilities",
+    "kind": "special",
+    "name": "Lunar Lunatic",
+    "turns": ""
+  },
+  "Macoldine Spell of Binding": {
+    "description": "Targeted ally is granted an extra turn for each remaining ally; All other allies are Fatigued",
+    "kind": "buff",
+    "name": "Macoldine Spell of Binding",
+    "turns": "1 turn"
+  },
+  "Magnetic Attraction": {
+    "description": "Protects allies from single target or area attacks. Applies Magnetized to attackers",
+    "kind": "buff",
+    "name": "Magnetic Attraction",
+    "turns": ""
+  },
+  "Magnetic Velocity": {
+    "description": "For Each Stack; Gain a damage boost; Chance to gain an extra turn",
+    "kind": "buff",
+    "name": "Magnetic Velocity",
+    "turns": ""
+  },
+  "Magnetized": {
+    "description": "Attacks from this character can't crit; Can't dodge attacks",
+    "kind": "debuff",
+    "name": "Magnetized",
+    "turns": "2 rounds"
+  },
+  "Magnetized Blast Mine": {
+    "description": "Surrounded by blast explosives; Explodes when Magnetized or Detonated ; Does not detonate on counter-attacks or follow-ups; Triggered Explosion gains Paragon Exploiter, Exploit Attrition, and ignores the defense stat",
+    "kind": "debuff",
+    "name": "Magnetized Blast Mine",
+    "turns": ""
+  },
+  "Malleable": {
+    "description": "May reduce damage from non-energy attacks",
+    "kind": "special",
+    "name": "Malleable",
+    "turns": ""
+  },
+  "Man Without Fear": {
+    "description": "Immune to Fear effects",
+    "kind": "special",
+    "name": "Man Without Fear",
+    "turns": ""
+  },
+  "Man in the Middle": {
+    "description": "Protects allies from single-target attacks; Consumes Well Fed to counter attacks",
+    "kind": "buff",
+    "name": "Man in the Middle",
+    "turns": "expires next round"
+  },
+  "Mangle": {
+    "description": "Unable to use Buff and Heal abilities",
+    "kind": "debuff",
+    "name": "Mangle",
+    "turns": "1 round"
+  },
+  "Mark of the Huntress": {
+    "description": "Attacks against this target are guaranteed to hit; Allies that defeat this target with an attack gain Health",
+    "kind": "debuff",
+    "name": "Mark of the Huntress",
+    "turns": "4 rounds"
+  },
+  "Martyr": {
+    "description": "Guaranteed to survive being KO'd once and restored to 100% health; Removes all Harmful Effects when restored by Martyr; Takes 2 actions every round after being restored by Martyr",
+    "kind": "special",
+    "name": "Martyr",
+    "turns": ""
+  },
+  "Master Assassin": {
+    "description": "20% chance to perform a preemptive counter against melee attacks; Avoids attacks that are countered in this way",
+    "kind": "special",
+    "name": "Master Assassin",
+    "turns": ""
+  },
+  "Master Marksman": {
+    "description": "Attacks almost never miss; Attacks against marked targets are guaranteed to crit",
+    "kind": "special",
+    "name": "Master Marksman",
+    "turns": ""
+  },
+  "Masterful Blow": {
+    "description": "Gains Fatal Blow and Ignore Defense if Nova has Nova Force Mastery",
+    "kind": "special",
+    "name": "Masterful Blow",
+    "turns": ""
+  },
+  "Medal of Honor": {
+    "description": "Land of Opportunity's chance to Interrupt is greatly increased",
+    "kind": "buff",
+    "name": "Medal of Honor",
+    "turns": "3 rounds"
+  },
+  "Melee Interface": {
+    "description": "Switch Interface to Melee Specialist",
+    "kind": "special",
+    "name": "Melee Interface",
+    "turns": ""
+  },
+  "Melt Armor": {
+    "description": "All attacks against this target ignore defense",
+    "kind": "debuff",
+    "name": "Melt Armor",
+    "turns": "2 turns"
+  },
+  "Mental Anguish": {
+    "description": "Takes heavy damage after performing an offensive action next turn; Can be removed with Recharge",
+    "kind": "debuff",
+    "name": "Mental Anguish",
+    "turns": "1 round"
+  },
+  "Mental Coordination": {
+    "description": "Increases Accuracy, Attack, Defense, and Evasion; High chance of performing a follow-up attack after allies' single-target attacks",
+    "kind": "buff",
+    "name": "Mental Coordination",
+    "turns": "1 round"
+  },
+  "Mental Prowess": {
+    "description": "Hits against targets with Weak Mind are guaranteed to be critical hits",
+    "kind": "special",
+    "name": "Mental Prowess",
+    "turns": ""
+  },
+  "Mental Shield": {
+    "description": "Protects against psychic attacks and grants immunity to Mind Control and fear-based debuffs.",
+    "kind": "special",
+    "name": "Mental Shield",
+    "turns": ""
+  },
+  "Might of Mjolnir": {
+    "description": "{{{1}}}",
+    "kind": "buff",
+    "name": "Might of Mjolnir",
+    "turns": ""
+  },
+  "Mighty Attack": {
+    "description": "Consumes all stacks of Might of Mjolnir for extra damage",
+    "kind": "special",
+    "name": "Mighty Attack",
+    "turns": ""
+  },
+  "Migraine": {
+    "description": "Reduces damage on next attack",
+    "kind": "debuff",
+    "name": "Migraine",
+    "turns": "2 rounds"
+  },
+  "Mind Control": {
+    "description": "50% chance to protect enemies from allies' attacks; Removed after triggering; Psychic effect",
+    "kind": "debuff",
+    "name": "Mind Control",
+    "turns": "2 rounds"
+  },
+  "Mind Link": {
+    "description": "Protects allies from single-target attacks",
+    "kind": "buff",
+    "name": "Mind Link",
+    "turns": "3 rounds"
+  },
+  "Mirror Image": {
+    "description": "High chance to Avoid the next two single-target attacks",
+    "kind": "buff",
+    "name": "Mirror Image",
+    "turns": "4 rounds"
+  },
+  "Misdirection": {
+    "description": "Attacks against Fantomex and his allies have a 20% chance of being negated by illusions",
+    "kind": "special",
+    "name": "Misdirection",
+    "turns": ""
+  },
+  "Mistress of the Elements": {
+    "description": "Resistance to the elements reduces Fire, Ice, Lightning, and Water damage by 50%",
+    "kind": "special",
+    "name": "Mistress of the Elements",
+    "turns": ""
+  },
+  "Mock Combat": {
+    "description": "When attacked, changes class to the attacker's counter-class",
+    "kind": "special",
+    "name": "Mock Combat",
+    "turns": ""
+  },
+  "Monster Hunter": {
+    "description": "All actions of an enemy with Hunter's Mark are counter-attacked with Hunter's Shot; Hunter's Shot causes Bleeding and Pain to the target, and applies Rising Up to Elsa Bloodstone",
+    "kind": "special",
+    "name": "Monster Hunter",
+    "turns": ""
+  },
+  "Morphogenetic Healing Factor": {
+    "description": "Gradually restores Health during combat; Removes a damage over time effect every round; Restores some health after Recharge",
+    "kind": "special",
+    "name": "Morphogenetic Healing Factor",
+    "turns": ""
+  },
+  "Mystic Energy": {
+    "description": "Restores Stamina each turn",
+    "kind": "buff",
+    "name": "Mystic Energy",
+    "turns": ""
+  },
+  "Nanoplague": {
+    "description": "Deals damage every turn; Prevents most beneficial statuses; Removed by resting or healing",
+    "kind": "debuff",
+    "name": "Nanoplague",
+    "turns": "2 rounds"
+  },
+  "Natural Leader": {
+    "description": "Has a chance of giving Morale Boost to allies that take damage, increasing all stats",
+    "kind": "special",
+    "name": "Natural Leader",
+    "turns": ""
+  },
+  "Near Fatal": {
+    "description": "Defeats normal enemies with less than 20% health; Greatly damages Bosses with less than 20% health",
+    "kind": "debuff",
+    "name": "Near Fatal",
+    "turns": "2 rounds"
+  },
+  "Neutralized": {
+    "description": "Removes and prevents stat increasing effects",
+    "kind": "debuff",
+    "name": "Neutralized",
+    "turns": ""
+  },
+  "Nimble": {
+    "description": "50% chance to avoid melee and ranged attacks",
+    "kind": "buff",
+    "name": "Nimble",
+    "turns": "2 rounds"
+  },
+  "Noble Sacrifice": {
+    "description": "30% chance to protect an ally from an oncoming attack; Increased chance to avoid attacks while protecting; Can even protect all allies from area attacks",
+    "kind": "special",
+    "name": "Noble Sacrifice",
+    "turns": ""
+  },
+  "Nothing for Nothing": {
+    "description": "Enemies with Mark of the Huntress gain Buff Blocker",
+    "kind": "special",
+    "name": "Nothing for Nothing",
+    "turns": ""
+  },
+  "Nova Prime": {
+    "description": "Counts as both a Bruiser and a Blaster, gaining the advantages and disadvantages of both",
+    "kind": "special",
+    "name": "Nova Prime",
+    "turns": ""
+  },
+  "Nut Up or Shut Up": {
+    "description": "• Consumes all stacks of Nutty for extra damage. Will not grant an Extra Turn",
+    "kind": "special",
+    "name": "Nut Up or Shut Up",
+    "turns": ""
+  },
+  "Nutty": {
+    "description": "20% chance per stack to gain an Extra Turn after attacking; Stacks up to 5 times",
+    "kind": "buff",
+    "name": "Nutty",
+    "turns": "3 rounds"
+  },
+  "OP": {
+    "description": "It stands for \"Overpowered,\" duh",
+    "kind": "buff",
+    "name": "OP",
+    "turns": "3 rounds"
+  },
+  "Oblivion": {
+    "description": "Immune to harmful debuffs",
+    "kind": "special",
+    "name": "Oblivion",
+    "turns": ""
+  },
+  "Off-balance": {
+    "description": "Removes and prevents Counter-Attack effects",
+    "kind": "debuff",
+    "name": "Off-balance",
+    "turns": "1 round"
+  },
+  "Omen": {
+    "description": "Removes and prevents Healing effects while active",
+    "kind": "debuff",
+    "name": "Omen",
+    "turns": "2 rounds"
+  },
+  "On The Other Hand": {
+    "description": "Heals allies after damaging enemies",
+    "kind": "buff",
+    "name": "On The Other Hand",
+    "turns": ""
+  },
+  "Open Wound": {
+    "description": "Chance to apply Ravaged and up to 3 applications of Bleeding",
+    "kind": "debuff",
+    "name": "Open Wound",
+    "turns": ""
+  },
+  "Opportunist": {
+    "description": "Has a chance to cause Cornered, Exhausted, Impaired, Neutralized, Off-Balance, Staggered, or Winded",
+    "kind": "debuff",
+    "name": "Opportunist",
+    "turns": ""
+  },
+  "Organic Ice": {
+    "description": "Immune to Burning, Chilled, Frozen, and Pyrophoric; Reduces damage from most fire and ice attacks by 50%",
+    "kind": "special",
+    "name": "Organic Ice",
+    "turns": ""
+  },
+  "Organic Steel": {
+    "description": "Immune to Bleeding, Burning, and Chilled; Resistant to Psychic attacks; Very high crit resistance",
+    "kind": "special",
+    "name": "Organic Steel",
+    "turns": ""
+  },
+  "Outwit": {
+    "description": "Chance to precounter attacks with Disadvantage; Creating a negative effect according to the class and beneficial buffs of the target; Gaining one Antimatter",
+    "kind": "special",
+    "name": "Outwit",
+    "turns": ""
+  },
+  "Overcharge": {
+    "description": "Restores all Stamina; Grants Maximum Charged Capacitors; Next attack drains all Stamina",
+    "kind": "buff",
+    "name": "Overcharge",
+    "turns": ""
+  },
+  "Overheated": {
+    "description": "Can't gain Charged Capacitors",
+    "kind": "debuff",
+    "name": "Overheated",
+    "turns": "1 round"
+  },
+  "Overkill Mastery": {
+    "description": "Gains Paragon Exploiter, Exploit Opportunity and Intimidated if Nova has Nova Force Mastery",
+    "kind": "special",
+    "name": "Overkill Mastery",
+    "turns": ""
+  },
+  "Ozone": {
+    "description": "Taking additional damage from Electricity attacks and effects",
+    "kind": "debuff",
+    "name": "Ozone",
+    "turns": ""
+  },
+  "Pain": {
+    "description": "Increases damage taken by 15%; This effect stacks up to 5 times",
+    "kind": "debuff",
+    "name": "Pain",
+    "turns": "3 rounds"
+  },
+  "Pain Train": {
+    "description": "Causes Pain. Applies Exposed to targets with Pain. Applies Wide-Open to targets with Exposed.",
+    "kind": "debuff",
+    "name": "Pain Train",
+    "turns": ""
+  },
+  "Panacea Response": {
+    "description": "All allies remove a harmful status effect at the beginning of their turn; Will not remove Exhausted or Stun",
+    "kind": "special",
+    "name": "Panacea Response",
+    "turns": ""
+  },
+  "Panther Stance": {
+    "description": "Increases Attack and Defense",
+    "kind": "buff",
+    "name": "Panther Stance",
+    "turns": "2 rounds"
+  },
+  "Paragon Exploiter": {
+    "description": "Deals extra damage against targets with Combo Setup, Dizzy, Exposed, Slowed, Stunned or Weakened",
+    "kind": "special",
+    "name": "Paragon Exploiter",
+    "turns": ""
+  },
+  "Particle Manipulation": {
+    "description": "• Consumes all Ambient Particles from allies • Increases damage done for each consumed Ambient Particles",
+    "kind": "special",
+    "name": "Particle Manipulation",
+    "turns": ""
+  },
+  "Path of Brawn": {
+    "description": "Counts as both a Scrapper and Bruiser and gains the advantages and disadvantages of both",
+    "kind": "special",
+    "name": "Path of Brawn",
+    "turns": ""
+  },
+  "Path of Cunning": {
+    "description": "Counts as both an Infiltrator and a Tactician while in combat and gains the advantages and disadvantages of both",
+    "kind": "special",
+    "name": "Path of Cunning",
+    "turns": ""
+  },
+  "Path of Mastery": {
+    "description": "Counts as both a Scrapper and Infiltrator and gains the advantages and disadvantages of both",
+    "kind": "special",
+    "name": "Path of Mastery",
+    "turns": ""
+  },
+  "Path of Might": {
+    "description": "Counts as both a Blaster and Bruiser and gains the advantages and disadvantages of both",
+    "kind": "special",
+    "name": "Path of Might",
+    "turns": ""
+  },
+  "Perfect Shot": {
+    "description": "Next ranged attack deals extra damage",
+    "kind": "buff",
+    "name": "Perfect Shot",
+    "turns": "2 rounds"
+  },
+  "Phased": {
+    "description": "Avoids all attacks except magic and psychic attacks; Increased damage on next attack; Removed after attacking; Cannot protect allies",
+    "kind": "buff",
+    "name": "Phased",
+    "turns": ""
+  },
+  "Phased Advantage": {
+    "description": "Deals extra damage while Phased; Damage ignores enemy's Defense stat; Attacks penetrate Shield statuses",
+    "kind": "special",
+    "name": "Phased Advantage",
+    "turns": ""
+  },
+  "Phased Disruption": {
+    "description": "Does not remove or gain the benefits of Astral Form, Ethereal, Intangible or Phased",
+    "kind": "special",
+    "name": "Phased Disruption",
+    "turns": ""
+  },
+  "Pheromones": {
+    "description": "Those chemicals go straight to the brain.",
+    "kind": "debuff",
+    "name": "Pheromones",
+    "turns": "2 rounds"
+  },
+  "Phoenix Potential: Fiery Retribution": {
+    "description": "Allies have a chance to unleash Phoenix power each turn; Deals additional fire damage to enemies when attacking or attacked",
+    "kind": "special",
+    "name": "Phoenix Potential: Fiery Retribution",
+    "turns": ""
+  },
+  "Pin Cushion": {
+    "description": "Taking additional damage from follow-up attacks",
+    "kind": "debuff",
+    "name": "Pin Cushion",
+    "turns": ""
+  },
+  "Pinpoint Target": {
+    "description": "Single-target attacks against this target are guaranteed to hit",
+    "kind": "debuff",
+    "name": "Pinpoint Target",
+    "turns": "3 turns"
+  },
+  "Plasma Body": {
+    "description": "Immune to most fire attacks; Deals fire damage when struck by melee attacks; Converts Burning to Flame On!; Recharge grants Flame On!",
+    "kind": "special",
+    "name": "Plasma Body",
+    "turns": ""
+  },
+  "Point Counter Point": {
+    "description": "Any attack provokes a counter-attack from Beast",
+    "kind": "debuff",
+    "name": "Point Counter Point",
+    "turns": "1 turn"
+  },
+  "Possessed": {
+    "description": "Psychic effect which causes the target to immediately attack an ally; Cannot use any action besides Recharge on the next turn",
+    "kind": "debuff",
+    "name": "Possessed",
+    "turns": "expires next turn"
+  },
+  "Potential Energy": {
+    "description": "Unlocks and increases the power of mutant abilities",
+    "kind": "buff",
+    "name": "Potential Energy",
+    "turns": ""
+  },
+  "Potential Unleashed": {
+    "description": "Raises all stats for one round; Removes debuffs when applied",
+    "kind": "buff",
+    "name": "Potential Unleashed",
+    "turns": "1 round"
+  },
+  "Power of the Immortals": {
+    "description": "Requires Quickening to Unlock; Consumes Quickening when used",
+    "kind": "special",
+    "name": "Power of the Immortals",
+    "turns": ""
+  },
+  "Predictive Shielding": {
+    "description": "Preemptively creates small/large shields when attacked",
+    "kind": "buff",
+    "name": "Predictive Shielding",
+    "turns": "2 rounds"
+  },
+  "Preservation": {
+    "description": "• Shield effect absorbs incoming damage • Removes harmful status effects from the target and prevents new applications • Heals target when shield is removed",
+    "kind": "buff",
+    "name": "Preservation",
+    "turns": ""
+  },
+  "Pressure Points": {
+    "description": "Has a chance to cause Dizzy, Exposed, Slowed or Weakened",
+    "kind": "debuff",
+    "name": "Pressure Points",
+    "turns": ""
+  },
+  "Prismatic Shield": {
+    "description": "Shield effect absorbs incoming damage; Immune to Blind and Dark Effects",
+    "kind": "buff",
+    "name": "Prismatic Shield",
+    "turns": "1 round"
+  },
+  "Private Eye": {
+    "description": "Chance to apply Target Focus on enemies when they perform an action; Chance to gain Fatal Intel when enemies perform an action",
+    "kind": "special",
+    "name": "Private Eye",
+    "turns": ""
+  },
+  "Probability Field": {
+    "description": "Creates random buffs on all allies and random debuffs on all enemies",
+    "kind": "special",
+    "name": "Probability Field",
+    "turns": ""
+  },
+  "Protect the Pride": {
+    "description": "Ka-Zar and Zabu offer their protection from single target and area attacks",
+    "kind": "buff",
+    "name": "Protect the Pride",
+    "turns": ""
+  },
+  "Protective Shroud": {
+    "description": "Concealment grants a 50% chance to Avoid single-target attacks; Unlocks additional defensive benefits on Storm's attack",
+    "kind": "buff",
+    "name": "Protective Shroud",
+    "turns": "2 rounds"
+  },
+  "Psionic Shadow": {
+    "description": "50% chance to avoid Melee, Ranged and Psychic attacks",
+    "kind": "buff",
+    "name": "Psionic Shadow",
+    "turns": ""
+  },
+  "Psychic Attack": {
+    "description": "Ignores most Avoidance, Shield, Protect, Counter effects",
+    "kind": "special",
+    "name": "Psychic Attack",
+    "turns": ""
+  },
+  "Psychic Energy Attack": {
+    "description": "Ignores most Avoidance, Shield, Counter, and Protect effects; Deals energy damage to targets immune to psychic attacks",
+    "kind": "special",
+    "name": "Psychic Energy Attack",
+    "turns": ""
+  },
+  "Psychic Lock": {
+    "description": "The next action executed becomes locked out for one round; This does not lock out counter-attacks or trigger off of counter-attacks",
+    "kind": "debuff",
+    "name": "Psychic Lock",
+    "turns": "1 round"
+  },
+  "Psychic Scanning": {
+    "description": "Chance to perform a preemptive Psychic attack when attacked; Guaranteed preemptive attack against Psychic attacks",
+    "kind": "special",
+    "name": "Psychic Scanning",
+    "turns": ""
+  },
+  "Psychic Warding": {
+    "description": "Taking less damage from Psychic attacks and effects; Removes one negative Psychic effect every round",
+    "kind": "special",
+    "name": "Psychic Warding",
+    "turns": ""
+  },
+  "Pyrophoric": {
+    "description": "Nearby fire and explosive attacks may chain to this target, causing extra damage",
+    "kind": "debuff",
+    "name": "Pyrophoric",
+    "turns": ""
+  },
+  "Quick Action": {
+    "description": "Grants an immediate free turn after using; Does not trigger follow-up attacks",
+    "kind": "special",
+    "name": "Quick Action",
+    "turns": ""
+  },
+  "Quickness": {
+    "description": "Increases Accuracy and Evasion by 10%; Consumes one Quickness to counter attacks; This effect can be applied up to 5 times",
+    "kind": "buff",
+    "name": "Quickness",
+    "turns": ""
+  },
+  "Radar Sense": {
+    "description": "All attacks gain Stealthy; Increased Accuracy and Evasion",
+    "kind": "buff",
+    "name": "Radar Sense",
+    "turns": "3 rounds"
+  },
+  "Radiation Exposure": {
+    "description": "Deals damage every turn; Increases damage taken from energy attacks",
+    "kind": "debuff",
+    "name": "Radiation Exposure",
+    "turns": "3 rounds"
+  },
+  "Rage of the Destroyer": {
+    "description": "Increases the Rage of the Destroyer with The Destroyer's Ire; Adds Bleeding, Critical Hits, and Healing to attacks as Rage increases; Removed after successfully attacked by a single-target attack",
+    "kind": "buff",
+    "name": "Rage of the Destroyer",
+    "turns": "1 round"
+  },
+  "Rage of the Panther": {
+    "description": "Chance to gain Enraged when attacking or being attacked, boosting Attack and stacking Fury.",
+    "kind": "buff",
+    "name": "Rage of the Panther",
+    "turns": ""
+  },
+  "Raise A Glass": {
+    "description": "Other Warriors Three also drink and gain these effects when used.",
+    "kind": "special",
+    "name": "Raise A Glass",
+    "turns": ""
+  },
+  "Rapid Fire": {
+    "description": "Performs multiple consecutive ranged hits in a single attack.",
+    "kind": "special",
+    "name": "Rapid Fire",
+    "turns": ""
+  },
+  "Ravaged": {
+    "description": "Takes increased damage from Bleeding",
+    "kind": "debuff",
+    "name": "Ravaged",
+    "turns": "3 turns"
+  },
+  "Reality Warping": {
+    "description": "Probability manipulation grants a 20% chance to avoid attacks",
+    "kind": "special",
+    "name": "Reality Warping",
+    "turns": ""
+  },
+  "Reboot": {
+    "description": "Chance for attacks that would reduce health below 0 to cause a system reboot, restoring health to full and removing all debuffs",
+    "kind": "special",
+    "name": "Reboot",
+    "turns": ""
+  },
+  "Rebuff Buffs": {
+    "description": "Increases damage and causes Buff Blocker, but only if Deadpool is OP; Removes beneficial status effects from the target and prevents new applications",
+    "kind": "debuff",
+    "name": "Rebuff Buffs",
+    "turns": ""
+  },
+  "Rebuttal": {
+    "description": "Chance to apply Opportunist after an enemy attack",
+    "kind": "special",
+    "name": "Rebuttal",
+    "turns": ""
+  },
+  "Reconstruction Matrix": {
+    "description": "Shield effect absorbs incoming damage; Restores health over time",
+    "kind": "buff",
+    "name": "Reconstruction Matrix",
+    "turns": "1 round"
+  },
+  "Recuperation": {
+    "description": "Restoring stamina every turn",
+    "kind": "buff",
+    "name": "Recuperation",
+    "turns": "2 rounds"
+  },
+  "Reduced Potential": {
+    "description": "Chance to Lock Out Melee, Ranged, Buff, or Debuff Abilities",
+    "kind": "debuff",
+    "name": "Reduced Potential",
+    "turns": "2 rounds"
+  },
+  "Remove Buffs": {
+    "description": "Removes beneficial status effects from the target",
+    "kind": "debuff",
+    "name": "Remove Buffs",
+    "turns": ""
+  },
+  "Remove Debuffs": {
+    "description": "Remove harmful status effects from the target",
+    "kind": "buff",
+    "name": "Remove Debuffs",
+    "turns": ""
+  },
+  "Replicating Shields": {
+    "description": "Preemptively creates a Repelling Force Field before an enemy attacks",
+    "kind": "buff",
+    "name": "Replicating Shields",
+    "turns": ""
+  },
+  "Restorative Nanobots": {
+    "description": "Restores health every turn; Removes harmful effects when first applied",
+    "kind": "buff",
+    "name": "Restorative Nanobots",
+    "turns": ""
+  },
+  "Revenge Tactics": {
+    "description": "{{{Section 2}}}",
+    "kind": "special",
+    "name": "Revenge Tactics",
+    "turns": ""
+  },
+  "Riders On The Storm": {
+    "description": "Provides Amped Up to all allies, increasing damage on attacks and providing a chance to evade enemy attacks",
+    "kind": "special",
+    "name": "Riders On The Storm",
+    "turns": ""
+  },
+  "Righteous": {
+    "description": "Beneficial status effects can not be removed by enemy attacks or harmful status effects",
+    "kind": "special",
+    "name": "Righteous",
+    "turns": ""
+  },
+  "Ring Imperial": {
+    "description": "Ring Imperial -",
+    "kind": "debuff",
+    "name": "Ring Imperial",
+    "turns": ""
+  },
+  "Ring of Fire": {
+    "description": "Takes fire damage when attacking with Melee attacks",
+    "kind": "debuff",
+    "name": "Ring of Fire",
+    "turns": "1 round"
+  },
+  "Rising Up": {
+    "description": "Has a chance to gain Focused, Fortified, Agile, or Strengthened",
+    "kind": "buff",
+    "name": "Rising Up",
+    "turns": ""
+  },
+  "Ruler of Limbo": {
+    "description": "Chance when attacking or attacked to summon a demon",
+    "kind": "special",
+    "name": "Ruler of Limbo",
+    "turns": ""
+  },
+  "Run and Gun": {
+    "description": "Access to future weaponry; Returns to Normal Actions",
+    "kind": "special",
+    "name": "Run and Gun",
+    "turns": ""
+  },
+  "Runaways Rallying Cry": {
+    "description": "All Allies gain \"Try Not To Die\" when two or more Runaways are present at the beginning of combat",
+    "kind": "special",
+    "name": "Runaways Rallying Cry",
+    "turns": ""
+  },
+  "Sacrifice": {
+    "description": "Protects allies from single target attacks; Grants allies Sacrificial Strength when reduced to 0 HP",
+    "kind": "special",
+    "name": "Sacrifice",
+    "turns": ""
+  },
+  "Samurai Spirit": {
+    "description": "Chance to interrupt incoming enemy attacks and counter-attacks",
+    "kind": "buff",
+    "name": "Samurai Spirit",
+    "turns": ""
+  },
+  "Sated": {
+    "description": "Increases Accuracy, Attack, Defense, and Evasion; Removes and Prevents Hunger and Starving; Restores health and stamina when applied",
+    "kind": "buff",
+    "name": "Sated",
+    "turns": "1 round"
+  },
+  "Scent of Blood": {
+    "description": "Critically hits any bleeding target.",
+    "kind": "buff",
+    "name": "Scent of Blood",
+    "turns": "2 rounds"
+  },
+  "Scrappy Sentiment": {
+    "description": "Single target attacks grant a follow-up attack",
+    "kind": "buff",
+    "name": "Scrappy Sentiment",
+    "turns": "2 rounds"
+  },
+  "Screaming Mimi": {
+    "description": "Counts as both a Tactician and a Blaster while in combat and gains the advantages and disadvantages of both",
+    "kind": "special",
+    "name": "Screaming Mimi",
+    "turns": ""
+  },
+  "Second Chances": {
+    "description": "Chance to grant an ally an extra turn after their action",
+    "kind": "special",
+    "name": "Second Chances",
+    "turns": ""
+  },
+  "Self-Defense": {
+    "description": "Chance to pre-emptively counter incoming enemy attacks",
+    "kind": "special",
+    "name": "Self-Defense",
+    "turns": ""
+  },
+  "Self-Preservation": {
+    "description": "Starts the combat with Preservation",
+    "kind": "buff",
+    "name": "Self-Preservation",
+    "turns": ""
+  },
+  "Shadow Guard": {
+    "description": "Avoids up to two attacks",
+    "kind": "buff",
+    "name": "Shadow Guard",
+    "turns": "2 turns"
+  },
+  "Shadow Strike": {
+    "description": "Consumes Psionic Shadow to deal extra damage",
+    "kind": "special",
+    "name": "Shadow Strike",
+    "turns": ""
+  },
+  "Sharpened Claws": {
+    "description": "The next attack that hits is guaranteed to be a critical hit",
+    "kind": "buff",
+    "name": "Sharpened Claws",
+    "turns": ""
+  },
+  "Shell Shocked": {
+    "description": "Takes damage after using an offensive action; Chance to take damage after using a counter-attack or follow-up",
+    "kind": "debuff",
+    "name": "Shell Shocked",
+    "turns": "1 round"
+  },
+  "Shield Breaker": {
+    "description": "Removes and prevents new shields",
+    "kind": "debuff",
+    "name": "Shield Breaker",
+    "turns": "1 round"
+  },
+  "Shield Guard": {
+    "description": "Protects allies from single-target or area attacks; Counters attacks with Shield Bash",
+    "kind": "buff",
+    "name": "Shield Guard",
+    "turns": "1 round"
+  },
+  "Shield Slam": {
+    "description": "Deals extra damage when this character is shielded",
+    "kind": "special",
+    "name": "Shield Slam",
+    "turns": ""
+  },
+  "Shield of the Seraphim": {
+    "description": "Absorbs incoming damage",
+    "kind": "buff",
+    "name": "Shield of the Seraphim",
+    "turns": "2 turns"
+  },
+  "Shield-Maiden": {
+    "description": "Protects allies that are low health from single-target attacks; Will not protect targets with Deathwatch; Will not protect if low on health unless Deathwatch is active",
+    "kind": "special",
+    "name": "Shield-Maiden",
+    "turns": ""
+  },
+  "Shocking": {
+    "description": "Deals extra damage against targets with Crackle, Ozone, and Static Charge",
+    "kind": "special",
+    "name": "Shocking",
+    "turns": ""
+  },
+  "Shocking Development": {
+    "description": "Chance to cause Ozone, Crackle, Fried Circuits, and Static Charge",
+    "kind": "debuff",
+    "name": "Shocking Development",
+    "turns": ""
+  },
+  "Short Circuit": {
+    "description": "Short Circuit -",
+    "kind": "special",
+    "name": "Short Circuit",
+    "turns": ""
+  },
+  "Short Fuse": {
+    "description": "Extends Recharge, allowing a bruiser to gain Enraged as a quick action.",
+    "kind": "special",
+    "name": "Short Fuse",
+    "turns": ""
+  },
+  "Show-Off": {
+    "description": "Chance to add a second hit, Pain, Off-Balance, and increases the chance to Stun",
+    "kind": "special",
+    "name": "Show-Off",
+    "turns": ""
+  },
+  "Shred": {
+    "description": "Reduces Attack and Defense; Increases damage taken while Bleeding; Counts as Bleeding but is not removed by effects that remove Bleeding; This effect can be applied 3 times",
+    "kind": "debuff",
+    "name": "Shred",
+    "turns": "3 rounds"
+  },
+  "Silk-Sense": {
+    "description": "Preemptively Counters enemy attacks; Attacks countered in this way are evaded; This is not triggered by attacks made by Symbiotes",
+    "kind": "special",
+    "name": "Silk-Sense",
+    "turns": ""
+  },
+  "Sixth Sense": {
+    "description": "Chance to preemptively counter when an ally is being attacked.; Chance Increases if the ally is an Inhuman",
+    "kind": "special",
+    "name": "Sixth Sense",
+    "turns": ""
+  },
+  "Sixty-Four Rotations": {
+    "description": "Replaces Macabre Fandango with Fouetté en Tournant; Returns to Macabre Fandango after using Fouetté en Tournant",
+    "kind": "special",
+    "name": "Sixty-Four Rotations",
+    "turns": ""
+  },
+  "Skirmisher": {
+    "description": "Increases damage dealt by counter-attacks and follow-up attacks.",
+    "kind": "buff",
+    "name": "Skirmisher",
+    "turns": ""
+  },
+  "Skittering Darkness": {
+    "description": "50% Chance to avoid attacks; Attacks become Stealthy",
+    "kind": "buff",
+    "name": "Skittering Darkness",
+    "turns": "2 rounds"
+  },
+  "Slowed": {
+    "description": "Evasion reduced by 25%",
+    "kind": "debuff",
+    "name": "Slowed",
+    "turns": "3 rounds"
+  },
+  "Smartest Man in the Room": {
+    "description": "Each round triggers a new Analysis",
+    "kind": "special",
+    "name": "Smartest Man in the Room",
+    "turns": ""
+  },
+  "Snack Time": {
+    "description": "• Requires and consumes one Acorn Power",
+    "kind": "special",
+    "name": "Snack Time",
+    "turns": ""
+  },
+  "Snared Target": {
+    "description": "Attacks against Webbed targets are guaranteed to hit and crit",
+    "kind": "special",
+    "name": "Snared Target",
+    "turns": ""
+  },
+  "Some Assembly Required": {
+    "description": "Not usable without E.V.A.",
+    "kind": "special",
+    "name": "Some Assembly Required",
+    "turns": ""
+  },
+  "Something About Us": {
+    "description": "\"I roll twenties\"; The attacks of Domino and her allies are more likely to be critical hits",
+    "kind": "special",
+    "name": "Something About Us",
+    "turns": ""
+  },
+  "Son of Zeus": {
+    "description": "Takes increasingly less damage and deals increasingly more damage when Strengthened, Fortified, Agile or Focused; Gains Blessing of Olympus if Strengthened, Fortified, Agile and Focused",
+    "kind": "special",
+    "name": "Son of Zeus",
+    "turns": ""
+  },
+  "Sonic Shielding": {
+    "description": "Taking reduced damage from enemy attacks; Prevents Extra Damage from Attacks that Exploit status effects",
+    "kind": "buff",
+    "name": "Sonic Shielding",
+    "turns": ""
+  },
+  "Sorcerer Supreme": {
+    "description": "Chance to gather Mystic Energy whan an enemy attacks; Consumes 3 Mystic Energies to gain Power of the Principalities",
+    "kind": "special",
+    "name": "Sorcerer Supreme",
+    "turns": ""
+  },
+  "Soul Charge": {
+    "description": "Magik gains Soul Charges when attacking or defending; consumed to empower Unleash Hell.",
+    "kind": "buff",
+    "name": "Soul Charge",
+    "turns": "Stacking"
+  },
+  "Soul Charge: Paragon Exploiter": {
+    "description": "Consumes one Soul Charge to gain Paragon Exploiter:; Deals extra damage against targets with Combo Setup, Dizzy, Exposed, Slowed, Stunned or Weakened",
+    "kind": "special",
+    "name": "Soul Charge: Paragon Exploiter",
+    "turns": ""
+  },
+  "Soul Charge: Soulfire": {
+    "description": "Consume one Soul Charge to cause Soulfire",
+    "kind": "debuff",
+    "name": "Soul Charge: Soulfire",
+    "turns": ""
+  },
+  "Soulfire": {
+    "description": "Taking magic damage every turn; Removes beneficial statuses when applied",
+    "kind": "debuff",
+    "name": "Soulfire",
+    "turns": "2 rounds"
+  },
+  "Soulstice": {
+    "description": "Attacks have a chance to cause allies to join in on single-target attacks; Allies have a chance to retaliate when an ally is hit by single-target attacks; Increases Accuracy, Attack, Defense, and Evasion",
+    "kind": "special",
+    "name": "Soulstice",
+    "turns": "3 rounds"
+  },
+  "Sound Defense": {
+    "description": "Chance to avoid attacks; Chance to counter attacks",
+    "kind": "special",
+    "name": "Sound Defense",
+    "turns": ""
+  },
+  "Sound the Alarm": {
+    "description": "Grants Agile, Focused, Fortified, and Strengthened",
+    "kind": "buff",
+    "name": "Sound the Alarm",
+    "turns": ""
+  },
+  "Southern Hospitality": {
+    "description": "Chance to counter enemy attacks with Absorb Power",
+    "kind": "special",
+    "name": "Southern Hospitality",
+    "turns": ""
+  },
+  "Spectral Shenanigans": {
+    "description": "Increased Damage against targets with an active Shield",
+    "kind": "special",
+    "name": "Spectral Shenanigans",
+    "turns": ""
+  },
+  "Spider Equilibrium": {
+    "description": "Gains Magnetic Velocity after attacking",
+    "kind": "special",
+    "name": "Spider Equilibrium",
+    "turns": ""
+  },
+  "Spider Serum": {
+    "description": "Immune to Poison, Radiation Exposure, and Bio Attacks.",
+    "kind": "special",
+    "name": "Spider Serum",
+    "turns": ""
+  },
+  "Spider-Sense": {
+    "description": "Evades the next single-target attack; Grants an extra turn on a successful Spider-Sense dodge; This is not triggered by attacks made by Symbiotes",
+    "kind": "buff",
+    "name": "Spider-Sense",
+    "turns": "1 round"
+  },
+  "Spirit of the Savage Land": {
+    "description": "Attacks that would reduce health to 0 have a chance to reduce health to 1% instead",
+    "kind": "special",
+    "name": "Spirit of the Savage Land",
+    "turns": ""
+  },
+  "Squall Line": {
+    "description": "Exploits Chilled and triggers Static Charge if Storm has Elemental Mastery",
+    "kind": "special",
+    "name": "Squall Line",
+    "turns": ""
+  },
+  "Staggered": {
+    "description": "Cannot dodge most attacks; Ignores most Advoidance effects",
+    "kind": "debuff",
+    "name": "Staggered",
+    "turns": "3 rounds"
+  },
+  "Stamina Recharge": {
+    "description": "Restores stamina",
+    "kind": "buff",
+    "name": "Stamina Recharge",
+    "turns": ""
+  },
+  "Static Charge": {
+    "description": "Nearby electric attacks may chain to this target, causing extra damage.",
+    "kind": "debuff",
+    "name": "Static Charge",
+    "turns": "3 rounds"
+  },
+  "Static Cling": {
+    "description": "Protects and counters attacks made by enemies with Static Charge; Guaranteed hit against targets with Static Charge",
+    "kind": "buff",
+    "name": "Static Cling",
+    "turns": ""
+  },
+  "Static Pull": {
+    "description": "Chance to interrupt attacks made by enemies with Static Charge",
+    "kind": "special",
+    "name": "Static Pull",
+    "turns": ""
+  },
+  "Steadfast": {
+    "description": "Grants immunity to Stun and similar action-preventing debuffs.",
+    "kind": "buff",
+    "name": "Steadfast",
+    "turns": ""
+  },
+  "Stealthy": {
+    "description": "Does not trigger counter-attacks or protect abilities",
+    "kind": "special",
+    "name": "Stealthy",
+    "turns": ""
+  },
+  "Steel Curtain": {
+    "description": "Protects allies from single-target attacks; Takes reduced damage",
+    "kind": "buff",
+    "name": "Steel Curtain",
+    "turns": ""
+  },
+  "Stepping Razor": {
+    "description": "70% chance to avoid one attack and counter-attack with Stepping Disc",
+    "kind": "buff",
+    "name": "Stepping Razor",
+    "turns": "1 round"
+  },
+  "Stonewall": {
+    "description": "Protects allies from single-target attacks; Absorbs a certain amount of damage; Grants an extra turn and stamina when attacked; Can't dodge while active",
+    "kind": "buff",
+    "name": "Stonewall",
+    "turns": ""
+  },
+  "Strategic Analysis": {
+    "description": "Chance to put Targeted on enemies when they attack",
+    "kind": "special",
+    "name": "Strategic Analysis",
+    "turns": ""
+  },
+  "Strengthened": {
+    "description": "Attack increased by 25%",
+    "kind": "buff",
+    "name": "Strengthened",
+    "turns": "3 rounds"
+  },
+  "Stroke of Luck": {
+    "description": "Greatly Increases stats for this turn",
+    "kind": "buff",
+    "name": "Stroke of Luck",
+    "turns": "expires next round"
+  },
+  "Stun": {
+    "description": "Loses next turn; Reduced chance to dodge",
+    "kind": "debuff",
+    "name": "Stun",
+    "turns": "1 turn"
+  },
+  "Subtle": {
+    "description": "Does not trigger most status effects",
+    "kind": "special",
+    "name": "Subtle",
+    "turns": ""
+  },
+  "Summon Attack": {
+    "description": "Does not trigger counter or retaliation effects",
+    "kind": "special",
+    "name": "Summon Attack",
+    "turns": ""
+  },
+  "Super Squirrelly": {
+    "description": "20% chance to avoid attacks; Grants Acorn Power when an attack is avoided this way; Immune to Targeting effects",
+    "kind": "special",
+    "name": "Super Squirrelly",
+    "turns": ""
+  },
+  "Suppressed Urges": {
+    "description": "Locks out I Hunger until the next round; Chance to remove all Hunger when applied",
+    "kind": "buff",
+    "name": "Suppressed Urges",
+    "turns": "expires next round"
+  },
+  "Supreme": {
+    "description": "Applies Rising Up when attacked",
+    "kind": "special",
+    "name": "Supreme",
+    "turns": ""
+  },
+  "Survival Training": {
+    "description": "Grants all party members damage reduction by 50% while Health is over 80%",
+    "kind": "special",
+    "name": "Survival Training",
+    "turns": ""
+  },
+  "Sweet Christmas!": {
+    "description": "Consumes all stacks of Knuckle-Up; Increases damage for each stack",
+    "kind": "special",
+    "name": "Sweet Christmas!",
+    "turns": ""
+  },
+  "Swift Vengeance": {
+    "description": "Is a Quick Action if Moon Knight has Retribution; Consumes 1 Retribution",
+    "kind": "special",
+    "name": "Swift Vengeance",
+    "turns": ""
+  },
+  "T-O Control": {
+    "description": "T-O Control -",
+    "kind": "buff",
+    "name": "T-O Control",
+    "turns": ""
+  },
+  "Tactical Insight": {
+    "description": "Chance to gain an extra turn when changing classes",
+    "kind": "special",
+    "name": "Tactical Insight",
+    "turns": ""
+  },
+  "Tactical Tendency": {
+    "description": "Attacks grant an extra turn",
+    "kind": "buff",
+    "name": "Tactical Tendency",
+    "turns": "2 rounds"
+  },
+  "Takedown": {
+    "description": "Has an increased chance to cause Stun per application of Quickness",
+    "kind": "special",
+    "name": "Takedown",
+    "turns": ""
+  },
+  "Talkback": {
+    "description": "Chance to counter:; Melee actions with Fistigons: Firestarter; Buff & Debuff actions with Fistigons: Shock of the Lightning; Range actions with Fistigons: Boom Boom Pow",
+    "kind": "special",
+    "name": "Talkback",
+    "turns": ""
+  },
+  "Target Focus": {
+    "description": "Increases damage taken by the next single-target attack",
+    "kind": "debuff",
+    "name": "Target Focus",
+    "turns": "2 turns"
+  },
+  "Targeted": {
+    "description": "Attacks against this target are guaranteed to hit and crit",
+    "kind": "debuff",
+    "name": "Targeted",
+    "turns": "1 turn"
+  },
+  "Team Hawkeye": {
+    "description": "Hawkeye and Kate Bishop gain a Follow-Up attack after the other performs a single target attack",
+    "kind": "special",
+    "name": "Team Hawkeye",
+    "turns": ""
+  },
+  "Tech Upgrade": {
+    "description": "Technology attacks do extra damage",
+    "kind": "buff",
+    "name": "Tech Upgrade",
+    "turns": "3 rounds"
+  },
+  "Techno-Organic Wings": {
+    "description": "Immune to ground attacks; 20% chance to avoid attacks",
+    "kind": "special",
+    "name": "Techno-Organic Wings",
+    "turns": ""
+  },
+  "Teenage Astro Girl": {
+    "description": "Gains Grit When Attacking; Counters with Reduced Potential & Shield Slam",
+    "kind": "special",
+    "name": "Teenage Astro Girl",
+    "turns": ""
+  },
+  "Tenacious": {
+    "description": "Can be used while Stunned",
+    "kind": "special",
+    "name": "Tenacious",
+    "turns": ""
+  },
+  "Tenderized": {
+    "description": "Takes increased damage from Slashing attacks",
+    "kind": "debuff",
+    "name": "Tenderized",
+    "turns": "4 turns"
+  },
+  "Teresing Boost": {
+    "description": "Restores a small amount of health every turn",
+    "kind": "buff",
+    "name": "Teresing Boost",
+    "turns": "2 turns"
+  },
+  "That's Just Rude": {
+    "description": "Chance for a guaranteed hit and adds a third hit, Pain, Perfect Shot, Exhausted, and increases the chance to Stun",
+    "kind": "special",
+    "name": "That's Just Rude",
+    "turns": ""
+  },
+  "The Eternal Vigilant": {
+    "description": "Chance to prevent enemy attacks",
+    "kind": "buff",
+    "name": "The Eternal Vigilant",
+    "turns": ""
+  },
+  "The Living Vampire": {
+    "description": "Gains Hunger every round; Gains Hunger when attacked or attacking Bleeding enemies",
+    "kind": "special",
+    "name": "The Living Vampire",
+    "turns": ""
+  },
+  "The Sun Also Rises": {
+    "description": "Grants random beneficial effects to allies",
+    "kind": "buff",
+    "name": "The Sun Also Rises",
+    "turns": "1 turn"
+  },
+  "The White Knight": {
+    "description": "Gains Retribution when an ally is attacked",
+    "kind": "special",
+    "name": "The White Knight",
+    "turns": ""
+  },
+  "There Is Only Doom!": {
+    "description": "May not be on the same team as other Heroes; Greater than average health; Takes 2 actions each round",
+    "kind": "special",
+    "name": "There Is Only Doom!",
+    "turns": ""
+  },
+  "Thorns": {
+    "description": "Successful enemy melee attacks against this target give the attacker Bleeding and immediately Hemorrhage; This effect can be applied 3 times",
+    "kind": "buff",
+    "name": "Thorns",
+    "turns": "2 rounds"
+  },
+  "Tiger's Fury": {
+    "description": "*Increases Attack and Defense *This effect increases when attacked *Stacks up to two times",
+    "kind": "buff",
+    "name": "Tiger's Fury",
+    "turns": ""
+  },
+  "Time Shift": {
+    "description": "Grants one party member an extra turn; Only one extra turn may be taken each round",
+    "kind": "buff",
+    "name": "Time Shift",
+    "turns": "expires next round"
+  },
+  "Tingling Spider-Sense": {
+    "description": "Chance to evade single target attacks; Attacks evaded in this way are countered with Backbeat Rimshots",
+    "kind": "special",
+    "name": "Tingling Spider-Sense",
+    "turns": ""
+  },
+  "Totally Broken": {
+    "description": "I expect to get nerfed soon",
+    "kind": "buff",
+    "name": "Totally Broken",
+    "turns": "3 rounds"
+  },
+  "Trained on Titan": {
+    "description": "Counts as both a Scrapper and Bruiser and gains the advantages and disadvantages of both",
+    "kind": "special",
+    "name": "Trained on Titan",
+    "turns": ""
+  },
+  "Trigger Happy": {
+    "description": "Joins in on another ally's Follow-Up or Counter-Attack",
+    "kind": "special",
+    "name": "Trigger Happy",
+    "turns": ""
+  },
+  "Trigger Man": {
+    "description": "Chance for a follow-up attack when an ally does a counter or a follow-up attack.",
+    "kind": "special",
+    "name": "Trigger Man",
+    "turns": ""
+  },
+  "True Grit": {
+    "description": "Consumes all stacks of Grit to deal extra damage",
+    "kind": "special",
+    "name": "True Grit",
+    "turns": ""
+  },
+  "True Strike": {
+    "description": "Ignores most Avoidance effects",
+    "kind": "special",
+    "name": "True Strike",
+    "turns": ""
+  },
+  "Ubiquitous Power": {
+    "description": "Increases all stats",
+    "kind": "buff",
+    "name": "Ubiquitous Power",
+    "turns": "3 turns"
+  },
+  "Unbreakable Skin": {
+    "description": "Immune to Bleeding; Very high crit resistance",
+    "kind": "special",
+    "name": "Unbreakable Skin",
+    "turns": ""
+  },
+  "Unexpected Strike": {
+    "description": "Has a 60% chance to perform a follow-up Ambush",
+    "kind": "special",
+    "name": "Unexpected Strike",
+    "turns": ""
+  },
+  "Unibeam Focus": {
+    "description": "Increases the damage and accuracy of Unibeam; Removed if not refreshed each round",
+    "kind": "buff",
+    "name": "Unibeam Focus",
+    "turns": ""
+  },
+  "Unleash Energy": {
+    "description": "Consumes all stacks of Cosmic Energy to deal extra damage.",
+    "kind": "special",
+    "name": "Unleash Energy",
+    "turns": ""
+  },
+  "Unlucky": {
+    "description": "Reduces Accuracy and Evasion",
+    "kind": "debuff",
+    "name": "Unlucky",
+    "turns": "3 turns"
+  },
+  "Valorous Knight": {
+    "description": "Gains Valor when attacking; Gains Valor when an enemy is defeated",
+    "kind": "special",
+    "name": "Valorous Knight",
+    "turns": ""
+  },
+  "Vampire Hunter": {
+    "description": "Successful attacks against Vampires have a chance to Stun; Chance to assist when an ally attacks or is attacked",
+    "kind": "special",
+    "name": "Vampire Hunter",
+    "turns": ""
+  },
+  "Vampiric Thirst": {
+    "description": "Increases Accuracy, Attack, Defense, and Evasion; Attacks with Drain Life now restore Stamina",
+    "kind": "buff",
+    "name": "Vampiric Thirst",
+    "turns": "expires next round"
+  },
+  "Vengeance": {
+    "description": "50% chance to counter Melee attacks with Brawl; 50% chance to counter Ranged attacks with Venom Blast",
+    "kind": "special",
+    "name": "Vengeance",
+    "turns": ""
+  },
+  "War on Crime": {
+    "description": "Increases Retribution by 1",
+    "kind": "special",
+    "name": "War on Crime",
+    "turns": ""
+  },
+  "Way of the Samurai": {
+    "description": "Protects allies who have less than 60% Health from Single Target or Area Attacks; Has a chance to block attacks taking reduced damage",
+    "kind": "special",
+    "name": "Way of the Samurai",
+    "turns": ""
+  },
+  "Way of the Warrior": {
+    "description": "Chance to perform an attack when any ally attacks or is attacked.",
+    "kind": "special",
+    "name": "Way of the Warrior",
+    "turns": ""
+  },
+  "Weak Mind": {
+    "description": "Increases the damage taken by Psychic attacks and effects",
+    "kind": "debuff",
+    "name": "Weak Mind",
+    "turns": "3 rounds"
+  },
+  "Weak Point": {
+    "description": "The next attack against this target is guaranteed to hit and crit",
+    "kind": "debuff",
+    "name": "Weak Point",
+    "turns": "2 turns"
+  },
+  "Weakened": {
+    "description": "Attack reduced by 25%",
+    "kind": "debuff",
+    "name": "Weakened",
+    "turns": "3 rounds"
+  },
+  "Webbed": {
+    "description": "Reduces Evasion; Attacks do 20% less damage and cannot crit; A second application of Webbed applies Tangled Web; A third application of Webbed applies in Binding Web",
+    "kind": "debuff",
+    "name": "Webbed",
+    "turns": "2 rounds"
+  },
+  "Webbing Stream": {
+    "description": "Apply 1 to 3 applications of Webbed",
+    "kind": "debuff",
+    "name": "Webbing Stream",
+    "turns": ""
+  },
+  "Well Fed": {
+    "description": "That hit the spot",
+    "kind": "buff",
+    "name": "Well Fed",
+    "turns": "3 rounds"
+  },
+  "Whiff of Brimstone": {
+    "description": "20% chance to teleport to avoid incomming attacks; Applies Combo Setup to attackers after teleporting away; Immune to Cornered, Off-balance and Pinpoint effects",
+    "kind": "special",
+    "name": "Whiff of Brimstone",
+    "turns": ""
+  },
+  "Whirling Dervish": {
+    "description": "Replaces Macabre Fandango with Sword Dance; Returns to Macabre Fandango after using Sword Dance",
+    "kind": "special",
+    "name": "Whirling Dervish",
+    "turns": ""
+  },
+  "Wide-Open": {
+    "description": "Taking additional damage from melee attack",
+    "kind": "debuff",
+    "name": "Wide-Open",
+    "turns": ""
+  },
+  "Widowmaker": {
+    "description": "The next attack has a chance to Stun",
+    "kind": "buff",
+    "name": "Widowmaker",
+    "turns": ""
+  },
+  "Wielder of Excalibur": {
+    "description": "Lead by Light grants Faiza bonuses; Level 1: Protect low health allies; Level 2: Interrupt attacks against low health allies; Level 3: When interrupting against low health allies gain an extra turn",
+    "kind": "special",
+    "name": "Wielder of Excalibur",
+    "turns": ""
+  },
+  "Wild Card": {
+    "description": "Chance to assist when an ally attacks or is attacked • Grants one Kinetic Charge",
+    "kind": "special",
+    "name": "Wild Card",
+    "turns": ""
+  },
+  "Wild Shots": {
+    "description": "Has a low chance to hit",
+    "kind": "special",
+    "name": "Wild Shots",
+    "turns": ""
+  },
+  "Wind Wall": {
+    "description": "Absorbs damage on each attack; Applies Off-Balance to attackers",
+    "kind": "buff",
+    "name": "Wind Wall",
+    "turns": "4 rounds"
+  },
+  "Wind-Up": {
+    "description": "Next attack does 25% more damage",
+    "kind": "buff",
+    "name": "Wind-Up",
+    "turns": ""
+  },
+  "Winded": {
+    "description": "Removes and prevents Follow-Up attacks",
+    "kind": "debuff",
+    "name": "Winded",
+    "turns": "1 Round"
+  },
+  "Witty Retort": {
+    "description": "Chance to preemptively apply Distracted when an enemy attacks; This chance is increased if a Warrior Three is attacked",
+    "kind": "special",
+    "name": "Witty Retort",
+    "turns": ""
+  },
+  "Wound of Cerynitis": {
+    "description": "Ranged damage reduced by 40%",
+    "kind": "debuff",
+    "name": "Wound of Cerynitis",
+    "turns": ""
+  },
+  "Woven Vibranium": {
+    "description": "Chance when attacked by melee to take half damage and cause Dizzy to attackers",
+    "kind": "special",
+    "name": "Woven Vibranium",
+    "turns": ""
+  },
+  "Zen Trance": {
+    "description": "Chance to perform a Follow-Up attack after performing a Single Target Attack; After a Follow-Up Attack, Debuffs are removed and Health is gained",
+    "kind": "special",
+    "name": "Zen Trance",
+    "turns": ""
+  }
+}

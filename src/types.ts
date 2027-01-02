@@ -17,6 +17,70 @@ export type ReleaseWaveKey =
   | 'wave_6_late'
   | 'special_named';
 
+export interface WikiEffectRef {
+  name: string;
+  scope: string;
+  kind: 'buff' | 'debuff' | 'special' | 'passive' | 'heroic';
+  turns: string;
+  description: string;
+}
+
+export interface WikiAbilityMeta {
+  owner: string;
+  heroClass: string;
+  abilityName: string;
+  unlockLevel: number;
+  stamina: string;
+  target: string;
+  cooldown: string;
+  hits: string;
+  hitCrit: string;
+  types: string[];
+  passives: Array<{
+    name: string;
+    kind: 'buff' | 'debuff' | 'special' | 'passive' | 'heroic';
+    description: string;
+  }>;
+  effects: WikiEffectRef[];
+  mae?: number;
+}
+
+export interface WikiHeroMoveset {
+  name: string;
+  heroClass: string;
+  bio: string;
+  passives: string[];
+  abilities: Array<{
+    slot: number;
+    unlockLevel: number;
+    name: string;
+    stamina: string;
+    target: string;
+    cooldown: string;
+    hits: string;
+    hitCrit: string;
+    types: string[];
+    effects: Array<{ name: string; scope: string }>;
+  }>;
+}
+
+export interface WikiStatusEffect {
+  name: string;
+  kind: 'buff' | 'debuff' | 'special' | 'passive' | 'heroic';
+  turns: string;
+  description: string;
+}
+
+export interface WikiCatalogSummary {
+  verifiedIcons: number;
+  heroesIndexed: number;
+  effectsIndexed: number;
+  buffsCount: number;
+  debuffsCount: number;
+  spriteSheetsIndexed: number;
+  extractedSpriteSheets: number;
+}
+
 export interface AssetItem {
   id: string;
   name: string;
@@ -49,6 +113,8 @@ export interface AssetItem {
   duplicateOf: string | null;
   /** True if this item has been visually or wiki-identified */
   isIdentified: boolean;
+  /** Structured MAA Wiki moveset, passive, and effect metadata when matched */
+  wikiMeta?: WikiAbilityMeta;
 }
 
 export interface CategorySummary {
@@ -113,6 +179,7 @@ export interface ArchiveMetadata {
     methodName: string;
     isUnityClass: boolean;
   }>;
+  wikiSummary?: WikiCatalogSummary;
 }
 
 export interface ManifestResponse {

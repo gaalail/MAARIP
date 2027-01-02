@@ -60,6 +60,65 @@ export const ArchiveInfo: React.FC<ArchiveInfoProps> = ({ meta, onRefresh }) => 
         />
       </div>
 
+      {/* Structured Wiki & Sprite Database Index */}
+      {meta.wikiSummary && (
+        <div className="bg-[#0e1522] border border-emerald-500/30 rounded-2xl p-5 space-y-4">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h2 className="text-sm font-bold text-white">Structured Wiki &amp; Sprite Database Index</h2>
+              <p className="text-xs text-slate-400 mt-0.5">
+                Canonical lookup tables cross-referenced from the MAA Wiki and Sprite Database (game #2362).
+              </p>
+            </div>
+            <span className="text-[11px] font-mono text-emerald-300 bg-emerald-500/10 border border-emerald-400/30 px-2.5 py-1 rounded-lg self-start sm:self-auto">
+              /data/*.json live
+            </span>
+          </div>
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+            <div className="rounded-xl bg-[#090e18] border border-slate-800 p-3">
+              <div className="text-[10px] font-semibold uppercase tracking-wider text-slate-400">
+                Pixel-Verified Icons
+              </div>
+              <div className="text-xl font-extrabold font-mono text-emerald-300 mt-1">
+                {meta.wikiSummary.verifiedIcons}
+              </div>
+              <div className="text-[11px] text-slate-500 mt-0.5">Matched to Wiki ability art</div>
+            </div>
+            <div className="rounded-xl bg-[#090e18] border border-slate-800 p-3">
+              <div className="text-[10px] font-semibold uppercase tracking-wider text-slate-400">
+                Hero Movesets
+              </div>
+              <div className="text-xl font-extrabold font-mono text-sky-300 mt-1">
+                {meta.wikiSummary.heroesIndexed}
+              </div>
+              <div className="text-[11px] text-slate-500 mt-0.5">Full 1–4 kits &amp; passives</div>
+            </div>
+            <div className="rounded-xl bg-[#090e18] border border-slate-800 p-3">
+              <div className="text-[10px] font-semibold uppercase tracking-wider text-slate-400">
+                Effects &amp; Passives
+              </div>
+              <div className="text-xl font-extrabold font-mono text-amber-300 mt-1">
+                {meta.wikiSummary.effectsIndexed}
+              </div>
+              <div className="text-[11px] text-slate-500 mt-0.5">
+                {meta.wikiSummary.buffsCount} buffs · {meta.wikiSummary.debuffsCount} debuffs
+              </div>
+            </div>
+            <div className="rounded-xl bg-[#090e18] border border-slate-800 p-3">
+              <div className="text-[10px] font-semibold uppercase tracking-wider text-slate-400">
+                Sprite Sheets Indexed
+              </div>
+              <div className="text-xl font-extrabold font-mono text-indigo-300 mt-1">
+                {meta.wikiSummary.spriteSheetsIndexed}
+              </div>
+              <div className="text-[11px] text-slate-500 mt-0.5">
+                {meta.wikiSummary.extractedSpriteSheets} combat packs extracted
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+
       {/* Export Sorted Catalog Bar */}
       <div className="bg-[#0e1522] border border-sky-500/35 rounded-2xl p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>

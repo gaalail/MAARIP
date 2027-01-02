@@ -1,0 +1,2786 @@
+{
+  "gameId": 2362,
+  "source": "https://spritedatabase.net/game/2362",
+  "count": 397,
+  "sheets": [
+    {
+      "id": 17113,
+      "name": "Agent Faces",
+      "url": "https://spritedatabase.net/file/17113",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17872,
+      "name": "Female Aegis Armor",
+      "url": "https://spritedatabase.net/file/17872",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17105,
+      "name": "Female Impact Suits",
+      "url": "https://spritedatabase.net/file/17105",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17103,
+      "name": "Female Jumpsuit",
+      "url": "https://spritedatabase.net/file/17103",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17106,
+      "name": "Female S.Tech Armors",
+      "url": "https://spritedatabase.net/file/17106",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17104,
+      "name": "Female TechSuits",
+      "url": "https://spritedatabase.net/file/17104",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17107,
+      "name": "Female Trenches",
+      "url": "https://spritedatabase.net/file/17107",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17873,
+      "name": "Male Aegis Armor",
+      "url": "https://spritedatabase.net/file/17873",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17110,
+      "name": "Male Impact Suits",
+      "url": "https://spritedatabase.net/file/17110",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17108,
+      "name": "Male Jumpsuit",
+      "url": "https://spritedatabase.net/file/17108",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17111,
+      "name": "Male S.Tech Armors",
+      "url": "https://spritedatabase.net/file/17111",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17109,
+      "name": "Male TechSuits",
+      "url": "https://spritedatabase.net/file/17109",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17112,
+      "name": "Male Trenches",
+      "url": "https://spritedatabase.net/file/17112",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17630,
+      "name": "Power Armors (Effects)",
+      "url": "https://spritedatabase.net/file/17630",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20333,
+      "name": "A-Bomb (modern)",
+      "url": "https://spritedatabase.net/file/20333",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 21009,
+      "name": "Adam Warlock (modern)",
+      "url": "https://spritedatabase.net/file/21009",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18304,
+      "name": "Agent Venom (classic)",
+      "url": "https://spritedatabase.net/file/18304",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19342,
+      "name": "Angela (Marvel NOW!)",
+      "url": "https://spritedatabase.net/file/19342",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17759,
+      "name": "Angel (modern)",
+      "url": "https://spritedatabase.net/file/17759",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17874,
+      "name": "Angel (X-Force Archangel)",
+      "url": "https://spritedatabase.net/file/17874",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19763,
+      "name": "Ant-Man (modern)",
+      "url": "https://spritedatabase.net/file/19763",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18647,
+      "name": "Anti-Venom (original)",
+      "url": "https://spritedatabase.net/file/18647",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17921,
+      "name": "Ares (modern)",
+      "url": "https://spritedatabase.net/file/17921",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16465,
+      "name": "Avalanche (classic)",
+      "url": "https://spritedatabase.net/file/16465",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16834,
+      "name": "Baron Mordo (classic)",
+      "url": "https://spritedatabase.net/file/16834",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18335,
+      "name": "Beast (Horseman of Pestilence)",
+      "url": "https://spritedatabase.net/file/18335",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16762,
+      "name": "Beast (modern)",
+      "url": "https://spritedatabase.net/file/16762",
+      "extracted": true,
+      "localPath": "/sprites/heroes/hero-beast"
+    },
+    {
+      "id": 20367,
+      "name": "Beetle (modern)",
+      "url": "https://spritedatabase.net/file/20367",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19311,
+      "name": "Beta Ray Bill (classic)",
+      "url": "https://spritedatabase.net/file/19311",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17875,
+      "name": "Bishop (Uncanny)",
+      "url": "https://spritedatabase.net/file/17875",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17979,
+      "name": "Black Bolt (classic)",
+      "url": "https://spritedatabase.net/file/17979",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15795,
+      "name": "Black Cat (classic)",
+      "url": "https://spritedatabase.net/file/15795",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16401,
+      "name": "Black Cat (Claws)",
+      "url": "https://spritedatabase.net/file/16401",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17490,
+      "name": "Black Knight (modern)",
+      "url": "https://spritedatabase.net/file/17490",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 21010,
+      "name": "Black Knight (Mokk, Breaker of Faith)",
+      "url": "https://spritedatabase.net/file/21010",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15796,
+      "name": "Black Panther (classic)",
+      "url": "https://spritedatabase.net/file/15796",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20846,
+      "name": "Black Panther (Urban Jungle)",
+      "url": "https://spritedatabase.net/file/20846",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15797,
+      "name": "Black Widow (Avengers)",
+      "url": "https://spritedatabase.net/file/15797",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19655,
+      "name": "Black Widow (Avengers: Age of Ultron)",
+      "url": "https://spritedatabase.net/file/19655",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15798,
+      "name": "Black Widow (classic)",
+      "url": "https://spritedatabase.net/file/15798",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16458,
+      "name": "Black Widow (Gray Suit)",
+      "url": "https://spritedatabase.net/file/16458",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18967,
+      "name": "Blade (modern)",
+      "url": "https://spritedatabase.net/file/18967",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17603,
+      "name": "Blizzard (modern)",
+      "url": "https://spritedatabase.net/file/17603",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20851,
+      "name": "Blue Marvel (Modern)",
+      "url": "https://spritedatabase.net/file/20851",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16466,
+      "name": "Boomerang (classic)",
+      "url": "https://spritedatabase.net/file/16466",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16831,
+      "name": "Cable (classic)",
+      "url": "https://spritedatabase.net/file/16831",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20712,
+      "name": "Cammi (Modern)",
+      "url": "https://spritedatabase.net/file/20712",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18768,
+      "name": "Cannonball (Marvel NOW!)",
+      "url": "https://spritedatabase.net/file/18768",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16402,
+      "name": "Captain America (Avengers)",
+      "url": "https://spritedatabase.net/file/16402",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19659,
+      "name": "Captain America (Avengers: Age of Ultron)",
+      "url": "https://spritedatabase.net/file/19659",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15799,
+      "name": "Captain America (classic)",
+      "url": "https://spritedatabase.net/file/15799",
+      "extracted": true,
+      "localPath": "/sprites/heroes/hero-cap-wwii"
+    },
+    {
+      "id": 18542,
+      "name": "Captain America (Cpt. Steve Rogers)",
+      "url": "https://spritedatabase.net/file/18542",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16403,
+      "name": "Captain America (WWII)",
+      "url": "https://spritedatabase.net/file/16403",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17343,
+      "name": "Captain Britain (Heroic)",
+      "url": "https://spritedatabase.net/file/17343",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19660,
+      "name": "Chase Stein (original)",
+      "url": "https://spritedatabase.net/file/19660",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20713,
+      "name": "Cloak and Dagger (Classic)",
+      "url": "https://spritedatabase.net/file/20713",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20458,
+      "name": "Colleen Wing (modern)",
+      "url": "https://spritedatabase.net/file/20458",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15800,
+      "name": "Colossus (classic)",
+      "url": "https://spritedatabase.net/file/15800",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16404,
+      "name": "Colossus (modern)",
+      "url": "https://spritedatabase.net/file/16404",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16667,
+      "name": "Colossus (Phoenix 5)",
+      "url": "https://spritedatabase.net/file/16667",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16469,
+      "name": "Constrictor (classic)",
+      "url": "https://spritedatabase.net/file/16469",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19075,
+      "name": "Crystal (Heroic Age)",
+      "url": "https://spritedatabase.net/file/19075",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15801,
+      "name": "Cyclops (modern)",
+      "url": "https://spritedatabase.net/file/15801",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16668,
+      "name": "Cyclops (Phoenix 5)",
+      "url": "https://spritedatabase.net/file/16668",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18010,
+      "name": "Cyclops (Uncanny)",
+      "url": "https://spritedatabase.net/file/18010",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20663,
+      "name": "Daimon Hellstrom (Angrir, Breaker of Souls)",
+      "url": "https://spritedatabase.net/file/20663",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17816,
+      "name": "Daimon Hellstrom (modern)",
+      "url": "https://spritedatabase.net/file/17816",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15802,
+      "name": "Daredevil (classic)",
+      "url": "https://spritedatabase.net/file/15802",
+      "extracted": true,
+      "localPath": "/sprites/heroes/hero-daredevil"
+    },
+    {
+      "id": 20316,
+      "name": "Daredevil (Man Without Fear)",
+      "url": "https://spritedatabase.net/file/20316",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18165,
+      "name": "Daredevil (original)",
+      "url": "https://spritedatabase.net/file/18165",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16763,
+      "name": "Deadpool (classic)",
+      "url": "https://spritedatabase.net/file/16763",
+      "extracted": true,
+      "localPath": "/sprites/heroes/hero-deadpool"
+    },
+    {
+      "id": 18691,
+      "name": "Deadpool (Uncanny X-Force)",
+      "url": "https://spritedatabase.net/file/18691",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20850,
+      "name": "Death Locket (Original)",
+      "url": "https://spritedatabase.net/file/20850",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19663,
+      "name": "Deathlok (Marvel NOW!)",
+      "url": "https://spritedatabase.net/file/19663",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16056,
+      "name": "Destroyer (modern)",
+      "url": "https://spritedatabase.net/file/16056",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18132,
+      "name": "Doctor Voodoo (Heroic Age)",
+      "url": "https://spritedatabase.net/file/18132",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18164,
+      "name": "Domino (modern)",
+      "url": "https://spritedatabase.net/file/18164",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18777,
+      "name": "Drax the Destroyer (Guardian)",
+      "url": "https://spritedatabase.net/file/18777",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18688,
+      "name": "Drax the Destroyer (modern)",
+      "url": "https://spritedatabase.net/file/18688",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15905,
+      "name": "Dr. Doom (classic)",
+      "url": "https://spritedatabase.net/file/15905",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15803,
+      "name": "Dr. Strange (classic)",
+      "url": "https://spritedatabase.net/file/15803",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16832,
+      "name": "Dr. Strange (modern)",
+      "url": "https://spritedatabase.net/file/16832",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16472,
+      "name": "Elektra (classic)",
+      "url": "https://spritedatabase.net/file/16472",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20334,
+      "name": "Elsa Bloodstone (modern)",
+      "url": "https://spritedatabase.net/file/20334",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16275,
+      "name": "Emma Frost (modern)",
+      "url": "https://spritedatabase.net/file/16275",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16669,
+      "name": "Emma Frost (Phoenix 5)",
+      "url": "https://spritedatabase.net/file/16669",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20922,
+      "name": "Faiza Hussain (classic)",
+      "url": "https://spritedatabase.net/file/20922",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18543,
+      "name": "Falcon (Exo-7)",
+      "url": "https://spritedatabase.net/file/18543",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18446,
+      "name": "Fandral (modern)",
+      "url": "https://spritedatabase.net/file/18446",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17416,
+      "name": "Fantomex (X-Force)",
+      "url": "https://spritedatabase.net/file/17416",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19064,
+      "name": "Fixer (modern)",
+      "url": "https://spritedatabase.net/file/19064",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16459,
+      "name": "Gambit (classic)",
+      "url": "https://spritedatabase.net/file/16459",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18583,
+      "name": "Gamora (classic)",
+      "url": "https://spritedatabase.net/file/18583",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18810,
+      "name": "Gamora (Guardian)",
+      "url": "https://spritedatabase.net/file/18810",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16764,
+      "name": "Ghost Rider (classic)",
+      "url": "https://spritedatabase.net/file/16764",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 21013,
+      "name": "Ghost Rider (Greithoth, Breaker of Wills)",
+      "url": "https://spritedatabase.net/file/21013",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18968,
+      "name": "Gorgon (modern)",
+      "url": "https://spritedatabase.net/file/18968",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18881,
+      "name": "Groot (Guardian)",
+      "url": "https://spritedatabase.net/file/18881",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18769,
+      "name": "Groot (modern)",
+      "url": "https://spritedatabase.net/file/18769",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17415,
+      "name": "Hank Pym (Heroic Age)",
+      "url": "https://spritedatabase.net/file/17415",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17165,
+      "name": "Havok (Heroic Age)",
+      "url": "https://spritedatabase.net/file/17165",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16460,
+      "name": "Hawkeye (Avengers)",
+      "url": "https://spritedatabase.net/file/16460",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19782,
+      "name": "Hawkeye (Avengers: Age of Ultron)",
+      "url": "https://spritedatabase.net/file/19782",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15804,
+      "name": "Hawkeye (classic)",
+      "url": "https://spritedatabase.net/file/15804",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15805,
+      "name": "Hawkeye (Heroic Age)",
+      "url": "https://spritedatabase.net/file/15805",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18013,
+      "name": "Heimdall (modern)",
+      "url": "https://spritedatabase.net/file/18013",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20662,
+      "name": "Hellcat (classic)",
+      "url": "https://spritedatabase.net/file/20662",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16765,
+      "name": "Hercules (classic)",
+      "url": "https://spritedatabase.net/file/16765",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18445,
+      "name": "Hogun (modern)",
+      "url": "https://spritedatabase.net/file/18445",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20457,
+      "name": "Howard The Duck (modern)",
+      "url": "https://spritedatabase.net/file/20457",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16405,
+      "name": "Hulk (Avengers)",
+      "url": "https://spritedatabase.net/file/16405",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19658,
+      "name": "Hulk (Avengers: Age of Ultron)",
+      "url": "https://spritedatabase.net/file/19658",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18236,
+      "name": "Hulk (Grey)",
+      "url": "https://spritedatabase.net/file/18236",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15806,
+      "name": "Hulk (Savage)",
+      "url": "https://spritedatabase.net/file/15806",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16406,
+      "name": "Hulk (World War)",
+      "url": "https://spritedatabase.net/file/16406",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16670,
+      "name": "Human Torch (Annihilus)",
+      "url": "https://spritedatabase.net/file/16670",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15807,
+      "name": "Human Torch (classic)",
+      "url": "https://spritedatabase.net/file/15807",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19815,
+      "name": "Hyperion (classic)",
+      "url": "https://spritedatabase.net/file/19815",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20317,
+      "name": "Hyperion (modern)",
+      "url": "https://spritedatabase.net/file/20317",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18325,
+      "name": "Iceman (Horseman of Death)",
+      "url": "https://spritedatabase.net/file/18325",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18324,
+      "name": "Iceman (modern)",
+      "url": "https://spritedatabase.net/file/18324",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15808,
+      "name": "Invisible Woman (classic)",
+      "url": "https://spritedatabase.net/file/15808",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16461,
+      "name": "Invisible Woman (Future Foundation)",
+      "url": "https://spritedatabase.net/file/16461",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15809,
+      "name": "Iron Fist (classic)",
+      "url": "https://spritedatabase.net/file/15809",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17855,
+      "name": "Iron Fist (Heroic Age)",
+      "url": "https://spritedatabase.net/file/17855",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15810,
+      "name": "Iron Man (Armor Model 35)",
+      "url": "https://spritedatabase.net/file/15810",
+      "extracted": true,
+      "localPath": "/sprites/heroes/hero-iron-man"
+    },
+    {
+      "id": 16407,
+      "name": "Iron Man (Avengers)",
+      "url": "https://spritedatabase.net/file/16407",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19656,
+      "name": "Iron Man (Avengers: Age of Ultron)",
+      "url": "https://spritedatabase.net/file/19656",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16408,
+      "name": "Iron Man (Mk. 5 Armor)",
+      "url": "https://spritedatabase.net/file/16408",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17608,
+      "name": "Iron Man (Mk 42 Armor)",
+      "url": "https://spritedatabase.net/file/17608",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20848,
+      "name": "Jane Foster (Mighty)",
+      "url": "https://spritedatabase.net/file/20848",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20366,
+      "name": "Jessica Jones (modern)",
+      "url": "https://spritedatabase.net/file/20366",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16478,
+      "name": "Juggernaut (classic)",
+      "url": "https://spritedatabase.net/file/16478",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18969,
+      "name": "Ka-Zar (classic)",
+      "url": "https://spritedatabase.net/file/18969",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20318,
+      "name": "Kamala Khan",
+      "url": "https://spritedatabase.net/file/20318",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17418,
+      "name": "Kang the Conquerer (classic)",
+      "url": "https://spritedatabase.net/file/17418",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19065,
+      "name": "Karnak (classic)",
+      "url": "https://spritedatabase.net/file/19065",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19217,
+      "name": "Karolina Dean (classic)",
+      "url": "https://spritedatabase.net/file/19217",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19665,
+      "name": "Kate Bishop (modern)",
+      "url": "https://spritedatabase.net/file/19665",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15811,
+      "name": "Kitty Pryde (classic)",
+      "url": "https://spritedatabase.net/file/15811",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16409,
+      "name": "Kitty Pryde (Shadowcat)",
+      "url": "https://spritedatabase.net/file/16409",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20869,
+      "name": "Knight America",
+      "url": "https://spritedatabase.net/file/20869",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19341,
+      "name": "Kraven the Hunter (classic)",
+      "url": "https://spritedatabase.net/file/19341",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18727,
+      "name": "Lizard (classic)",
+      "url": "https://spritedatabase.net/file/18727",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18028,
+      "name": "Loki (modern)",
+      "url": "https://spritedatabase.net/file/18028",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15812,
+      "name": "Luke Cage (modern)",
+      "url": "https://spritedatabase.net/file/15812",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18970,
+      "name": "Luke Cage (Nul, Breaker of Worlds)",
+      "url": "https://spritedatabase.net/file/18970",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19218,
+      "name": "Magik (New Mutants)",
+      "url": "https://spritedatabase.net/file/19218",
+      "extracted": true,
+      "localPath": "/sprites/heroes/hero-magik"
+    },
+    {
+      "id": 16507,
+      "name": "Magik (Phoenix Five)",
+      "url": "https://spritedatabase.net/file/16507",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16059,
+      "name": "Magneto (classic)",
+      "url": "https://spritedatabase.net/file/16059",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20863,
+      "name": "Mantis (modern)",
+      "url": "https://spritedatabase.net/file/20863",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18863,
+      "name": "Medusa (modern)",
+      "url": "https://spritedatabase.net/file/18863",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20336,
+      "name": "Misty Knight (modern)",
+      "url": "https://spritedatabase.net/file/20336",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15813,
+      "name": "Mockingbird (Heroic Age)",
+      "url": "https://spritedatabase.net/file/15813",
+      "extracted": true,
+      "localPath": "/sprites/heroes/hero-mockingbird"
+    },
+    {
+      "id": 19877,
+      "name": "Mockingbird (Nerkkod, Breaker of Oceans)",
+      "url": "https://spritedatabase.net/file/19877",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19076,
+      "name": "Molly Hayes (classic)",
+      "url": "https://spritedatabase.net/file/19076",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20862,
+      "name": "Moondragon (classic)",
+      "url": "https://spritedatabase.net/file/20862",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18011,
+      "name": "Moon Knight (modern)",
+      "url": "https://spritedatabase.net/file/18011",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16480,
+      "name": "Moonstone (classic)",
+      "url": "https://spritedatabase.net/file/16480",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18971,
+      "name": "Morbius (classic)",
+      "url": "https://spritedatabase.net/file/18971",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15814,
+      "name": "Mr. Fantastic (classic)",
+      "url": "https://spritedatabase.net/file/15814",
+      "extracted": true,
+      "localPath": "/sprites/heroes/hero-mrf"
+    },
+    {
+      "id": 16410,
+      "name": "Mr. Fantastic (Future Foundation)",
+      "url": "https://spritedatabase.net/file/16410",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18442,
+      "name": "Ms. Marvel (Captain Marvel)",
+      "url": "https://spritedatabase.net/file/18442",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15815,
+      "name": "Ms. Marvel (modern)",
+      "url": "https://spritedatabase.net/file/15815",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15816,
+      "name": "Ms. Marvel (original)",
+      "url": "https://spritedatabase.net/file/15816",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18237,
+      "name": "Nico Minoru (modern)",
+      "url": "https://spritedatabase.net/file/18237",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15817,
+      "name": "Nightcrawler (classic)",
+      "url": "https://spritedatabase.net/file/15817",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17417,
+      "name": "Nightcrawler (Swashbuckler)",
+      "url": "https://spritedatabase.net/file/17417",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19086,
+      "name": "Nova (Marvel NOW!)",
+      "url": "https://spritedatabase.net/file/19086",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16509,
+      "name": "Omega Sentinel (classic)",
+      "url": "https://spritedatabase.net/file/16509",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15818,
+      "name": "Phoenix (classic)",
+      "url": "https://spritedatabase.net/file/15818",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16671,
+      "name": "Phoenix (Phoenix 5)",
+      "url": "https://spritedatabase.net/file/16671",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16411,
+      "name": "Phoenix (White Crown)",
+      "url": "https://spritedatabase.net/file/16411",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20921,
+      "name": "Phyla-Vell (Martyr)",
+      "url": "https://spritedatabase.net/file/20921",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17029,
+      "name": "Psylocke (modern)",
+      "url": "https://spritedatabase.net/file/17029",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18692,
+      "name": "Psylocke (Uncanny X-Force)",
+      "url": "https://spritedatabase.net/file/18692",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17164,
+      "name": "Punisher (classic)",
+      "url": "https://spritedatabase.net/file/17164",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19764,
+      "name": "Quake (modern)",
+      "url": "https://spritedatabase.net/file/19764",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19878,
+      "name": "Quicksilver (Avengers: Age of Ultron)",
+      "url": "https://spritedatabase.net/file/19878",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17201,
+      "name": "Quicksilver (Blue Costume)",
+      "url": "https://spritedatabase.net/file/17201",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16672,
+      "name": "Quicksilver (classic)",
+      "url": "https://spritedatabase.net/file/16672",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17712,
+      "name": "Red Hulk (modern)",
+      "url": "https://spritedatabase.net/file/17712",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20517,
+      "name": "Red She-Hulk (modern)",
+      "url": "https://spritedatabase.net/file/20517",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17607,
+      "name": "Rescue (Heroic Age)",
+      "url": "https://spritedatabase.net/file/17607",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20868,
+      "name": "Richard Rider (Modern Nova Prime)",
+      "url": "https://spritedatabase.net/file/20868",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18811,
+      "name": "Rocket Raccoon (Guardian)",
+      "url": "https://spritedatabase.net/file/18811",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18604,
+      "name": "Rocket Raccoon (modern)",
+      "url": "https://spritedatabase.net/file/18604",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18336,
+      "name": "Rogue (Horseman of Famine)",
+      "url": "https://spritedatabase.net/file/18336",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19219,
+      "name": "Rogue (modern)",
+      "url": "https://spritedatabase.net/file/19219",
+      "extracted": true,
+      "localPath": "/sprites/heroes/hero-rogue"
+    },
+    {
+      "id": 16462,
+      "name": "Rogue (Uncanny)",
+      "url": "https://spritedatabase.net/file/16462",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18780,
+      "name": "Ronan (Guardian)",
+      "url": "https://spritedatabase.net/file/18780",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16061,
+      "name": "Sabretooth (classic)",
+      "url": "https://spritedatabase.net/file/16061",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16484,
+      "name": "Sandman (classic)",
+      "url": "https://spritedatabase.net/file/16484",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16833,
+      "name": "Satana (classic)",
+      "url": "https://spritedatabase.net/file/16833",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19879,
+      "name": "Scarlet Witch (Avengers: Age of Ultron)",
+      "url": "https://spritedatabase.net/file/19879",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15819,
+      "name": "Scarlet Witch (classic)",
+      "url": "https://spritedatabase.net/file/15819",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18630,
+      "name": "Scarlet Witch (Transian)",
+      "url": "https://spritedatabase.net/file/18630",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18673,
+      "name": "Shanna the She-Devil (classic)",
+      "url": "https://spritedatabase.net/file/18673",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17543,
+      "name": "Shatterstar (classic)",
+      "url": "https://spritedatabase.net/file/17543",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18726,
+      "name": "She-Hulk (Skirn, Breaker of Men)",
+      "url": "https://spritedatabase.net/file/18726",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15820,
+      "name": "She Hulk (modern)",
+      "url": "https://spritedatabase.net/file/15820",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20369,
+      "name": "Shocker (classic)",
+      "url": "https://spritedatabase.net/file/20369",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15821,
+      "name": "Sif (classic)",
+      "url": "https://spritedatabase.net/file/15821",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16412,
+      "name": "Sif (Modern Armor)",
+      "url": "https://spritedatabase.net/file/16412",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20047,
+      "name": "Silk (original)",
+      "url": "https://spritedatabase.net/file/20047",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20867,
+      "name": "Songbird (modern)",
+      "url": "https://spritedatabase.net/file/20867",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19814,
+      "name": "Spider-Girl (modern)",
+      "url": "https://spritedatabase.net/file/19814",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19880,
+      "name": "Spider-Gwen (original)",
+      "url": "https://spritedatabase.net/file/19880",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18629,
+      "name": "Spider-Man (Amazing)",
+      "url": "https://spritedatabase.net/file/18629",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16413,
+      "name": "Spider-Man (Black Suit)",
+      "url": "https://spritedatabase.net/file/16413",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15822,
+      "name": "Spider-Man (classic)",
+      "url": "https://spritedatabase.net/file/15822",
+      "extracted": true,
+      "localPath": "/sprites/heroes/hero-spider-man"
+    },
+    {
+      "id": 16463,
+      "name": "Spider-Man (Future Foundation)",
+      "url": "https://spritedatabase.net/file/16463",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19765,
+      "name": "Spider-Man Noir (classic)",
+      "url": "https://spritedatabase.net/file/19765",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20048,
+      "name": "Spider-Man 2099 (original)",
+      "url": "https://spritedatabase.net/file/20048",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15823,
+      "name": "Spider-Woman (classic)",
+      "url": "https://spritedatabase.net/file/15823",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19343,
+      "name": "Spider-Woman (Kurrth, Breaker of Stone)",
+      "url": "https://spritedatabase.net/file/19343",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17980,
+      "name": "Spiral (X-Force)",
+      "url": "https://spritedatabase.net/file/17980",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20319,
+      "name": "Spitfire (original)",
+      "url": "https://spritedatabase.net/file/20319",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20456,
+      "name": "Squirrel Girl (Howard Cosplay)",
+      "url": "https://spritedatabase.net/file/20456",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17922,
+      "name": "Squirrel Girl (modern)",
+      "url": "https://spritedatabase.net/file/17922",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18770,
+      "name": "Star-Lord (Guardian)",
+      "url": "https://spritedatabase.net/file/18770",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18862,
+      "name": "Star-Lord (modern)",
+      "url": "https://spritedatabase.net/file/18862",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16414,
+      "name": "Storm (classic)",
+      "url": "https://spritedatabase.net/file/16414",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15824,
+      "name": "Storm (modern)",
+      "url": "https://spritedatabase.net/file/15824",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18281,
+      "name": "Sunfire (classic)",
+      "url": "https://spritedatabase.net/file/18281",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19714,
+      "name": "Superior Spider-Man (Marvel NOW!)",
+      "url": "https://spritedatabase.net/file/19714",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17814,
+      "name": "Taskmaster (classic)",
+      "url": "https://spritedatabase.net/file/17814",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17940,
+      "name": "Thane (modern)",
+      "url": "https://spritedatabase.net/file/17940",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20314,
+      "name": "The Amazing Spider-Girl",
+      "url": "https://spritedatabase.net/file/20314",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20315,
+      "name": "The Amazing Spider-Woman",
+      "url": "https://spritedatabase.net/file/20315",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15825,
+      "name": "Thing (classic)",
+      "url": "https://spritedatabase.net/file/15825",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16464,
+      "name": "Thing (Future Foundation)",
+      "url": "https://spritedatabase.net/file/16464",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16415,
+      "name": "Thor (Avengers)",
+      "url": "https://spritedatabase.net/file/16415",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19657,
+      "name": "Thor (Avengers: Age of Ultron)",
+      "url": "https://spritedatabase.net/file/19657",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15826,
+      "name": "Thor (classic)",
+      "url": "https://spritedatabase.net/file/15826",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18031,
+      "name": "Thor (Mighty)",
+      "url": "https://spritedatabase.net/file/18031",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16416,
+      "name": "Thor (Modern Armor)",
+      "url": "https://spritedatabase.net/file/16416",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17683,
+      "name": "Thundra (modern)",
+      "url": "https://spritedatabase.net/file/17683",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16944,
+      "name": "Tigra (classic)",
+      "url": "https://spritedatabase.net/file/16944",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19715,
+      "name": "Ultimate Spider-Man (Comics)",
+      "url": "https://spritedatabase.net/file/19715",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17575,
+      "name": "Union Jack (classic)",
+      "url": "https://spritedatabase.net/file/17575",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16945,
+      "name": "Valkyrie (classic)",
+      "url": "https://spritedatabase.net/file/16945",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19766,
+      "name": "Vision (Avengers: Age of Ultron)",
+      "url": "https://spritedatabase.net/file/19766",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17491,
+      "name": "Vision (classic)",
+      "url": "https://spritedatabase.net/file/17491",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18512,
+      "name": "Volstagg (modern)",
+      "url": "https://spritedatabase.net/file/18512",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15827,
+      "name": "War Machine (classic)",
+      "url": "https://spritedatabase.net/file/15827",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17606,
+      "name": "War Machine (Iron Patriot)",
+      "url": "https://spritedatabase.net/file/17606",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18235,
+      "name": "War Machine (original)",
+      "url": "https://spritedatabase.net/file/18235",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17251,
+      "name": "Wasp (classic)",
+      "url": "https://spritedatabase.net/file/17251",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 21041,
+      "name": "White Tiger (modern)",
+      "url": "https://spritedatabase.net/file/21041",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20571,
+      "name": "Winter Soldier (modern)",
+      "url": "https://spritedatabase.net/file/20571",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16417,
+      "name": "Wolverine (Brown and Tan)",
+      "url": "https://spritedatabase.net/file/16417",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18693,
+      "name": "Wolverine (Uncanny X-Force)",
+      "url": "https://spritedatabase.net/file/18693",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15828,
+      "name": "Wolverine (Yellow and Blue)",
+      "url": "https://spritedatabase.net/file/15828",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17742,
+      "name": "Wonder Man (modern)",
+      "url": "https://spritedatabase.net/file/17742",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17344,
+      "name": "X-23 (Heroic)",
+      "url": "https://spritedatabase.net/file/17344",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18337,
+      "name": "X-23 (Horseman of War)",
+      "url": "https://spritedatabase.net/file/18337",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16182,
+      "name": "A.I.M.",
+      "url": "https://spritedatabase.net/file/16182",
+      "extracted": true,
+      "localPath": "/sprites/enemies/aim-guard"
+    },
+    {
+      "id": 16511,
+      "name": "Brotherhood of Mutants",
+      "url": "https://spritedatabase.net/file/16511",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18584,
+      "name": "Circle of Eight",
+      "url": "https://spritedatabase.net/file/18584",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18032,
+      "name": "Dark Elves",
+      "url": "https://spritedatabase.net/file/18032",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16946,
+      "name": "Demons",
+      "url": "https://spritedatabase.net/file/16946",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19312,
+      "name": "Draugr Warriors",
+      "url": "https://spritedatabase.net/file/19312",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16512,
+      "name": "Escapees",
+      "url": "https://spritedatabase.net/file/16512",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16513,
+      "name": "Goons",
+      "url": "https://spritedatabase.net/file/16513",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16183,
+      "name": "Hydra",
+      "url": "https://spritedatabase.net/file/16183",
+      "extracted": true,
+      "localPath": "/sprites/enemies/hydra-soldier"
+    },
+    {
+      "id": 18973,
+      "name": "Iso-Saurs",
+      "url": "https://spritedatabase.net/file/18973",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15906,
+      "name": "Jotun",
+      "url": "https://spritedatabase.net/file/15906",
+      "extracted": true,
+      "localPath": "/sprites/enemies/jotun-warrior"
+    },
+    {
+      "id": 15910,
+      "name": "Maggia",
+      "url": "https://spritedatabase.net/file/15910",
+      "extracted": true,
+      "localPath": "/sprites/enemies/raft-bruiser"
+    },
+    {
+      "id": 17402,
+      "name": "Mindless Ones",
+      "url": "https://spritedatabase.net/file/17402",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16184,
+      "name": "R.A.I.D.",
+      "url": "https://spritedatabase.net/file/16184",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17403,
+      "name": "Sentinels (M-Series)",
+      "url": "https://spritedatabase.net/file/17403",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17404,
+      "name": "Sentinels (Mark IV)",
+      "url": "https://spritedatabase.net/file/17404",
+      "extracted": true,
+      "localPath": "/sprites/enemies/dr-sent-1"
+    },
+    {
+      "id": 16185,
+      "name": "Servoguards",
+      "url": "https://spritedatabase.net/file/16185",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20847,
+      "name": "Spartax Royal Guard",
+      "url": "https://spritedatabase.net/file/20847",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16186,
+      "name": "The Hand",
+      "url": "https://spritedatabase.net/file/16186",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16187,
+      "name": "The Hellfire Club",
+      "url": "https://spritedatabase.net/file/16187",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19667,
+      "name": "U.L.T.I.M.A.T.U.M",
+      "url": "https://spritedatabase.net/file/19667",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19668,
+      "name": "Ultron Sentry",
+      "url": "https://spritedatabase.net/file/19668",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18972,
+      "name": "Vampires",
+      "url": "https://spritedatabase.net/file/18972",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19669,
+      "name": "Victor Mancha (original)",
+      "url": "https://spritedatabase.net/file/19669",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18443,
+      "name": "White Gorillas",
+      "url": "https://spritedatabase.net/file/18443",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20335,
+      "name": "Lockjaw",
+      "url": "https://spritedatabase.net/file/20335",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17923,
+      "name": "Loki (beta)",
+      "url": "https://spritedatabase.net/file/17923",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15911,
+      "name": "S.H.I.E.L.D. NPC's",
+      "url": "https://spritedatabase.net/file/15911",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16188,
+      "name": "Abomination",
+      "url": "https://spritedatabase.net/file/16188",
+      "extracted": true,
+      "localPath": "/sprites/enemies/boss-abomination"
+    },
+    {
+      "id": 19030,
+      "name": "Absorbing Man",
+      "url": "https://spritedatabase.net/file/19030",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18326,
+      "name": "Apocalypse",
+      "url": "https://spritedatabase.net/file/18326",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18238,
+      "name": "Arcade",
+      "url": "https://spritedatabase.net/file/18238",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17743,
+      "name": "Arnim Zola",
+      "url": "https://spritedatabase.net/file/17743",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17744,
+      "name": "Baron Strucker",
+      "url": "https://spritedatabase.net/file/17744",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15904,
+      "name": "Baron Zemo",
+      "url": "https://spritedatabase.net/file/15904",
+      "extracted": true,
+      "localPath": "/sprites/enemies/boss-zemo"
+    },
+    {
+      "id": 18764,
+      "name": "Bastion",
+      "url": "https://spritedatabase.net/file/18764",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18545,
+      "name": "Batroc",
+      "url": "https://spritedatabase.net/file/18545",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18778,
+      "name": "Black Dwarf",
+      "url": "https://spritedatabase.net/file/18778",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17813,
+      "name": "Blackheart",
+      "url": "https://spritedatabase.net/file/17813",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20864,
+      "name": "Black Vortex",
+      "url": "https://spritedatabase.net/file/20864",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16189,
+      "name": "Blob",
+      "url": "https://spritedatabase.net/file/16189",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16190,
+      "name": "Bowman",
+      "url": "https://spritedatabase.net/file/16190",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16467,
+      "name": "Bulldozer",
+      "url": "https://spritedatabase.net/file/16467",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16468,
+      "name": "Bullseye",
+      "url": "https://spritedatabase.net/file/16468",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18648,
+      "name": "Carnage",
+      "url": "https://spritedatabase.net/file/18648",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17977,
+      "name": "Corvus Glaive",
+      "url": "https://spritedatabase.net/file/17977",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20661,
+      "name": "Count Nefaria",
+      "url": "https://spritedatabase.net/file/20661",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16054,
+      "name": "Crimson Cowl",
+      "url": "https://spritedatabase.net/file/16054",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16055,
+      "name": "Crimson Dynamo",
+      "url": "https://spritedatabase.net/file/16055",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 21011,
+      "name": "Crossfire",
+      "url": "https://spritedatabase.net/file/21011",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 21012,
+      "name": "Cul Borson",
+      "url": "https://spritedatabase.net/file/21012",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17917,
+      "name": "Dark Hawkeye",
+      "url": "https://spritedatabase.net/file/17917",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17918,
+      "name": "Dark Thor",
+      "url": "https://spritedatabase.net/file/17918",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17919,
+      "name": "Dark Widow",
+      "url": "https://spritedatabase.net/file/17919",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17920,
+      "name": "Dark Wolverine",
+      "url": "https://spritedatabase.net/file/17920",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20849,
+      "name": "Death Locket",
+      "url": "https://spritedatabase.net/file/20849",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16470,
+      "name": "Doctor Octopus",
+      "url": "https://spritedatabase.net/file/16470",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16471,
+      "name": "Dormammu",
+      "url": "https://spritedatabase.net/file/16471",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19031,
+      "name": "Dracula",
+      "url": "https://spritedatabase.net/file/19031",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17202,
+      "name": "Dragoness",
+      "url": "https://spritedatabase.net/file/17202",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19712,
+      "name": "Electro",
+      "url": "https://spritedatabase.net/file/19712",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16191,
+      "name": "Enchantress",
+      "url": "https://spritedatabase.net/file/16191",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16192,
+      "name": "Executioner",
+      "url": "https://spritedatabase.net/file/16192",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16835,
+      "name": "Exoskeletal Battletank",
+      "url": "https://spritedatabase.net/file/16835",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16473,
+      "name": "Fixer",
+      "url": "https://spritedatabase.net/file/16473",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19664,
+      "name": "Flag-Smasher",
+      "url": "https://spritedatabase.net/file/19664",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16057,
+      "name": "Green Goblin",
+      "url": "https://spritedatabase.net/file/16057",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16474,
+      "name": "Grey Gargoyle",
+      "url": "https://spritedatabase.net/file/16474",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17745,
+      "name": "Grim Reaper",
+      "url": "https://spritedatabase.net/file/17745",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16193,
+      "name": "Hammer",
+      "url": "https://spritedatabase.net/file/16193",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16058,
+      "name": "Hammerhead",
+      "url": "https://spritedatabase.net/file/16058",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19313,
+      "name": "Hela",
+      "url": "https://spritedatabase.net/file/19313",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19032,
+      "name": "High Evolutionary",
+      "url": "https://spritedatabase.net/file/19032",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18649,
+      "name": "Hybrid",
+      "url": "https://spritedatabase.net/file/18649",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16476,
+      "name": "Hydro-Man",
+      "url": "https://spritedatabase.net/file/16476",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16194,
+      "name": "Ironclad",
+      "url": "https://spritedatabase.net/file/16194",
+      "extracted": true,
+      "localPath": "/sprites/enemies/mini-ironclad"
+    },
+    {
+      "id": 16477,
+      "name": "Jack O'Lantern",
+      "url": "https://spritedatabase.net/file/16477",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19713,
+      "name": "Karn",
+      "url": "https://spritedatabase.net/file/19713",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20368,
+      "name": "Kingpin",
+      "url": "https://spritedatabase.net/file/20368",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18029,
+      "name": "Kurse",
+      "url": "https://spritedatabase.net/file/18029",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17203,
+      "name": "Living Monolith",
+      "url": "https://spritedatabase.net/file/17203",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17204,
+      "name": "Living Pharaoh",
+      "url": "https://spritedatabase.net/file/17204",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15907,
+      "name": "Loki",
+      "url": "https://spritedatabase.net/file/15907",
+      "extracted": true,
+      "localPath": "/sprites/enemies/boss-loki"
+    },
+    {
+      "id": 16479,
+      "name": "Madame Masque",
+      "url": "https://spritedatabase.net/file/16479",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20757,
+      "name": "Magus",
+      "url": "https://spritedatabase.net/file/20757",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18030,
+      "name": "Malekith",
+      "url": "https://spritedatabase.net/file/18030",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18444,
+      "name": "Man-Ape",
+      "url": "https://spritedatabase.net/file/18444",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19876,
+      "name": "Mandarin",
+      "url": "https://spritedatabase.net/file/19876",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19074,
+      "name": "Maximus the Mad",
+      "url": "https://spritedatabase.net/file/19074",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16947,
+      "name": "Mephisto",
+      "url": "https://spritedatabase.net/file/16947",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16195,
+      "name": "Militant",
+      "url": "https://spritedatabase.net/file/16195",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15908,
+      "name": "M.O.D.O.K.",
+      "url": "https://spritedatabase.net/file/15908",
+      "extracted": true,
+      "localPath": "/sprites/enemies/boss-modok"
+    },
+    {
+      "id": 20331,
+      "name": "Morgan le Fay",
+      "url": "https://spritedatabase.net/file/20331",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20046,
+      "name": "Morlun",
+      "url": "https://spritedatabase.net/file/20046",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18765,
+      "name": "Mr. Sinister",
+      "url": "https://spritedatabase.net/file/18765",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19033,
+      "name": "Mysterio",
+      "url": "https://spritedatabase.net/file/19033",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16481,
+      "name": "Mystique",
+      "url": "https://spritedatabase.net/file/16481",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18779,
+      "name": "Nebula",
+      "url": "https://spritedatabase.net/file/18779",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16508,
+      "name": "Nimrod",
+      "url": "https://spritedatabase.net/file/16508",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16482,
+      "name": "Nitro",
+      "url": "https://spritedatabase.net/file/16482",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 21040,
+      "name": "Odin",
+      "url": "https://spritedatabase.net/file/21040",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16483,
+      "name": "Piledriver",
+      "url": "https://spritedatabase.net/file/16483",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16060,
+      "name": "Power Armor",
+      "url": "https://spritedatabase.net/file/16060",
+      "extracted": true,
+      "localPath": "/sprites/enemies/mini-pa"
+    },
+    {
+      "id": 16510,
+      "name": "Prime Sentinel",
+      "url": "https://spritedatabase.net/file/16510",
+      "extracted": true,
+      "localPath": "/sprites/enemies/dr-sent-2"
+    },
+    {
+      "id": 17978,
+      "name": "Proxima Midnight",
+      "url": "https://spritedatabase.net/file/17978",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17419,
+      "name": "Red Skull",
+      "url": "https://spritedatabase.net/file/17419",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18766,
+      "name": "Sauron",
+      "url": "https://spritedatabase.net/file/18766",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17604,
+      "name": "Savin",
+      "url": "https://spritedatabase.net/file/17604",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18650,
+      "name": "Scream",
+      "url": "https://spritedatabase.net/file/18650",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18767,
+      "name": "Sebastian Shaw",
+      "url": "https://spritedatabase.net/file/18767",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17856,
+      "name": "Selene",
+      "url": "https://spritedatabase.net/file/17856",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18196,
+      "name": "Sin",
+      "url": "https://spritedatabase.net/file/18196",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18728,
+      "name": "Skadi",
+      "url": "https://spritedatabase.net/file/18728",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19034,
+      "name": "Stegron",
+      "url": "https://spritedatabase.net/file/19034",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17857,
+      "name": "Sugar Man",
+      "url": "https://spritedatabase.net/file/17857",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 18781,
+      "name": "Supergiant",
+      "url": "https://spritedatabase.net/file/18781",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19314,
+      "name": "Surtur",
+      "url": "https://spritedatabase.net/file/19314",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16196,
+      "name": "Tactical Force",
+      "url": "https://spritedatabase.net/file/16196",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17939,
+      "name": "Thanos",
+      "url": "https://spritedatabase.net/file/17939",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16475,
+      "name": "The Hood",
+      "url": "https://spritedatabase.net/file/16475",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20518,
+      "name": "The Leader",
+      "url": "https://spritedatabase.net/file/20518",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16485,
+      "name": "Thunderball",
+      "url": "https://spritedatabase.net/file/16485",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17605,
+      "name": "Titanium Man",
+      "url": "https://spritedatabase.net/file/17605",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16062,
+      "name": "Toad",
+      "url": "https://spritedatabase.net/file/16062",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19666,
+      "name": "Ultimate Ultron",
+      "url": "https://spritedatabase.net/file/19666",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17489,
+      "name": "Ultron",
+      "url": "https://spritedatabase.net/file/17489",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20332,
+      "name": "Umar",
+      "url": "https://spritedatabase.net/file/20332",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16197,
+      "name": "Vapor",
+      "url": "https://spritedatabase.net/file/16197",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16198,
+      "name": "Vector",
+      "url": "https://spritedatabase.net/file/16198",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 17815,
+      "name": "Venom",
+      "url": "https://spritedatabase.net/file/17815",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 15909,
+      "name": "Viper",
+      "url": "https://spritedatabase.net/file/15909",
+      "extracted": true,
+      "localPath": "/sprites/enemies/boss-viper"
+    },
+    {
+      "id": 16486,
+      "name": "Vulture",
+      "url": "https://spritedatabase.net/file/16486",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16063,
+      "name": "Whiplash",
+      "url": "https://spritedatabase.net/file/16063",
+      "extracted": true,
+      "localPath": "/sprites/enemies/boss-whiplash"
+    },
+    {
+      "id": 18544,
+      "name": "Winter Soldier",
+      "url": "https://spritedatabase.net/file/18544",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16487,
+      "name": "Wrecker",
+      "url": "https://spritedatabase.net/file/16487",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 16199,
+      "name": "X-Ray",
+      "url": "https://spritedatabase.net/file/16199",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19767,
+      "name": "Yellowjacket",
+      "url": "https://spritedatabase.net/file/19767",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 19315,
+      "name": "Ymir",
+      "url": "https://spritedatabase.net/file/19315",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 21042,
+      "name": "Yondu",
+      "url": "https://spritedatabase.net/file/21042",
+      "extracted": false,
+      "localPath": null
+    },
+    {
+      "id": 20519,
+      "name": "Zzzax",
+      "url": "https://spritedatabase.net/file/20519",
+      "extracted": false,
+      "localPath": null
+    }
+  ]
+}

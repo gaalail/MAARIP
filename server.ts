@@ -62,6 +62,31 @@ interface AssetItem {
   contentHash: string;
   duplicateOf: string | null;
   isIdentified: boolean;
+  wikiMeta?: {
+    owner: string;
+    heroClass: string;
+    abilityName: string;
+    unlockLevel: number;
+    stamina: string;
+    target: string;
+    cooldown: string;
+    hits: string;
+    hitCrit: string;
+    types: string[];
+    passives: Array<{
+      name: string;
+      kind: 'buff' | 'debuff' | 'special' | 'passive' | 'heroic';
+      description: string;
+    }>;
+    effects: Array<{
+      name: string;
+      scope: string;
+      kind: 'buff' | 'debuff' | 'special' | 'passive' | 'heroic';
+      turns: string;
+      description: string;
+    }>;
+    mae?: number;
+  };
 }
 
 interface ExcludedBinary {
@@ -83,6 +108,122 @@ interface DuplicateGroup {
 
 const SORTED_ROOT = path.resolve(__dirname, 'Sorted');
 const DIST_ROOT = path.resolve(__dirname, 'dist');
+const DATA_ROOT = path.resolve(__dirname, 'data');
+
+interface VerifiedCatalogEntry {
+  displayName: string;
+  group: string;
+  entityType?: string;
+  owner?: string;
+  abilityName?: string;
+  mae?: number;
+  wikiFile?: string;
+  notes: string;
+}
+
+interface RawHeroMoveset {
+  name: string;
+  heroClass: string;
+  bio: string;
+  passives: string[];
+  abilities: Array<{
+    slot: number;
+    unlockLevel: number;
+    name: string;
+    stamina: string;
+    target: string;
+    cooldown: string;
+    hits: string;
+    hitCrit: string;
+    types: string[];
+    effects: Array<{ name: string; scope: string }>;
+  }>;
+}
+
+interface RawStatusEffect {
+  name: string;
+  kind: 'buff' | 'debuff' | 'special' | 'passive' | 'heroic';
+  turns: string;
+  description: string;
+}
+
+interface SpriteRegistryData {
+  gameId: number;
+  source: string;
+  count: number;
+  sheets: Array<{
+    id: number;
+    name: string;
+    url: string;
+    extracted: boolean;
+    localPath: string | null;
+  }>;
+}
+
+function readJsonSafe<T>(filename: string, fallback: T): T {
+  try {
+    const p = path.join(DATA_ROOT, filename);
+    if (!fs.existsSync(p)) return fallback;
+    return JSON.parse(fs.readFileSync(p, 'utf8')) as T;
+  } catch {
+    return fallback;
+  }
+}
+
+const VERIFIED_CATALOG = readJsonSafe<Record<string, VerifiedCatalogEntry>>('verifiedCatalog.json', {});
+const HERO_MOVESETS = readJsonSafe<Record<string, RawHeroMoveset>>('heroMovesets.json', {});
+const STATUS_EFFECTS = readJsonSafe<Record<string, RawStatusEffect>>('statusEffects.json', {});
+const SPRITE_REGISTRY = readJsonSafe<SpriteRegistryData>('spriteRegistry.json', {
+  gameId: 2362,
+  source: 'https://spritedatabase.net/game/2362',
+  count: 0,
+  sheets: [],
+});
+
+const HERO_MOVESETS_LOWER = new Map<string, RawHeroMoveset>(
+  Object.entries(HERO_MOVESETS).map(([k, v]) => [k.toLowerCase(), v]),
+);
+
+function resolveWikiAbilityMeta(entry?: VerifiedCatalogEntry) {
+  if (!entry?.owner || !entry?.abilityName) return undefined;
+  const hero = HERO_MOVESETS[entry.owner] ?? HERO_MOVESETS_LOWER.get(entry.owner.toLowerCase());
+  const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '');
+  const ab = hero?.abilities.find((a) => norm(a.name) === norm(entry.abilityName ?? ''));
+  if (!hero) return undefined;
+  const passives = hero.passives.map((pName) => {
+    const eff = STATUS_EFFECTS[pName];
+    return {
+      name: pName,
+      kind: eff?.kind ?? 'passive',
+      description: eff?.description ?? '',
+    };
+  });
+  const effects = (ab?.effects ?? []).map((e) => {
+    const eff = STATUS_EFFECTS[e.name];
+    return {
+      name: e.name,
+      scope: e.scope,
+      kind: eff?.kind ?? 'special',
+      turns: eff?.turns ?? '',
+      description: eff?.description ?? '',
+    };
+  });
+  return {
+    owner: hero.name,
+    heroClass: hero.heroClass,
+    abilityName: ab?.name ?? entry.abilityName,
+    unlockLevel: ab?.unlockLevel ?? 1,
+    stamina: ab?.stamina ?? '',
+    target: ab?.target ?? '',
+    cooldown: ab?.cooldown ?? '',
+    hits: ab?.hits ?? '1',
+    hitCrit: ab?.hitCrit ?? '',
+    types: ab?.types ?? [],
+    passives,
+    effects,
+    mae: entry.mae,
+  };
+}
 
 const CATEGORY_CONFIGS: CategoryConfig[] = [
   {
@@ -1285,8 +1426,10 @@ function buildManifest() {
           ? RECLASSIFIED_ASSETS[filename]
           : undefined;
       const effectiveCategory = reclassified?.category ?? cfg.key;
+      const verified = cfg.key === 'ability_icons' ? VERIFIED_CATALOG[filename] : undefined;
       const override = ASSET_OVERRIDES[filename];
       const fallbackMeta = defaultGroupForCategory(effectiveCategory, filename, wave.order);
+      const wikiMeta = resolveWikiAbilityMeta(verified);
 
       const stem = filename.replace(/\.[^.]+$/, '');
       const relPath = `${cfg.folder}/${filename}`;
@@ -1298,7 +1441,8 @@ function buildManifest() {
       const item: AssetItem = {
         id: `${effectiveCategory}:${filename}`,
         name: filename,
-        displayName: reclassified?.displayName ?? override?.displayName ?? stem,
+        displayName:
+          reclassified?.displayName ?? verified?.displayName ?? override?.displayName ?? stem,
         category: effectiveCategory,
         relativePath: `Sorted/${relPath}`,
         url: encodedUrl,
@@ -1306,18 +1450,19 @@ function buildManifest() {
         sizeBytes: buf.length,
         width,
         height,
-        isNamed: parsed.isNamed || Boolean(override) || Boolean(reclassified),
+        isNamed: parsed.isNamed || Boolean(override) || Boolean(verified) || Boolean(reclassified),
         assetNumericId: parsed.assetNumericId,
         prefix: parsed.prefix,
         revisionSuffix: parsed.revisionSuffix,
         waveKey: wave.key,
         waveOrder: wave.order,
         waveLabel: wave.label,
-        group: reclassified?.group ?? override?.group ?? fallbackMeta.group,
-        notes: reclassified?.notes ?? override?.notes ?? fallbackMeta.notes,
+        group: reclassified?.group ?? verified?.group ?? override?.group ?? fallbackMeta.group,
+        notes: reclassified?.notes ?? verified?.notes ?? override?.notes ?? fallbackMeta.notes,
         contentHash,
         duplicateOf: null,
-        isIdentified: Boolean(override) || Boolean(reclassified),
+        isIdentified: Boolean(override) || Boolean(verified) || Boolean(reclassified),
+        wikiMeta,
       };
 
       assets.push(item);
@@ -1505,6 +1650,17 @@ function buildManifest() {
     },
   ];
 
+  const allEffectsList = Object.values(STATUS_EFFECTS);
+  const wikiSummary = {
+    verifiedIcons: Object.keys(VERIFIED_CATALOG).length,
+    heroesIndexed: Object.keys(HERO_MOVESETS).length,
+    effectsIndexed: allEffectsList.length,
+    buffsCount: allEffectsList.filter((e) => e.kind === 'buff').length,
+    debuffsCount: allEffectsList.filter((e) => e.kind === 'debuff').length,
+    spriteSheetsIndexed: SPRITE_REGISTRY.count,
+    extractedSpriteSheets: SPRITE_REGISTRY.sheets.filter((s) => s.extracted).length,
+  };
+
   return {
     assets,
     meta: {
@@ -1520,6 +1676,7 @@ function buildManifest() {
       excludedBinaries,
       unityAssemblies,
       runtimeHooks,
+      wikiSummary,
     },
   };
 }
@@ -1543,6 +1700,9 @@ function buildCatalogXml(manifest: ReturnType<typeof buildManifest>): string {
         `wave="${item.waveOrder}"`,
         item.assetNumericId !== null ? `base36Id="${item.assetNumericId}"` : '',
         item.revisionSuffix ? `rev="${item.revisionSuffix}"` : '',
+        item.wikiMeta ? `owner="${escapeXml(item.wikiMeta.owner)}"` : '',
+        item.wikiMeta ? `class="${escapeXml(item.wikiMeta.heroClass)}"` : '',
+        item.wikiMeta ? `ability="${escapeXml(item.wikiMeta.abilityName)}"` : '',
         `dims="${item.width}x${item.height}"`,
         `hash="${item.contentHash}"`,
         item.duplicateOf ? `duplicateOf="${escapeXml(item.duplicateOf)}"` : '',
@@ -1578,6 +1738,15 @@ async function startServer() {
 
   app.get('/api/manifest', (_req, res) => {
     res.json(cachedManifest);
+  });
+
+  app.get('/api/wiki-catalog', (_req, res) => {
+    res.json({
+      movesets: HERO_MOVESETS,
+      statusEffects: STATUS_EFFECTS,
+      spriteRegistry: SPRITE_REGISTRY,
+      verifiedCount: Object.keys(VERIFIED_CATALOG).length,
+    });
   });
 
   app.post('/api/manifest/refresh', (_req, res) => {
