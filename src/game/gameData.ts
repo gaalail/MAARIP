@@ -15,7 +15,7 @@ export const assetAbilityUrl = (file: string): string =>
   file.startsWith('/') ? file : `/assets/Ability_Icons/${encodeURIComponent(file)}`;
 
 export const assetAdvisorUrl = (file: string): string =>
-  `/assets/Advisor_Portraits/${encodeURIComponent(file)}`;
+  file.startsWith('/') ? file : `/assets/Advisor_Portraits/${encodeURIComponent(file)}`;
 
 export const assetBgUrl = (file: string): string =>
   `/assets/Backgrounds/${encodeURIComponent(file)}`;
@@ -206,6 +206,30 @@ export const STATUS_META: Record<
     category: 'heroic',
     desc: 'Heroic defense stance reducing incoming damage.',
     colorClass: 'text-amber-100 border-amber-400 bg-blue-950/70',
+  },
+  sin: {
+    label: 'Sin',
+    short: 'SIN',
+    isDebuff: true,
+    category: 'debuff',
+    desc: 'Marks guilty deeds; scales Penance Stare and feeds Spirit of Vengeance.',
+    colorClass: 'text-orange-100 border-rose-500 bg-rose-950/75',
+  },
+  soulfire: {
+    label: 'Soulfire',
+    short: 'SFR',
+    isDebuff: true,
+    category: 'debuff',
+    desc: 'Deals supernatural Fire damage each turn and weakens defenses.',
+    colorClass: 'text-amber-100 border-orange-500 bg-orange-950/75',
+  },
+  spirit_of_vengeance: {
+    label: 'Spirit of Vengeance',
+    short: 'SOV',
+    isDebuff: false,
+    category: 'heroic',
+    desc: 'Boosts Attack using total Sin stacked across all enemies.',
+    colorClass: 'text-amber-100 border-amber-400 bg-amber-950/75',
   },
 };
 
@@ -1342,6 +1366,84 @@ export const HERO_ROSTER: HeroDefinition[] = [
       },
     ],
   },
+  {
+    id: 'hero-ghost-rider',
+    name: 'Ghost Rider',
+    subtitle: 'Spirit of Vengeance (Johnny Blaze)',
+    heroClass: 'Scrapper',
+    portraitFile: '/sprites/heroes/hero-ghost-rider/portrait.png',
+    faction: 'Champions · Legion of Monsters',
+    cpCost: 0,
+    starter: true,
+    baseStats: { health: 440, stamina: 124, attack: 108, defense: 72, accuracy: 104, evasion: 80 },
+    passiveName: 'Eye of Judgment · Infernal Contract',
+    passiveDesc: 'Deals massive bonus damage to enemies marked with Sin and fuels Spirit of Vengeance.',
+    abilities: [
+      {
+        id: 'gr-1',
+        name: 'Damnation Chains',
+        description: '2-hit flaming chain strike that applies Sin to the target.',
+        iconFile: '/sprites/icons/Ghost_Rider-Damnation_Chains.png',
+        damageType: 'Melee',
+        target: 'enemy',
+        power: 0.72,
+        hits: 2,
+        staminaCost: 14,
+        cooldown: 0,
+        effects: [
+          { key: 'sin', chance: 1, turns: 4, target: 'target' },
+          { key: 'exposed', chance: 0.55, turns: 2, target: 'target' },
+        ],
+      },
+      {
+        id: 'gr-2',
+        name: 'Penance Stare',
+        description: 'Guaranteed-hit Psychic judgment that crits, ignores Defense, and exploits Sin/debuffs.',
+        iconFile: '/sprites/icons/Ghost_Rider-Penance_Stare.png',
+        damageType: 'Psychic',
+        target: 'enemy',
+        power: 1.38,
+        staminaCost: 22,
+        cooldown: 2,
+        trueStrike: true,
+        deadlyCrits: true,
+        ignoreDefense: true,
+        paragonExploiter: true,
+      },
+      {
+        id: 'gr-3',
+        name: 'Highway to Hell',
+        description: '4-hit hellfire assault that melts Armor and spreads Soulfire to all foes.',
+        iconFile: '/sprites/icons/Ghost_Rider-Highway_to_Hell.png',
+        damageType: 'Energy',
+        target: 'enemy',
+        power: 0.5,
+        hits: 4,
+        staminaCost: 20,
+        cooldown: 3,
+        effects: [
+          { key: 'exposed', chance: 1, turns: 2, target: 'target' },
+          { key: 'soulfire', chance: 1, turns: 2, target: 'all_enemies' },
+        ],
+      },
+      {
+        id: 'gr-4',
+        name: 'Burn Out',
+        description: 'Quick Action hellfire sweep that applies Spirit of Vengeance and hits all enemies.',
+        iconFile: '/sprites/icons/Ghost_Rider-Burn_Out.png',
+        damageType: 'Energy',
+        target: 'all_enemies',
+        power: 0.78,
+        staminaCost: 22,
+        cooldown: 3,
+        isQuickAction: true,
+        effects: [
+          { key: 'spirit_of_vengeance', chance: 1, turns: 3, target: 'self' },
+          { key: 'burning', chance: 0.7, turns: 2, target: 'all_enemies' },
+        ],
+      },
+    ],
+  },
 ];
 
 export const HERO_BY_ID = new Map(HERO_ROSTER.map((h) => [h.id, h]));
@@ -2131,6 +2233,92 @@ export const CAMPAIGN_MISSIONS: MissionDefinition[] = [
       },
     ],
   },
+  {
+    id: 's2-c6-m2-heroic',
+    code: 'S2 6.2',
+    chapter: 'Spec Ops & Bonus',
+    title: 'Ancient Knight (Heroic: Ghost Rider)',
+    location: 'Westminster · Hellfire Breach',
+    summary: 'Heroic Battle benchmark from S2 Ch6 M2: Ghost Rider faces Mephisto and two Meretrix demons.',
+    backgroundFile: '5pq0008.jpg',
+    advisorFile: '/sprites/heroes/hero-ghost-rider/portrait.png',
+    advisorName: 'Ghost Rider',
+    briefingLine: 'Mephisto binds his Meretrix servants with Sin. Build Spirit of Vengeance with Burn Out, then break them with Penance Stare!',
+    teamUpName: 'Ghost Rider',
+    teamUpHeroId: 'hero-ghost-rider',
+    recommendedLevel: 2,
+    energyCost: 15,
+    scorePerStar: 1100,
+    rewardSilver: 1400,
+    rewardXp: 360,
+    rewardCp: 12,
+    bossDropNames: ['Tenacious Empowered Iso-8', 'Damning Augmented Iso-8'],
+    deployReqClass: 'Scrapper',
+    waves: [
+      {
+        id: 's2c6m2-w1',
+        label: 'Heroic Battle: Mephisto & Meretrix',
+        threat: 'Boss Encounter',
+        advisorFile: '/sprites/enemies/boss-mephisto/portrait.png',
+        advisorName: 'Mephisto',
+        briefingLine: 'Your contract comes due, Johnny Blaze. Face your demons!',
+        enemies: [
+          {
+            id: 'demon-meretrix-1',
+            name: 'Meretrix',
+            faction: 'Dark',
+            enemyClass: 'Infiltrator',
+            accentHex: '#22c55e',
+            stats: { health: 420, stamina: 120, attack: 80, defense: 58, accuracy: 98, evasion: 92 },
+            abilities: [
+              eStrike('mx1-1', 'Scorpion Lash', 1.0, '2ya0011.png'),
+              eBurn('mx1-2', 'Temptation'),
+            ],
+          },
+          {
+            id: 'boss-mephisto',
+            name: 'Mephisto',
+            faction: 'Dark',
+            enemyClass: 'Blaster',
+            isBoss: true,
+            portraitFile: '/sprites/enemies/boss-mephisto/portrait.png',
+            accentHex: '#ef4444',
+            stats: { health: 860, stamina: 160, attack: 96, defense: 68, accuracy: 102, evasion: 84 },
+            abilities: [
+              {
+                id: 'meph-1',
+                name: 'Binding Contract',
+                description: 'Marks target with Sin and inflicts Soulfire.',
+                iconFile: '55b0009.png',
+                damageType: 'Magic',
+                target: 'enemy',
+                power: 1.05,
+                staminaCost: 0,
+                cooldown: 1,
+                effects: [
+                  { key: 'sin', chance: 1, turns: 4, target: 'target' },
+                  { key: 'soulfire', chance: 0.75, turns: 2, target: 'target' },
+                ],
+              },
+              eAoe('meph-2', 'Hellfire Sear', '9dt0008.png', 0.85),
+            ],
+          },
+          {
+            id: 'demon-meretrix-2',
+            name: 'Meretrix',
+            faction: 'Dark',
+            enemyClass: 'Infiltrator',
+            accentHex: '#22c55e',
+            stats: { health: 420, stamina: 120, attack: 80, defense: 58, accuracy: 98, evasion: 92 },
+            abilities: [
+              eStrike('mx2-1', 'Scorpion Lash', 1.0, '2ya0011.png'),
+              eBurn('mx2-2', 'Temptation'),
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];
 
 export const DEFAULT_GAME_SAVE: GameSaveState = {
@@ -2142,12 +2330,13 @@ export const DEFAULT_GAME_SAVE: GameSaveState = {
   cp: 20,
   energy: 100,
   maxEnergy: 100,
-  ownedHeroIds: ['hero-iron-man', 'hero-mockingbird'],
+  ownedHeroIds: ['hero-iron-man', 'hero-mockingbird', 'hero-ghost-rider'],
   heroLevels: {
     'hero-iron-man': 1,
     'hero-mockingbird': 1,
+    'hero-ghost-rider': 1,
   },
-  selectedAllyIds: ['hero-iron-man', 'hero-mockingbird'],
+  selectedAllyIds: ['hero-iron-man', 'hero-ghost-rider'],
   ownedGearIds: [
     'gear-battle-staves',
     'gear-first-shield',

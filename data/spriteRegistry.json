@@ -665,8 +665,9 @@
       "id": 16764,
       "name": "Ghost Rider (classic)",
       "url": "https://spritedatabase.net/file/16764",
-      "extracted": false,
-      "localPath": null
+      "extracted": true,
+      "localPath": "/sprites/heroes/hero-ghost-rider",
+      "bundlePath": "/sprites/heroes/hero-ghost-rider/bundle.json"
     },
     {
       "id": 21013,
@@ -1834,8 +1835,9 @@
       "id": 16946,
       "name": "Demons",
       "url": "https://spritedatabase.net/file/16946",
-      "extracted": false,
-      "localPath": null
+      "extracted": true,
+      "localPath": "/sprites/enemies/demon-meretrix",
+      "bundlePath": "/sprites/enemies/demon-meretrix/bundle.json"
     },
     {
       "id": 19312,
@@ -2429,8 +2431,9 @@
       "id": 16947,
       "name": "Mephisto",
       "url": "https://spritedatabase.net/file/16947",
-      "extracted": false,
-      "localPath": null
+      "extracted": true,
+      "localPath": "/sprites/enemies/boss-mephisto",
+      "bundlePath": "/sprites/enemies/boss-mephisto/bundle.json"
     },
     {
       "id": 16195,

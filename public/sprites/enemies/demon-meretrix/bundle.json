@@ -1,0 +1,11 @@
+{
+  "id": "demon-meretrix",
+  "name": "Meretrix",
+  "sourceSheet": "https://spritedatabase.net/file/16946",
+  "sprites": {
+    "idle": "/sprites/enemies/demon-meretrix/idle.png",
+    "attack": "/sprites/enemies/demon-meretrix/attack.png",
+    "hit": "/sprites/enemies/demon-meretrix/hit.png",
+    "portrait": "/sprites/enemies/demon-meretrix/portrait.png"
+  }
+}

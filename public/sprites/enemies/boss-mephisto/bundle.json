@@ -1,0 +1,14 @@
+{
+  "id": "boss-mephisto",
+  "name": "Mephisto",
+  "sourceSheet": "https://spritedatabase.net/file/16947",
+  "sheetSize": "1835x1417",
+  "sprites": {
+    "idle": "/sprites/enemies/boss-mephisto/idle.png",
+    "attack": "/sprites/enemies/boss-mephisto/attack.png",
+    "attackAoe": "/sprites/enemies/boss-mephisto/attack_aoe.png",
+    "hit": "/sprites/enemies/boss-mephisto/hit.png",
+    "portrait": "/sprites/enemies/boss-mephisto/portrait.png",
+    "dialogue": "/sprites/enemies/boss-mephisto/dialogue.png"
+  }
+}

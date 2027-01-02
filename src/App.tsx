@@ -73,9 +73,12 @@ export const App: React.FC = () => {
       ...loaded,
       version: 2,
       ownedHeroIds: Array.isArray(loaded.ownedHeroIds)
-        ? loaded.ownedHeroIds
+        ? Array.from(new Set([...loaded.ownedHeroIds, 'hero-ghost-rider']))
         : DEFAULT_GAME_SAVE.ownedHeroIds,
-      heroLevels: loaded.heroLevels ?? DEFAULT_GAME_SAVE.heroLevels,
+      heroLevels: {
+        ...DEFAULT_GAME_SAVE.heroLevels,
+        ...(loaded.heroLevels ?? {}),
+      },
       selectedAllyIds: Array.isArray(loaded.selectedAllyIds)
         ? loaded.selectedAllyIds
         : DEFAULT_GAME_SAVE.selectedAllyIds,

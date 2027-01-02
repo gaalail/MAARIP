@@ -105,7 +105,40 @@ const HERO_SPRITE_KEYS = new Set([
   'hero-deadpool',
   'hero-rogue',
   'hero-mrf',
+  'hero-ghost-rider',
 ]);
+
+const EFFECT_ICON_FILES = new Set([
+  'bleeding',
+  'internal_bleeding',
+  'burning',
+  'soulfire',
+  'chilled',
+  'stunned',
+  'lock_on',
+  'dizzy',
+  'exposed',
+  'webbed',
+  'weakened',
+  'sin',
+  'focused',
+  'enraged',
+  'follow_up',
+  'combat_reflexes',
+  'tactical_maneuvers',
+  'strengthened',
+  'spirit_of_vengeance',
+  'quick_action',
+  'psychic_attack',
+  'high_crits',
+  'ignore_defense',
+  'melt_armor',
+]);
+
+function getEffectIconUrl(nameOrKey: string): string | null {
+  const norm = nameOrKey.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '');
+  return EFFECT_ICON_FILES.has(norm) ? `/sprites/effects/${norm}.png` : null;
+}
 
 const ENEMY_SPRITE_KEYS = [
   'hydra-soldier',
@@ -132,6 +165,8 @@ const ENEMY_SPRITE_KEYS = [
   'mini-ironclad',
   'mini-pa',
   'boss-abomination',
+  'boss-mephisto',
+  'demon-meretrix',
 ];
 
 function getUnitSpriteUrl(
@@ -161,13 +196,22 @@ const CombatSpriteAvatar: React.FC<{
     const hit = getUnitSpriteUrl(unit, 'hit');
     if (atk) { const img = new Image(); img.src = atk; }
     if (hit) { const img = new Image(); img.src = hit; }
+    if (unit.templateId === 'hero-ghost-rider') {
+      for (let i = 0; i < 8; i += 1) {
+        const fx = new Image();
+        fx.src = `/sprites/heroes/hero-ghost-rider/vfx_explosion_${i}.png`;
+      }
+    }
   }, [unit.templateId, unit.side]);
   if (!src || failed) return <>{fallback}</>;
   const flipEnemy = unit.side === 'enemy';
   return (
     <div className="relative w-full h-full flex items-end justify-center bg-gradient-to-b from-slate-900/60 via-slate-950/80 to-black/95 overflow-hidden">
       <div
-        className="absolute bottom-1 w-10 h-2 rounded-full blur-[3px] opacity-65"
+        className="absolute bottom-0.5 w-11 h-2.5 rounded-full bg-black/80 blur-[2px]"
+      />
+      <div
+        className="absolute bottom-1 w-10 h-2 rounded-full blur-[3px] opacity-55"
         style={{ background: unit.accentHex }}
       />
       <img
@@ -535,6 +579,7 @@ export const BattleStage: React.FC<BattleStageProps> = ({
     };
   }, []);
   const [animMap, setAnimMap] = useState<Record<string, 'lunge-r' | 'lunge-l' | 'shake'>>({});
+  const [vfxBurstMap, setVfxBurstMap] = useState<Record<string, number>>({});
   const [combatLog, setCombatLog] = useState<string[]>([
     `Deployed to ${mission.code}: ${mission.title} (${mission.location})`,
   ]);
@@ -620,6 +665,24 @@ export const BattleStage: React.FC<BattleStageProps> = ({
           return copy;
         });
       }, 300);
+    },
+    [schedule],
+  );
+
+  const triggerHellfireVfx = useCallback(
+    (targetUid: string) => {
+      for (let frame = 0; frame < 8; frame += 1) {
+        schedule(() => {
+          setVfxBurstMap((prev) => ({ ...prev, [targetUid]: frame }));
+        }, frame * 55);
+      }
+      schedule(() => {
+        setVfxBurstMap((prev) => {
+          const copy = { ...prev };
+          delete copy[targetUid];
+          return copy;
+        });
+      }, 8 * 55 + 40);
     },
     [schedule],
   );
@@ -1165,6 +1228,9 @@ export const BattleStage: React.FC<BattleStageProps> = ({
           }
 
           triggerAnim(t.uid, 'shake');
+          if (attacker.templateId === 'hero-ghost-rider') {
+            triggerHellfireVfx(t.uid);
+          }
           addPopup(
             t.uid,
             targetCrit ? `CRIT ${totalDmg}!` : `-${totalDmg}`,
@@ -1285,7 +1351,7 @@ export const BattleStage: React.FC<BattleStageProps> = ({
         advanceTurn(nextUnits, turnQueue, round, grantExtraTurn ? attacker.uid : undefined);
       }, 600);
     },
-    [addPopup, advanceTurn, phase, pushLog, round, schedule, triggerAnim, turnQueue, units],
+    [addPopup, advanceTurn, phase, pushLog, round, schedule, triggerAnim, triggerHellfireVfx, turnQueue, units],
   );
 
   const handleRecharge = useCallback(() => {
@@ -1497,6 +1563,14 @@ export const BattleStage: React.FC<BattleStageProps> = ({
                 }
               />
             )}
+            {vfxBurstMap[unit.uid] !== undefined && (
+              <img
+                src={`/sprites/heroes/hero-ghost-rider/vfx_explosion_${vfxBurstMap[unit.uid]}.png`}
+                alt=""
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 z-30 w-full h-full object-contain scale-125 mix-blend-screen"
+              />
+            )}
             <span className="absolute bottom-0 right-0 z-20 px-1 py-0.5 text-[9px] font-bold bg-slate-950/90 text-slate-200">
               L{unit.level}
             </span>
@@ -1549,12 +1623,24 @@ export const BattleStage: React.FC<BattleStageProps> = ({
               <div className="flex flex-wrap gap-1 pt-0.5">
                 {visibleStatuses.map((st) => {
                   const meta = STATUS_META[st.key];
+                  const iconUrl = getEffectIconUrl(st.key);
                   return (
                     <span
                       key={st.key}
                       title={`${meta.label} (${st.category.toUpperCase()}) — ${meta.desc}`}
-                      className={`text-[9px] font-bold px-1.5 py-0.5 rounded border ${meta.colorClass}`}
+                      className={`inline-flex items-center gap-1 text-[9px] font-bold px-1.5 py-0.5 rounded border ${meta.colorClass}`}
                     >
+                      {iconUrl && (
+                        <img
+                          src={iconUrl}
+                          alt=""
+                          aria-hidden="true"
+                          className="w-3 h-3 object-contain shrink-0"
+                          onError={(e) => {
+                            e.currentTarget.style.display = 'none';
+                          }}
+                        />
+                      )}
                       {meta.short} {st.stacks !== undefined ? `×${st.stacks}` : st.turns}
                     </span>
                   );
@@ -2014,12 +2100,24 @@ export const BattleStage: React.FC<BattleStageProps> = ({
                                   : ef.kind === 'heroic'
                                     ? 'border-amber-400/55 bg-amber-950/40 text-amber-200'
                                     : 'border-sky-500/45 bg-sky-950/35 text-sky-200';
+                            const iconUrl = getEffectIconUrl(ef.name);
                             return (
                               <span
                                 key={ef.key}
                                 title={ef.desc || ef.name}
-                                className={`px-2 py-0.5 rounded border text-[10px] font-semibold cursor-help ${tone}`}
+                                className={`inline-flex items-center gap-1 px-2 py-0.5 rounded border text-[10px] font-semibold cursor-help ${tone}`}
                               >
+                                {iconUrl && (
+                                  <img
+                                    src={iconUrl}
+                                    alt=""
+                                    aria-hidden="true"
+                                    className="w-3.5 h-3.5 object-contain shrink-0"
+                                    onError={(e) => {
+                                      e.currentTarget.style.display = 'none';
+                                    }}
+                                  />
+                                )}
                                 {ef.name}
                                 {ef.turns ? ` (${ef.turns}t)` : ''}
                                 {ef.scope ? ` · ${ef.scope}` : ''}

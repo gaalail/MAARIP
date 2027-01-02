@@ -271,7 +271,10 @@ export type StatusEffectKey =
   | 'unibeam_focus'
   | 'soul_charge'
   | 'great_power'
-  | 'shield_guard';
+  | 'shield_guard'
+  | 'sin'
+  | 'soulfire'
+  | 'spirit_of_vengeance';
 
 export type StatusCategory = 'buff' | 'debuff' | 'heroic';
 

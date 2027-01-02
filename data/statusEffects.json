@@ -3556,5 +3556,53 @@
     "kind": "special",
     "name": "Zen Trance",
     "turns": ""
+  },
+  "Eye of Judgment": {
+    "name": "Eye of Judgment",
+    "kind": "passive",
+    "turns": "",
+    "description": "Can see the Sin on all enemies and deals bonus damage to sinners with Penance Stare."
+  },
+  "Hallowed Vulnerability": {
+    "name": "Hallowed Vulnerability",
+    "kind": "passive",
+    "turns": "",
+    "description": "Takes additional damage from hallowed and magic attacks."
+  },
+  "Infernal Contract": {
+    "name": "Infernal Contract",
+    "kind": "passive",
+    "turns": "",
+    "description": "Bound by Mephisto's pact: deals extra fire damage and fuels Spirit of Vengeance."
+  },
+  "Sin": {
+    "name": "Sin",
+    "kind": "debuff",
+    "turns": "4",
+    "description": "Marks an enemy with guilty deeds. Increases damage taken from Ghost Rider's Penance Stare and feeds Spirit of Vengeance."
+  },
+  "Path to Damnation": {
+    "name": "Path to Damnation",
+    "kind": "debuff",
+    "turns": "2",
+    "description": "Attacks against this target apply additional Sin and prepare them for Penance Stare."
+  },
+  "Inner Reflection": {
+    "name": "Inner Reflection",
+    "kind": "special",
+    "turns": "",
+    "description": "Deals massive bonus damage for every stack of Sin on the target, bypassing counters."
+  },
+  "Spirit of Vengeance": {
+    "name": "Spirit of Vengeance",
+    "kind": "buff",
+    "turns": "3",
+    "description": "Grants stacking bonus Attack equal to total Sin across all enemies."
+  },
+  "Hell Hath No Fury": {
+    "name": "Hell Hath No Fury",
+    "kind": "buff",
+    "turns": "2",
+    "description": "Counters non-Psychic attacks with devastating demonic retaliation. Bypassed by Psychic attacks like Penance Stare."
   }
 }

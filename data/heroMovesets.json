@@ -12582,5 +12582,145 @@
       "accuracy": null,
       "evasion": null
     }
+  },
+  "Ghost Rider": {
+    "name": "Ghost Rider",
+    "heroClass": "Scrapper",
+    "bio": "To save his adopted father, Johnny Blaze made a pact with the demon Mephisto. In return, the motorcycle stuntman would become Mephisto's emissary, the Spirit of Vengeance: the Ghost Rider. With his living chains, hellfire, and supernatural strength, Ghost Rider is the bane of all who cause others pain.",
+    "teams": [
+      "Champions",
+      "Legion of Monsters",
+      "Magic (Characters)"
+    ],
+    "statRatings": {
+      "health": 2,
+      "stamina": 3,
+      "attack": 4,
+      "defense": 3,
+      "accuracy": 4,
+      "evasion": 2
+    },
+    "eIsos": [
+      "Ferocious",
+      "Tenacious (From Hell)"
+    ],
+    "aIsos": [
+      "Damning Augmented Iso-8"
+    ],
+    "passives": [
+      "Eye of Judgment",
+      "Hallowed Vulnerability",
+      "Infernal Contract"
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "unlockLevel": 1,
+        "name": "Damnation Chains",
+        "stamina": "13%",
+        "target": "One Enemy",
+        "cooldown": "",
+        "hits": "2",
+        "hitCrit": "92% / 16%",
+        "types": [
+          "Melee",
+          "Fire",
+          "Shadow"
+        ],
+        "effects": [
+          {
+            "name": "Sin",
+            "scope": "One Enemy"
+          },
+          {
+            "name": "Path to Damnation",
+            "scope": "One Enemy"
+          }
+        ]
+      },
+      {
+        "slot": 2,
+        "unlockLevel": 2,
+        "name": "Penance Stare",
+        "stamina": "20%",
+        "target": "One Enemy",
+        "cooldown": "2 Rounds",
+        "hits": "1",
+        "hitCrit": "100% / 100%",
+        "types": [
+          "Ranged",
+          "Psychic"
+        ],
+        "effects": [
+          {
+            "name": "Guaranteed Hit",
+            "scope": "Special"
+          },
+          {
+            "name": "High Crits",
+            "scope": "Special"
+          },
+          {
+            "name": "Ignore Defense",
+            "scope": "Special"
+          },
+          {
+            "name": "Inner Reflection",
+            "scope": "Special"
+          },
+          {
+            "name": "Psychic Attack",
+            "scope": "Special"
+          }
+        ]
+      },
+      {
+        "slot": 3,
+        "unlockLevel": 6,
+        "name": "Highway to Hell",
+        "stamina": "18%",
+        "target": "One Enemy",
+        "cooldown": "3 Rounds",
+        "hits": "4",
+        "hitCrit": "92% / 16%",
+        "types": [
+          "Fire",
+          "Melee"
+        ],
+        "effects": [
+          {
+            "name": "Melt Armor",
+            "scope": "One Enemy"
+          },
+          {
+            "name": "Soulfire",
+            "scope": "All Enemies"
+          }
+        ]
+      },
+      {
+        "slot": 4,
+        "unlockLevel": 9,
+        "name": "Burn Out",
+        "stamina": "20%",
+        "target": "All Enemies",
+        "cooldown": "3 Rounds",
+        "hits": "1",
+        "hitCrit": "99% / 17%",
+        "types": [
+          "Ranged"
+        ],
+        "effects": [
+          {
+            "name": "Quick Action",
+            "scope": "Special"
+          },
+          {
+            "name": "Spirit of Vengeance",
+            "scope": "Self"
+          }
+        ]
+      }
+    ]
   }
 }

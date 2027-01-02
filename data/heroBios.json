@@ -276,5 +276,31 @@
       "accuracy": 5,
       "evasion": 3
     }
+  },
+  "Ghost Rider": {
+    "realName": "Johnny Blaze",
+    "heroClass": "Scrapper",
+    "bio": "To save his adopted father, Johnny Blaze made a pact with the demon Mephisto. In return, the motorcycle stuntman would become Mephisto's emissary, the Spirit of Vengeance: the Ghost Rider. With his living chains, hellfire, and supernatural strength, Ghost Rider is the bane of all who cause others pain.",
+    "teams": [
+      "Champions",
+      "Legion of Monsters",
+      "Magic (Characters)"
+    ],
+    "cpCost": "200",
+    "eIsos": [
+      "Ferocious",
+      "Tenacious (From Hell)"
+    ],
+    "aIsos": [
+      "Damning Augmented Iso-8"
+    ],
+    "statRatings": {
+      "health": 2,
+      "stamina": 3,
+      "attack": 4,
+      "defense": 3,
+      "accuracy": 4,
+      "evasion": 2
+    }
   }
 }

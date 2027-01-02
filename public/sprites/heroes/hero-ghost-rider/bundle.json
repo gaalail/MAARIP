@@ -1,0 +1,32 @@
+{
+  "id": "hero-ghost-rider",
+  "name": "Ghost Rider",
+  "sourceSheet": "https://spritedatabase.net/file/16764",
+  "sheetSize": "2205x2360",
+  "sprites": {
+    "idle": "/sprites/heroes/hero-ghost-rider/idle.png",
+    "attack": "/sprites/heroes/hero-ghost-rider/attack.png",
+    "hit": "/sprites/heroes/hero-ghost-rider/hit.png",
+    "portrait": "/sprites/heroes/hero-ghost-rider/portrait.png",
+    "dialogue": "/sprites/heroes/hero-ghost-rider/dialogue.png",
+    "card": "/sprites/heroes/hero-ghost-rider/card.png"
+  },
+  "vfx": {
+    "hellfireExplosion": [
+      "/sprites/heroes/hero-ghost-rider/vfx_explosion_0.png",
+      "/sprites/heroes/hero-ghost-rider/vfx_explosion_1.png",
+      "/sprites/heroes/hero-ghost-rider/vfx_explosion_2.png",
+      "/sprites/heroes/hero-ghost-rider/vfx_explosion_3.png",
+      "/sprites/heroes/hero-ghost-rider/vfx_explosion_4.png",
+      "/sprites/heroes/hero-ghost-rider/vfx_explosion_5.png",
+      "/sprites/heroes/hero-ghost-rider/vfx_explosion_6.png",
+      "/sprites/heroes/hero-ghost-rider/vfx_explosion_7.png"
+    ]
+  },
+  "abilities": {
+    "Damnation Chains": "/sprites/icons/Ghost_Rider-Damnation_Chains.png",
+    "Penance Stare": "/sprites/icons/Ghost_Rider-Penance_Stare.png",
+    "Highway to Hell": "/sprites/icons/Ghost_Rider-Highway_to_Hell.png",
+    "Burn Out": "/sprites/icons/Ghost_Rider-Burn_Out.png"
+  }
+}
