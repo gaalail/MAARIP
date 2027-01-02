@@ -194,27 +194,71 @@ export function getSpriteMeta(templateId: string): CharacterSpriteMeta | undefin
   return prefix ? SPRITE_METADATA[prefix] : undefined;
 }
 
+/** Natural dimensions (px) of extracted per-ability pose PNGs to lock height across swaps */
+export const POSE_DIMENSIONS: Record<string, { w: number; h: number }> = {
+  '/sprites/heroes/hero-iron-man/pose_repulsor.png': { w: 231, h: 194 },
+  '/sprites/heroes/hero-iron-man/pose_unibeam.png': { w: 135, h: 224 },
+  '/sprites/heroes/hero-iron-man/pose_missile.png': { w: 243, h: 194 },
+  '/sprites/heroes/hero-iron-man/pose_shield.png': { w: 105, h: 216 },
+  '/sprites/heroes/hero-ghost-rider/pose_chain_0.png': { w: 325, h: 244 },
+  '/sprites/heroes/hero-ghost-rider/pose_chain_1.png': { w: 375, h: 223 },
+  '/sprites/heroes/hero-ghost-rider/pose_highway.png': { w: 377, h: 251 },
+  '/sprites/heroes/hero-ghost-rider/pose_burnout.png': { w: 341, h: 200 },
+  '/sprites/heroes/hero-ghost-rider/pose_penance.png': { w: 155, h: 233 },
+  '/sprites/heroes/hero-magik/pose_slash.png': { w: 186, h: 166 },
+  '/sprites/heroes/hero-magik/pose_cast.png': { w: 211, h: 198 },
+  '/sprites/enemies/boss-mephisto/pose_cast.png': { w: 279, h: 254 },
+  '/sprites/enemies/boss-mephisto/pose_contract.png': { w: 282, h: 243 },
+  '/sprites/enemies/boss-loki/pose_spear.png': { w: 440, h: 256 },
+  '/sprites/enemies/boss-loki/pose_magic.png': { w: 293, h: 254 },
+};
+
+/** Pose-specific emitter overrides measured directly from extracted Sprite Database poses */
+const POSE_PIVOTS: Record<string, Partial<CharacterSpriteMeta['pivots']>> = {
+  '/sprites/heroes/hero-iron-man/pose_unibeam.png': {
+    chest: { x: 0.62, y: 0.23 }, // glowing arc reactor core
+  },
+  '/sprites/heroes/hero-iron-man/pose_repulsor.png': {
+    hand: { x: 0.96, y: 0.19 }, // outstretched open palm
+  },
+  '/sprites/heroes/hero-iron-man/pose_missile.png': {
+    shoulder: { x: 0.8, y: 0.14 }, // open forearm missile pod
+    hand: { x: 0.8, y: 0.14 },
+  },
+  '/sprites/heroes/hero-ghost-rider/pose_chain_1.png': {
+    hand: { x: 0.94, y: 0.25 },
+  },
+  '/sprites/heroes/hero-ghost-rider/pose_penance.png': {
+    chest: { x: 0.56, y: 0.18 }, // skull stare
+  },
+};
+
 /**
  * Returns the exact pixel height a pose image should render at so that swapping
- * between idle / attack / hit preserves anatomical proportions without popping.
+ * between idle / attack / hit / poseUrl preserves anatomical proportions without popping.
  */
 export function getNormalizedPoseHeightPx(
   unit: Pick<Combatant, 'templateId' | 'isBoss'>,
   pose: 'idle' | 'attack' | 'hit',
+  poseUrl?: string,
 ): number {
   const meta = getSpriteMeta(unit.templateId);
   if (!meta) return unit.isBoss ? 204 : 184;
+  if (poseUrl && POSE_DIMENSIONS[poseUrl]) {
+    const dim = POSE_DIMENSIONS[poseUrl];
+    const ratio = dim.h / Math.max(1, meta.idle.h);
+    const adjusted = Math.min(1.12, Math.max(0.72, ratio));
+    return Math.round(meta.baseHeightPx * adjusted);
+  }
   if (pose === 'idle') return meta.baseHeightPx;
-  // Lock vertical body ratio relative to idle crop height, gently clamping extreme horizontal crops
   const ratio = meta[pose].h / Math.max(1, meta.idle.h);
-  // Wide lunge/flying attack poses intentionally crouch slightly, so blend gently
   const adjusted = Math.min(1.08, Math.max(0.68, ratio));
   return Math.round(meta.baseHeightPx * adjusted);
 }
 
 /**
  * Resolves the world-normalized (0..1) emitter position of a unit on the arena canvas
- * accounting for side mirroring (enemies face left) and perspective slot scaling.
+ * accounting for side mirroring (enemies face left), perspective slot scaling, and pose overrides.
  */
 export function resolvePivotOnStage(
   unit: Pick<Combatant, 'templateId' | 'side'>,
@@ -222,11 +266,20 @@ export function resolvePivotOnStage(
   pivotName: keyof CharacterSpriteMeta['pivots'],
   arenaW: number,
   arenaH: number,
+  poseUrl?: string,
 ): { x: number; y: number } {
   const meta = getSpriteMeta(unit.templateId);
-  const p = meta?.pivots[pivotName] ?? { x: 0.72, y: 0.36 };
-  const hPx = (meta?.baseHeightPx ?? 186) * slot.scale;
-  const wPx = meta ? (meta.idle.w / Math.max(1, meta.idle.h)) * hPx : hPx * 0.72;
+  const poseOverride = poseUrl ? POSE_PIVOTS[poseUrl]?.[pivotName] : undefined;
+  const p = poseOverride ?? meta?.pivots[pivotName] ?? { x: 0.72, y: 0.36 };
+  const poseDim = poseUrl ? POSE_DIMENSIONS[poseUrl] : undefined;
+  const hPx = poseOverride && poseDim && meta
+    ? Math.round(meta.baseHeightPx * Math.min(1.12, Math.max(0.72, poseDim.h / Math.max(1, meta.idle.h)))) * slot.scale
+    : (meta?.baseHeightPx ?? 186) * slot.scale;
+  const wPx = poseOverride && poseDim
+    ? (poseDim.w / Math.max(1, poseDim.h)) * hPx
+    : meta
+      ? (meta.idle.w / Math.max(1, meta.idle.h)) * hPx
+      : hPx * 0.72;
   const localX = unit.side === 'enemy' ? 1 - p.x : p.x;
   const dxPx = (localX - 0.5) * wPx;
   const dyPx = (p.y - 1) * hPx;

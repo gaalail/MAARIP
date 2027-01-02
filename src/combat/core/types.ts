@@ -62,6 +62,7 @@ export type CombatEvent =
       kind: 'melee_dash' | 'ranged_step' | 'cast' | 'recoil';
       durationMs: number;
       delayMs?: number;
+      poseUrl?: string;
     }
   | {
       type: 'vfx';

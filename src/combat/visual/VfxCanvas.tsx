@@ -85,20 +85,27 @@ function drawVfxCue(
 
   ctx.save();
 
-  // If the attacker has a real extracted beam sprite (Iron Man Unibeam, M.O.D.O.K. Mind-Blast/Laser), render it directly!
+  // If the attacker has a real extracted beam sprite (Iron Man Unibeam, Repulsor Ray, M.O.D.O.K. Mind-Blast/Laser), render it directly!
   if (cue.beamSpriteUrl) {
     const beamImg = getBeamImage(cue.beamSpriteUrl);
     if (beamImg) {
-      const len = Math.max(40, Math.hypot(dx, dy));
+      const isRepulsor = cue.beamSpriteUrl.includes('vfx_repulsor_beam');
+      const isUnibeam = cue.beamSpriteUrl.includes('vfx_unibeam_beam');
+      const beamThick = isUnibeam
+        ? 56
+        : isRepulsor
+          ? 64
+          : Math.min(64, Math.max(26, beamImg.naturalHeight * 0.72));
+      const flareOffset = isRepulsor ? -beamThick * 0.42 : isUnibeam ? -beamThick * 0.28 : 0;
+      const len = Math.max(60, Math.hypot(dx, dy) - flareOffset);
       const ang = Math.atan2(dy, dx);
       const beamAlpha = progress < 0.14 ? progress / 0.14 : fade;
-      const beamThick = Math.min(64, Math.max(26, beamImg.naturalHeight * 0.72));
       ctx.save();
       ctx.translate(x0, y0);
       ctx.rotate(ang);
       ctx.globalAlpha = beamAlpha;
       ctx.globalCompositeOperation = 'screen';
-      ctx.drawImage(beamImg, 0, -beamThick / 2, len, beamThick);
+      ctx.drawImage(beamImg, flareOffset, -beamThick / 2, len, beamThick);
       ctx.restore();
       ctx.restore();
       return;

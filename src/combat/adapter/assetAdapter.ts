@@ -95,10 +95,97 @@ export const BUNDLE_FLIPBOOKS: Record<string, { prefix: string; frames: number }
   },
 };
 
-/** Official directional beam sprites extracted from Sprite Database sheets */
+/** Official directional beam sprites extracted directly from Sprite Database sheets */
 export const BUNDLE_BEAMS: Record<string, string> = {
-  'hero-iron-man': '/sprites/heroes/hero-iron-man/vfx_beam_0.png',
+  'hero-iron-man': '/sprites/heroes/hero-iron-man/vfx_unibeam_beam.png',
   'boss-modok': '/sprites/enemies/boss-modok/vfx_beam_0.png',
+};
+
+/** Authentic per-ability pose sequences extracted directly from Sprite Database sheets */
+export function getUnitAbilityPoseUrl(
+  unit: Pick<Combatant, 'templateId'>,
+  ability: Pick<CombatAbility, 'name' | 'damageType'>,
+  step: 0 | 1 = 0,
+): string | undefined {
+  const id = unit.templateId.toLowerCase();
+  const ab = ability.name.toLowerCase();
+
+  if (id === 'hero-iron-man') {
+    if (ab.includes('unibeam')) return '/sprites/heroes/hero-iron-man/pose_unibeam.png';
+    if (ab.includes('missile')) return '/sprites/heroes/hero-iron-man/pose_missile.png';
+    if (ab.includes('shield') || ab.includes('deflector')) return '/sprites/heroes/hero-iron-man/pose_shield.png';
+    return '/sprites/heroes/hero-iron-man/pose_repulsor.png';
+  }
+  if (id === 'hero-ghost-rider') {
+    if (ab.includes('highway')) return '/sprites/heroes/hero-ghost-rider/pose_highway.png';
+    if (ab.includes('penance')) return '/sprites/heroes/hero-ghost-rider/pose_penance.png';
+    if (ab.includes('burn')) return '/sprites/heroes/hero-ghost-rider/pose_burnout.png';
+    if (ab.includes('chain')) {
+      return step === 0
+        ? '/sprites/heroes/hero-ghost-rider/pose_chain_0.png'
+        : '/sprites/heroes/hero-ghost-rider/pose_chain_1.png';
+    }
+    return '/sprites/heroes/hero-ghost-rider/pose_chain_1.png';
+  }
+  if (id === 'hero-magik') {
+    if (ability.damageType === 'Melee' || ab.includes('sword') || ab.includes('slash')) {
+      return '/sprites/heroes/hero-magik/pose_slash.png';
+    }
+    return '/sprites/heroes/hero-magik/pose_cast.png';
+  }
+  if (id.startsWith('boss-mephisto')) {
+    if (ab.includes('contract') || ab.includes('bind') || ab.includes('deal')) {
+      return '/sprites/enemies/boss-mephisto/pose_contract.png';
+    }
+    return '/sprites/enemies/boss-mephisto/pose_cast.png';
+  }
+  if (id.startsWith('boss-loki')) {
+    if (ability.damageType === 'Melee' || ab.includes('spear') || ab.includes('gungnir')) {
+      return '/sprites/enemies/boss-loki/pose_spear.png';
+    }
+    return '/sprites/enemies/boss-loki/pose_magic.png';
+  }
+  return undefined;
+}
+
+export const PRELOAD_ABILITY_POSES: Record<string, string[]> = {
+  'hero-iron-man': [
+    '/sprites/heroes/hero-iron-man/pose_repulsor.png',
+    '/sprites/heroes/hero-iron-man/pose_unibeam.png',
+    '/sprites/heroes/hero-iron-man/pose_missile.png',
+    '/sprites/heroes/hero-iron-man/pose_shield.png',
+    '/sprites/heroes/hero-iron-man/vfx_repulsor_beam.png',
+    '/sprites/heroes/hero-iron-man/vfx_repulsor_bolt.png',
+    '/sprites/heroes/hero-iron-man/vfx_unibeam_beam.png',
+  ],
+  'hero-ghost-rider': [
+    '/sprites/heroes/hero-ghost-rider/pose_chain_0.png',
+    '/sprites/heroes/hero-ghost-rider/pose_chain_1.png',
+    '/sprites/heroes/hero-ghost-rider/pose_highway.png',
+    '/sprites/heroes/hero-ghost-rider/pose_burnout.png',
+    '/sprites/heroes/hero-ghost-rider/pose_penance.png',
+    '/sprites/heroes/hero-ghost-rider/vfx_firewall_0.png',
+    '/sprites/heroes/hero-ghost-rider/vfx_firewall_1.png',
+    '/sprites/heroes/hero-ghost-rider/vfx_firewall_2.png',
+    '/sprites/heroes/hero-ghost-rider/vfx_firewall_3.png',
+    '/sprites/heroes/hero-ghost-rider/vfx_firewall_4.png',
+    '/sprites/heroes/hero-ghost-rider/vfx_firewall_5.png',
+  ],
+  'hero-magik': [
+    '/sprites/heroes/hero-magik/pose_slash.png',
+    '/sprites/heroes/hero-magik/pose_cast.png',
+    '/sprites/heroes/hero-magik/vfx_wave_0.png',
+    '/sprites/heroes/hero-magik/vfx_wave_1.png',
+    '/sprites/heroes/hero-magik/vfx_wave_2.png',
+  ],
+  'boss-mephisto': [
+    '/sprites/enemies/boss-mephisto/pose_cast.png',
+    '/sprites/enemies/boss-mephisto/pose_contract.png',
+  ],
+  'boss-loki': [
+    '/sprites/enemies/boss-loki/pose_spear.png',
+    '/sprites/enemies/boss-loki/pose_magic.png',
+  ],
 };
 
 export function getUnitFlipbook(
@@ -126,8 +213,10 @@ export function getUnitBeamUrl(
   const id = unit.templateId.toLowerCase();
   const ab = ability?.name.toLowerCase() ?? '';
   if (id === 'hero-iron-man') {
-    if (ab.includes('missile')) return undefined; // missiles use arcing barrage
-    return BUNDLE_BEAMS['hero-iron-man'];
+    if (ab.includes('missile')) return undefined; // missiles use arcing projectile volley
+    if (ab.includes('unibeam')) return '/sprites/heroes/hero-iron-man/vfx_unibeam_beam.png'; // RED CHEST LASER!
+    if (ab.includes('repulsor')) return '/sprites/heroes/hero-iron-man/vfx_repulsor_beam.png'; // WHITE PALM BEAM!
+    return undefined;
   }
   if (id.startsWith('boss-modok')) {
     if (ab.includes('laser') || ab.includes('ray')) return '/sprites/enemies/boss-modok/vfx_laser_0.png';
@@ -234,7 +323,10 @@ export function resolveAbilityVfx(
 
   // Hero & boss signature VFX
   if (tid === 'hero-ghost-rider') {
-    if (name.includes('chain') || name.includes('highway')) {
+    if (name.includes('highway')) {
+      return { kind: 'hellfire_explosion', colorHex: '#f97316', motionKind: 'melee_dash' };
+    }
+    if (name.includes('chain')) {
       return { kind: 'hellfire_chain', colorHex: '#fb923c', motionKind: 'ranged_step' };
     }
     return { kind: 'hellfire_explosion', colorHex: '#f97316', motionKind: 'cast' };

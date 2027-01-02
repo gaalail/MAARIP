@@ -36,5 +36,13 @@
     "Penance Stare": "/sprites/icons/Ghost_Rider-Penance_Stare.png",
     "Highway to Hell": "/sprites/icons/Ghost_Rider-Highway_to_Hell.png",
     "Burn Out": "/sprites/icons/Ghost_Rider-Burn_Out.png"
+  },
+  "poses": {
+    "idle": "/sprites/heroes/hero-ghost-rider/idle.png",
+    "chain0": "/sprites/heroes/hero-ghost-rider/pose_chain_0.png",
+    "chain1": "/sprites/heroes/hero-ghost-rider/pose_chain_1.png",
+    "highway": "/sprites/heroes/hero-ghost-rider/pose_highway.png",
+    "burnout": "/sprites/heroes/hero-ghost-rider/pose_burnout.png",
+    "penance": "/sprites/heroes/hero-ghost-rider/pose_penance.png"
   }
 }

@@ -149,26 +149,26 @@ export function getAbilityTimeline(
     };
   }
 
-  // Ghost Rider — Highway to Hell (4 distinct hellfire hits + Soulfire spread!)
+  // Ghost Rider — Highway to Hell (wheelie drive charge across arena + 4 hellfire hits + Soulfire spread!)
   if (tid === 'hero-ghost-rider' && name.includes('highway')) {
     return {
       id: 'gr-highway',
       fps,
-      totalFrames: 22,
+      totalFrames: 28,
       emitterPivot: 'hand',
       motionKind: 'melee_dash',
       markers: [
         { frame: 1, type: 'attack_start' },
         { frame: 2, type: 'sfx' },
-        { frame: 3, type: 'vfx_spawn' },
-        { frame: 5, type: 'impact_damage', hitIndex: 0 },
-        { frame: 7, type: 'impact_damage', hitIndex: 1 },
-        { frame: 9, type: 'impact_damage', hitIndex: 2 },
-        { frame: 11, type: 'impact_damage', hitIndex: 3 },
-        { frame: 11, type: 'camera_shake' },
-        { frame: 13, type: 'status_apply' },
-        { frame: 18, type: 'return_pose' },
-        { frame: 22, type: 'animation_end' },
+        { frame: 4, type: 'vfx_spawn' },
+        { frame: 8, type: 'impact_damage', hitIndex: 0 },
+        { frame: 11, type: 'impact_damage', hitIndex: 1 },
+        { frame: 14, type: 'impact_damage', hitIndex: 2 },
+        { frame: 17, type: 'impact_damage', hitIndex: 3 },
+        { frame: 17, type: 'camera_shake' },
+        { frame: 19, type: 'status_apply' },
+        { frame: 23, type: 'return_pose' },
+        { frame: 28, type: 'animation_end' },
       ],
     };
   }

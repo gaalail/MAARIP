@@ -57,6 +57,7 @@ import {
   getSpriteScaleBias,
   getUnitSpriteUrl,
   inferStageAtmosphere,
+  PRELOAD_ABILITY_POSES,
 } from '../combat/adapter/assetAdapter';
 import { getNormalizedPoseHeightPx, resolvePivotOnStage } from '../combat/adapter/spriteMetadata';
 import { chooseTacticalAction } from '../combat/core/ai';
@@ -202,13 +203,14 @@ const EnemyFactionBadge: React.FC<{
 const StageSprite: React.FC<{
   unit: Combatant;
   pose: 'idle' | 'attack' | 'hit';
+  poseUrl?: string;
   isAlive: boolean;
   isHitFlash: boolean;
   agentConfig: AgentConfig;
   assetsById: Map<string, AssetItem>;
-}> = ({ unit, pose, isAlive, isHitFlash, agentConfig, assetsById }) => {
+}> = ({ unit, pose, poseUrl, isAlive, isHitFlash, agentConfig, assetsById }) => {
   const [failed, setFailed] = useState(false);
-  const src = getUnitSpriteUrl(unit, pose);
+  const src = poseUrl ?? getUnitSpriteUrl(unit, pose);
 
   useEffect(() => {
     setFailed(false);
@@ -229,6 +231,14 @@ const StageSprite: React.FC<{
     if (beam) {
       const bi = new Image();
       bi.src = beam;
+    }
+    const extraPoses = PRELOAD_ABILITY_POSES[unit.templateId] ??
+      Object.entries(PRELOAD_ABILITY_POSES).find(([k]) => unit.templateId.toLowerCase().startsWith(k + '-'))?.[1];
+    if (extraPoses) {
+      for (const pUrl of extraPoses) {
+        const pi = new Image();
+        pi.src = pUrl;
+      }
     }
   }, [unit.templateId, unit.side]);
 
@@ -271,7 +281,7 @@ const StageSprite: React.FC<{
   }
 
   const flipEnemy = unit.side === 'enemy';
-  const normalizedH = getNormalizedPoseHeightPx(unit, pose);
+  const normalizedH = getNormalizedPoseHeightPx(unit, pose, poseUrl);
   return (
     <img
       src={src}
@@ -493,7 +503,10 @@ interface MotionOffset {
   dxPx: number;
   dyPx: number;
   pose: 'idle' | 'attack' | 'hit';
+  poseUrl?: string;
   hitFlash?: boolean;
+  seq?: number;
+  transitionMs?: number;
 }
 
 interface FlipbookBurst {
@@ -586,6 +599,7 @@ export const BattleStage: React.FC<BattleStageProps> = ({
   const arenaRef = useRef<HTMLDivElement | null>(null);
   const telemetryRef = useRef<TelemetryTracker>({ ...EMPTY_TELEMETRY });
   const timersRef = useRef<number[]>([]);
+  const motionSeqRef = useRef<Record<string, number>>({});
   const committedRef = useRef(false);
 
   const atmosphere = useMemo(() => inferStageAtmosphere(mission.backgroundFile), [mission.backgroundFile]);
@@ -669,6 +683,40 @@ export const BattleStage: React.FC<BattleStageProps> = ({
       const arenaH = arenaRect?.height || 460;
       const byUid = new Map(snapshotUnits.map((u) => [u.uid, u]));
 
+      // Track each attacker's primary ability pose so VFX pivots align to chest/palm/pod precisely
+      const actorPoseMap = new Map<string, string>();
+      for (const e of events) {
+        if (e.type === 'motion' && e.poseUrl && e.kind !== 'recoil' && !actorPoseMap.has(e.actorUid)) {
+          actorPoseMap.set(e.actorUid, e.poseUrl);
+        }
+      }
+
+      const applyMotion = (
+        actorUid: string,
+        next: Omit<MotionOffset, 'seq'>,
+        delayMs: number | undefined,
+        durationMs: number,
+      ) => {
+        const trigger = () => {
+          const seq = (motionSeqRef.current[actorUid] ?? 0) + 1;
+          motionSeqRef.current[actorUid] = seq;
+          setMotionMap((prev) => ({
+            ...prev,
+            [actorUid]: { ...next, seq },
+          }));
+          schedule(() => {
+            setMotionMap((prev) => {
+              if (prev[actorUid]?.seq !== seq) return prev;
+              const copy = { ...prev };
+              delete copy[actorUid];
+              return copy;
+            });
+          }, durationMs);
+        };
+        if (delayMs && delayMs > 0) schedule(trigger, delayMs);
+        else trigger();
+      };
+
       for (const ev of events) {
         switch (ev.type) {
           case 'log':
@@ -718,61 +766,39 @@ export const BattleStage: React.FC<BattleStageProps> = ({
               const targetSlot = slotMap.get(ev.targetUid);
               if (targetSlot) {
                 const isAlly = actorSlot.xPct < 50;
-                const stopPct = isAlly ? targetSlot.xPct - 12 : targetSlot.xPct + 12;
+                const stopPct = isAlly ? targetSlot.xPct - 11 : targetSlot.xPct + 11;
                 const dxPx = ((stopPct - actorSlot.xPct) / 100) * arenaW;
                 const dyPx = ((targetSlot.yPct - actorSlot.yPct) / 100) * arenaH;
-                setMotionMap((prev) => ({
-                  ...prev,
-                  [ev.actorUid]: { dxPx, dyPx, pose: 'attack' },
-                }));
-                schedule(() => {
-                  setMotionMap((prev) => {
-                    const copy = { ...prev };
-                    delete copy[ev.actorUid];
-                    return copy;
-                  });
-                }, ev.durationMs);
+                applyMotion(
+                  ev.actorUid,
+                  { dxPx, dyPx, pose: 'attack', poseUrl: ev.poseUrl, transitionMs: 260 },
+                  ev.delayMs,
+                  ev.durationMs,
+                );
               }
             } else if (ev.kind === 'ranged_step') {
               const dir = actorSlot.xPct < 50 ? 1 : -1;
-              setMotionMap((prev) => ({
-                ...prev,
-                [ev.actorUid]: { dxPx: dir * 30, dyPx: 0, pose: 'attack' },
-              }));
-              schedule(() => {
-                setMotionMap((prev) => {
-                  const copy = { ...prev };
-                  delete copy[ev.actorUid];
-                  return copy;
-                });
-              }, ev.durationMs);
+              applyMotion(
+                ev.actorUid,
+                { dxPx: dir * 30, dyPx: 0, pose: 'attack', poseUrl: ev.poseUrl, transitionMs: 180 },
+                ev.delayMs,
+                ev.durationMs,
+              );
             } else if (ev.kind === 'cast') {
-              setMotionMap((prev) => ({
-                ...prev,
-                [ev.actorUid]: { dxPx: 0, dyPx: -8, pose: 'attack' },
-              }));
-              schedule(() => {
-                setMotionMap((prev) => {
-                  const copy = { ...prev };
-                  delete copy[ev.actorUid];
-                  return copy;
-                });
-              }, ev.durationMs);
+              applyMotion(
+                ev.actorUid,
+                { dxPx: 0, dyPx: -8, pose: 'attack', poseUrl: ev.poseUrl, transitionMs: 180 },
+                ev.delayMs,
+                ev.durationMs,
+              );
             } else if (ev.kind === 'recoil') {
               const dir = actorSlot.xPct < 50 ? -1 : 1;
-              schedule(() => {
-                setMotionMap((prev) => ({
-                  ...prev,
-                  [ev.actorUid]: { dxPx: dir * 16, dyPx: 0, pose: 'hit', hitFlash: true },
-                }));
-                schedule(() => {
-                  setMotionMap((prev) => {
-                    const copy = { ...prev };
-                    delete copy[ev.actorUid];
-                    return copy;
-                  });
-                }, ev.durationMs);
-              }, ev.delayMs ?? 120);
+              applyMotion(
+                ev.actorUid,
+                { dxPx: dir * 16, dyPx: 0, pose: 'hit', hitFlash: true, transitionMs: 110 },
+                ev.delayMs ?? 120,
+                ev.durationMs,
+              );
             }
             break;
           }
@@ -789,6 +815,7 @@ export const BattleStage: React.FC<BattleStageProps> = ({
               ev.emitterPivot ?? 'hand',
               arenaW,
               arenaH,
+              actorPoseMap.get(ev.fromUid),
             );
             const dest = resolvePivotOnStage(toUnit, toSlot, 'hitCenter', arenaW, arenaH);
             const dur = ev.durationMs ?? 520;
@@ -1249,7 +1276,9 @@ export const BattleStage: React.FC<BattleStageProps> = ({
           top: `${slot.yPct}%`,
           zIndex: motion?.pose === 'attack' ? 35 : isActive ? 25 : slot.zIndex,
           transform: `translate(-50%, -100%) translate3d(${tx}px, ${ty}px, 0)`,
-          transition: motion ? 'transform 180ms cubic-bezier(0.22, 1, 0.36, 1)' : 'transform 220ms ease-out',
+          transition: motion
+            ? `transform ${motion.transitionMs ?? 200}ms cubic-bezier(0.22, 1, 0.36, 1)`
+            : 'transform 320ms ease-out',
         }}
         className={`absolute flex flex-col items-center select-none ${
           !isAlive ? 'opacity-25 grayscale pointer-events-none' : ''
@@ -1313,6 +1342,7 @@ export const BattleStage: React.FC<BattleStageProps> = ({
           <StageSprite
             unit={unit}
             pose={motion?.pose ?? 'idle'}
+            poseUrl={motion?.poseUrl}
             isAlive={isAlive}
             isHitFlash={Boolean(motion?.hitFlash)}
             agentConfig={agentConfig}

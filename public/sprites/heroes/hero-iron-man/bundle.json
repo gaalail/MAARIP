@@ -11,6 +11,16 @@
     "bolt": {
       "prefix": "/sprites/heroes/hero-iron-man/vfx_bolt_",
       "frames": 2
-    }
+    },
+    "repulsorBeam": "/sprites/heroes/hero-iron-man/vfx_repulsor_beam.png",
+    "repulsorBolt": "/sprites/heroes/hero-iron-man/vfx_repulsor_bolt.png",
+    "unibeamBeam": "/sprites/heroes/hero-iron-man/vfx_unibeam_beam.png"
+  },
+  "poses": {
+    "idle": "/sprites/heroes/hero-iron-man/idle.png",
+    "repulsor": "/sprites/heroes/hero-iron-man/pose_repulsor.png",
+    "unibeam": "/sprites/heroes/hero-iron-man/pose_unibeam.png",
+    "missile": "/sprites/heroes/hero-iron-man/pose_missile.png",
+    "shield": "/sprites/heroes/hero-iron-man/pose_shield.png"
   }
 }

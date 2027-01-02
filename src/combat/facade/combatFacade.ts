@@ -1,6 +1,6 @@
 import type { CombatAbility, Combatant } from '../../types';
 import { getClassMatchup, getCounterClass, STATUS_META } from '../../game/gameData';
-import { getUnitBeamUrl, getUnitFlipbook, resolveAbilityVfx } from '../adapter/assetAdapter';
+import { getUnitAbilityPoseUrl, getUnitBeamUrl, getUnitFlipbook, resolveAbilityVfx } from '../adapter/assetAdapter';
 import { frameToMs, getAbilityTimeline } from '../core/animationTimeline';
 import { applyStatusToUnit, evaluateModifiers } from '../core/decorators';
 import type { ActionResolution, CombatEvent, TelemetryDelta } from '../core/types';
@@ -47,6 +47,8 @@ export function resolveAbilityAction(
   const vfxSpec = resolveAbilityVfx(attacker, ability);
   const flipbook = getUnitFlipbook(attacker, ability);
   const beamSpriteUrl = getUnitBeamUrl(attacker, ability);
+  const primaryPoseUrl = getUnitAbilityPoseUrl(attacker, ability, 0);
+  const whipPoseUrl = getUnitAbilityPoseUrl(attacker, ability, 1);
 
   const firstOf = (type: string) => timeline.markers.find((m) => m.type === type);
   const sfxMs = frameToMs(firstOf('sfx')?.frame ?? 2, timeline.fps);
@@ -106,7 +108,7 @@ export function resolveAbilityAction(
   const counterQueue: Array<{ defenderId: string }> = [];
 
   if (ability.damageType === 'Support') {
-    events.push({ type: 'motion', actorUid: attacker.uid, kind: 'cast', durationMs: returnMs });
+    events.push({ type: 'motion', actorUid: attacker.uid, kind: 'cast', durationMs: returnMs, poseUrl: primaryPoseUrl });
     events.push({ type: 'sound', kind: 'buff', delayMs: sfxMs });
     if (ability.healRatio || ability.staminaRestoreRatio) {
       events.push({ type: 'sound', kind: 'heal', delayMs: sfxMs + 60 });
@@ -172,8 +174,21 @@ export function resolveAbilityAction(
       actorUid: attacker.uid,
       targetUid: primaryTarget?.uid,
       kind: timeline.motionKind,
-      durationMs: Math.max(360, returnMs),
+      durationMs: Math.max(460, returnMs),
+      poseUrl: primaryPoseUrl,
     });
+    // Multi-pose whip animation (e.g. Ghost Rider Damnation Chains windup -> whip!)
+    if (whipPoseUrl && whipPoseUrl !== primaryPoseUrl) {
+      events.push({
+        type: 'motion',
+        actorUid: attacker.uid,
+        targetUid: primaryTarget?.uid,
+        kind: timeline.motionKind,
+        durationMs: Math.max(260, returnMs - vfxSpawnMs),
+        delayMs: Math.max(80, vfxSpawnMs - 20),
+        poseUrl: whipPoseUrl,
+      });
+    }
 
     const soundKind =
       ability.damageType === 'Energy' || ability.damageType === 'Magic' || ability.damageType === 'Psychic'

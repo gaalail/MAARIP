@@ -16,5 +16,10 @@
       "prefix": "/sprites/enemies/boss-mephisto/vfx_soulfire_",
       "frames": 8
     }
+  },
+  "poses": {
+    "idle": "/sprites/enemies/boss-mephisto/idle.png",
+    "cast": "/sprites/enemies/boss-mephisto/pose_cast.png",
+    "contract": "/sprites/enemies/boss-mephisto/pose_contract.png"
   }
 }

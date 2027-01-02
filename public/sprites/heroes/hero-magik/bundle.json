@@ -11,5 +11,10 @@
       "prefix": "/sprites/heroes/hero-magik/vfx_wave_",
       "frames": 3
     }
+  },
+  "poses": {
+    "idle": "/sprites/heroes/hero-magik/idle.png",
+    "slash": "/sprites/heroes/hero-magik/pose_slash.png",
+    "cast": "/sprites/heroes/hero-magik/pose_cast.png"
   }
 }

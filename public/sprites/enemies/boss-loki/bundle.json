@@ -11,5 +11,10 @@
       "prefix": "/sprites/enemies/boss-loki/vfx_magic_",
       "frames": 8
     }
+  },
+  "poses": {
+    "idle": "/sprites/enemies/boss-loki/idle.png",
+    "spear": "/sprites/enemies/boss-loki/pose_spear.png",
+    "magic": "/sprites/enemies/boss-loki/pose_magic.png"
   }
 }
