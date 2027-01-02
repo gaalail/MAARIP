@@ -58,6 +58,7 @@ import {
   getUnitSpriteUrl,
   inferStageAtmosphere,
 } from '../combat/adapter/assetAdapter';
+import { getNormalizedPoseHeightPx, resolvePivotOnStage } from '../combat/adapter/spriteMetadata';
 import { chooseTacticalAction } from '../combat/core/ai';
 import { evaluateModifiers } from '../combat/core/decorators';
 import type { CombatEvent, StageSlot } from '../combat/core/types';
@@ -270,14 +271,15 @@ const StageSprite: React.FC<{
   }
 
   const flipEnemy = unit.side === 'enemy';
-  const heightClass = 'h-[125px] sm:h-[168px] lg:h-[198px]';
+  const normalizedH = getNormalizedPoseHeightPx(unit, pose);
   return (
     <img
       src={src}
       alt={unit.name}
       onError={() => setFailed(true)}
       draggable={false}
-      className={`${heightClass} w-auto max-w-[230px] object-contain object-bottom select-none drop-shadow-[0_10px_14px_rgba(0,0,0,0.8)] transition-transform duration-150 ${
+      style={{ height: `${normalizedH}px` }}
+      className={`w-auto max-w-[300px] object-contain object-bottom select-none drop-shadow-[0_10px_14px_rgba(0,0,0,0.8)] transition-transform duration-150 ${
         flipEnemy ? '-scale-x-100' : ''
       } ${pose === 'idle' && isAlive ? 'anim-idle-breathe' : ''} ${isHitFlash ? 'anim-hit-flash' : ''}`}
     />
@@ -659,12 +661,13 @@ export const BattleStage: React.FC<BattleStageProps> = ({
     [schedule],
   );
 
-  /** Async event-driven presentation runner inspired by ez-chess & godot-open-rpg */
+  /** Async event-driven presentation runner synchronized to AnimationTimeline frame markers */
   const playCombatEvents = useCallback(
-    (events: CombatEvent[]) => {
+    (events: CombatEvent[], snapshotUnits: Combatant[]) => {
       const arenaRect = arenaRef.current?.getBoundingClientRect();
       const arenaW = arenaRect?.width || 900;
       const arenaH = arenaRect?.height || 460;
+      const byUid = new Map(snapshotUnits.map((u) => [u.uid, u]));
 
       for (const ev of events) {
         switch (ev.type) {
@@ -681,6 +684,16 @@ export const BattleStage: React.FC<BattleStageProps> = ({
             };
             if (ev.delayMs) schedule(run, ev.delayMs);
             else run();
+            break;
+          }
+          case 'damage_commit': {
+            schedule(() => {
+              setUnits((prev) =>
+                prev.map((u) =>
+                  u.uid === ev.targetUid ? { ...u, hp: ev.hpAfter, shield: ev.shieldAfter } : u,
+                ),
+              );
+            }, ev.delayMs);
             break;
           }
           case 'popup': {
@@ -705,7 +718,7 @@ export const BattleStage: React.FC<BattleStageProps> = ({
               const targetSlot = slotMap.get(ev.targetUid);
               if (targetSlot) {
                 const isAlly = actorSlot.xPct < 50;
-                const stopPct = isAlly ? targetSlot.xPct - 11 : targetSlot.xPct + 11;
+                const stopPct = isAlly ? targetSlot.xPct - 12 : targetSlot.xPct + 12;
                 const dxPx = ((stopPct - actorSlot.xPct) / 100) * arenaW;
                 const dyPx = ((targetSlot.yPct - actorSlot.yPct) / 100) * arenaH;
                 setMotionMap((prev) => ({
@@ -724,7 +737,7 @@ export const BattleStage: React.FC<BattleStageProps> = ({
               const dir = actorSlot.xPct < 50 ? 1 : -1;
               setMotionMap((prev) => ({
                 ...prev,
-                [ev.actorUid]: { dxPx: dir * 32, dyPx: 0, pose: 'attack' },
+                [ev.actorUid]: { dxPx: dir * 30, dyPx: 0, pose: 'attack' },
               }));
               schedule(() => {
                 setMotionMap((prev) => {
@@ -750,7 +763,7 @@ export const BattleStage: React.FC<BattleStageProps> = ({
               schedule(() => {
                 setMotionMap((prev) => ({
                   ...prev,
-                  [ev.actorUid]: { dxPx: dir * 18, dyPx: 0, pose: 'hit', hitFlash: true },
+                  [ev.actorUid]: { dxPx: dir * 16, dyPx: 0, pose: 'hit', hitFlash: true },
                 }));
                 schedule(() => {
                   setMotionMap((prev) => {
@@ -759,38 +772,58 @@ export const BattleStage: React.FC<BattleStageProps> = ({
                     return copy;
                   });
                 }, ev.durationMs);
-              }, 130);
+              }, ev.delayMs ?? 120);
             }
             break;
           }
           case 'vfx': {
             const fromSlot = slotMap.get(ev.fromUid);
             const toSlot = slotMap.get(ev.toUid);
-            if (!fromSlot || !toSlot) break;
+            const fromUnit = byUid.get(ev.fromUid);
+            const toUnit = byUid.get(ev.toUid);
+            if (!fromSlot || !toSlot || !fromUnit || !toUnit) break;
+
+            const origin = resolvePivotOnStage(
+              fromUnit,
+              fromSlot,
+              ev.emitterPivot ?? 'hand',
+              arenaW,
+              arenaH,
+            );
+            const dest = resolvePivotOnStage(toUnit, toSlot, 'hitCenter', arenaW, arenaH);
+            const dur = ev.durationMs ?? 520;
+
             const spawn = () => {
               const id = `vfx-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
               const cue: ActiveVfxCue = {
                 id,
                 kind: ev.kind,
-                fromX: fromSlot.xPct / 100,
-                fromY: (fromSlot.yPct - 18) / 100,
-                toX: toSlot.xPct / 100,
-                toY: (toSlot.yPct - 18) / 100,
+                fromX: origin.x,
+                fromY: origin.y,
+                toX: dest.x,
+                toY: dest.y,
                 colorHex: ev.colorHex,
                 startedAt: performance.now(),
-                durationMs: 560,
+                durationMs: dur,
                 beamSpriteUrl: ev.beamSpriteUrl,
               };
               setVfxCues((prev) => [...prev, cue]);
               schedule(() => {
                 setVfxCues((prev) => prev.filter((c) => c.id !== id));
-              }, 620);
-              if (ev.flipbookPrefix && ev.flipbookFrames) {
-                playFlipbook(ev.toUid, ev.flipbookPrefix, ev.flipbookFrames);
-              }
+              }, dur + 60);
             };
             if (ev.delayMs) schedule(spawn, ev.delayMs);
             else spawn();
+
+            // Trigger sprite-sheet flipbook impact STRICTLY on the impact marker frame!
+            if (ev.flipbookPrefix && ev.flipbookFrames) {
+              const fbDelay = ev.flipbookDelayMs ?? ev.delayMs ?? 0;
+              if (fbDelay > 0) {
+                schedule(() => playFlipbook(ev.toUid, ev.flipbookPrefix!, ev.flipbookFrames!), fbDelay);
+              } else {
+                playFlipbook(ev.toUid, ev.flipbookPrefix, ev.flipbookFrames);
+              }
+            }
             break;
           }
           default:
@@ -1061,27 +1094,28 @@ export const BattleStage: React.FC<BattleStageProps> = ({
       telemetryRef.current.damageTaken += td.damageTaken;
       telemetryRef.current.koCount += td.koCount;
 
-      // Play ordered async motion, VFX canvas, flipbook, popup, shake & audio events
-      playCombatEvents(resolution.events);
+      // Play ordered async motion, pivot-anchored VFX, flipbook, HP commit, shake & audio events
+      playCombatEvents(resolution.events, units);
 
-      const { nextUnits, isQuickKeepTurn, grantExtraTurn } = resolution;
-      setUnits(nextUnits);
+      const { nextUnits, isQuickKeepTurn, grantExtraTurn, totalDurationMs } = resolution;
 
       const aIdx = nextUnits.findIndex((u) => u.uid === attackerUid);
       if (isQuickKeepTurn && aIdx >= 0 && nextUnits[aIdx].hp > 0) {
         schedule(() => {
+          setUnits(nextUnits);
           const nextUsable = nextUnits[aIdx].abilities.find(
             (a) => !a.isQuickAction && (nextUnits[aIdx].cooldowns[a.id] ?? 0) === 0 && nextUnits[aIdx].stamina >= a.staminaCost,
           );
           setSelectedAbilityId(nextUsable?.id ?? null);
           setPhase('active');
-        }, 560);
+        }, Math.max(520, totalDurationMs - 80));
         return;
       }
 
       schedule(() => {
+        setUnits(nextUnits);
         advanceTurn(nextUnits, turnQueue, round, grantExtraTurn ? attackerUid : undefined);
-      }, 690);
+      }, totalDurationMs);
     },
     [advanceTurn, phase, playCombatEvents, round, schedule, turnQueue, units],
   );
@@ -1098,10 +1132,10 @@ export const BattleStage: React.FC<BattleStageProps> = ({
     );
     setUnits(nextUnits);
     playCombatEvents([
-      { type: 'vfx', kind: 'heal_ring', fromUid: activeUnit.uid, toUid: activeUnit.uid, colorHex: '#38bdf8' },
+      { type: 'vfx', kind: 'heal_ring', fromUid: activeUnit.uid, toUid: activeUnit.uid, colorHex: '#38bdf8', emitterPivot: 'chest' },
       { type: 'popup', targetUid: activeUnit.uid, text: `+${restore} STA`, tone: 'buff' },
       { type: 'log', message: `${activeUnit.name} recharged stamina.` },
-    ]);
+    ], nextUnits);
     schedule(() => advanceTurn(nextUnits, turnQueue, round), 480);
   }, [activeUnit, advanceTurn, phase, playCombatEvents, round, schedule, turnQueue, units]);
 

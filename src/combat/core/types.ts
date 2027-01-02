@@ -61,6 +61,7 @@ export type CombatEvent =
       targetUid?: string;
       kind: 'melee_dash' | 'ranged_step' | 'cast' | 'recoil';
       durationMs: number;
+      delayMs?: number;
     }
   | {
       type: 'vfx';
@@ -69,9 +70,19 @@ export type CombatEvent =
       toUid: string;
       colorHex: string;
       delayMs?: number;
+      durationMs?: number;
+      emitterPivot?: 'hand' | 'chest' | 'shoulder' | 'hitCenter';
       flipbookPrefix?: string;
       flipbookFrames?: number;
+      flipbookDelayMs?: number;
       beamSpriteUrl?: string;
+    }
+  | {
+      type: 'damage_commit';
+      targetUid: string;
+      hpAfter: number;
+      shieldAfter: number;
+      delayMs: number;
     }
   | {
       type: 'popup';
@@ -114,6 +125,7 @@ export interface ActionResolution {
   telemetryDelta: TelemetryDelta;
   isQuickKeepTurn: boolean;
   grantExtraTurn: boolean;
+  totalDurationMs: number;
 }
 
 export interface StatusApplication {
