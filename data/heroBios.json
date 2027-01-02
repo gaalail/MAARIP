@@ -1,0 +1,280 @@
+{
+  "Iron Man": {
+    "realName": "Missile Barrage",
+    "heroClass": "Blaster",
+    "bio": "Visionary, playboy, billionaire, Tony Stark is one of the founding Avengers and - thanks to the constantly evolving Iron Man armor - one of the more formidable combat assets in S.H.I.E.L.D.'s arsenal. His cynical demeanor disguises a deep belief in himself and the power of the human mind to invent its way out of problems.",
+    "teams": [
+      "All-New, All-Different Avengers",
+      "Avengers",
+      "Guardians of the Galaxy",
+      "Hellfire Club",
+      "Metal Characters",
+      "S.H.I.E.L.D."
+    ],
+    "cpCost": "*Recruited for free during the [[Prologue",
+    "eIsos": [
+      "Photoconductive",
+      "Overloading"
+    ],
+    "aIsos": [
+      "Scorching Augmented Iso-8"
+    ],
+    "statRatings": {
+      "health": 2,
+      "stamina": 2,
+      "attack": 4,
+      "defense": 4,
+      "accuracy": 3,
+      "evasion": 2
+    }
+  },
+  "Mockingbird": {
+    "realName": "Pole Vault",
+    "heroClass": "Generalist",
+    "bio": "Barbara Morse was researching a way to recreate the Super Soldier Serum when she was recruited by S.H.I.E.L.D.. There, she trained to match her athleticism to her intelligence, Despite a lack of powers, her natural combat prowess has earned her a place on the Avenger's team.",
+    "teams": [
+      "Avengers",
+      "Marvel XP Rewards",
+      "Metal Characters",
+      "S.H.I.E.L.D.",
+      "Secret Avengers",
+      "Special Operations Heroes"
+    ],
+    "cpCost": "*[[Special Operations - Don't Say A Word...",
+    "eIsos": [
+      "Chameleonic",
+      "Flooded",
+      "Predictive"
+    ],
+    "aIsos": [],
+    "statRatings": {
+      "health": 3,
+      "stamina": 4,
+      "attack": 1,
+      "defense": 2,
+      "accuracy": 4,
+      "evasion": 5
+    }
+  },
+  "Captain America": {
+    "realName": "Leading Strike",
+    "heroClass": "Tactician",
+    "bio": "Product of a World War II super soldier experiment, Steve Rogers was recovered from a block of ice years after a mission over Europe went disastrously wrong. Thrown into a future that he's still not used to, he brings an old-fashioned resolve to the Avengers' mission.",
+    "teams": [
+      "Avengers",
+      "Invaders",
+      "Metal Characters",
+      "S.H.I.E.L.D.",
+      "Secret Avengers",
+      "The Illuminati"
+    ],
+    "cpCost": "*{{commpoint",
+    "eIsos": [
+      "Fervent",
+      "Leading"
+    ],
+    "aIsos": [
+      "Concussing Augmented Iso-8"
+    ],
+    "statRatings": {
+      "health": 3,
+      "stamina": 3,
+      "attack": 3,
+      "defense": 3,
+      "accuracy": 3,
+      "evasion": 3
+    }
+  },
+  "Spider-Man": {
+    "realName": "Spider-Sense",
+    "heroClass": "Infiltrator",
+    "bio": "Raised by his Uncle Ben and Aunt May after his parents died, young Peter Parker was a shy but funny boy unexpectedly transformed by the bite of a radioactive spider. He learned a hard lesson when his indifference caused Uncle Ben's death, and since then has been a dedicated fighter for what's right. And what's funny.",
+    "teams": [
+      "Avengers",
+      "Future Foundation",
+      "Heroes for Hire",
+      "Mighty Avengers",
+      "S.H.I.E.L.D.",
+      "Spider-Army"
+    ],
+    "cpCost": "*{{commpoint",
+    "eIsos": [
+      "Inventive",
+      "Tangled"
+    ],
+    "aIsos": [
+      "Arachnid Augmented Iso-8"
+    ],
+    "statRatings": {
+      "health": 2,
+      "stamina": 4,
+      "attack": 2,
+      "defense": 3,
+      "accuracy": 3,
+      "evasion": 5
+    }
+  },
+  "Daredevil": {
+    "realName": "Radar Sense",
+    "heroClass": "Scrapper",
+    "bio": "Blinded by radioactive material when he was young, Matt Murdock nevertheless went on to become a skillful lawyer. As Daredevil, he puts his superhumanly enhanced senses and incredible martial-arts skills to service protecting the people of Hell's Kitchen and New York City.",
+    "teams": [
+      "Defenders",
+      "S.H.I.E.L.D."
+    ],
+    "cpCost": "*{{Commpoint",
+    "eIsos": [
+      "Assailing",
+      "Cogitative",
+      "Typhlotic"
+    ],
+    "aIsos": [
+      "Ragged Augmented Iso-8",
+      "Reckless Augmented Iso-8"
+    ],
+    "statRatings": {
+      "health": 3,
+      "stamina": 4,
+      "attack": 2,
+      "defense": 3,
+      "accuracy": 3,
+      "evasion": 4
+    }
+  },
+  "Beast": {
+    "realName": "War and Peace",
+    "heroClass": "Generalist",
+    "bio": "The name \"Beast\" may describe Dr. Hank McCoy's bestial exterior, but a man of rare wit lies behind the fur. For the times when his genius intellect isn't enough, Beast relies on his enhanced senses, superb agility, and unflagging courage.",
+    "teams": [
+      "Avengers",
+      "Brotherhood of Mutants",
+      "Defenders",
+      "Horsemen of Apocalypse",
+      "Mutants",
+      "Secret Avengers"
+    ],
+    "cpCost": "*{{commpoint",
+    "eIsos": [
+      "Pacifying"
+    ],
+    "aIsos": [],
+    "statRatings": {
+      "health": 2,
+      "stamina": 4,
+      "attack": 3,
+      "defense": 4,
+      "accuracy": 2,
+      "evasion": 4
+    }
+  },
+  "Magik": {
+    "realName": "Unleash Hell",
+    "heroClass": "Scrapper",
+    "bio": "Abducted into the demonic realm of the Limbo as a child, Illyana Rasputin eventually came to rule it through her mutant powers of teleportation and her gift for sorcery. Though she has friends in the X-Men, especially her brother Colossus, she will always carry a piece of hell with her.",
+    "teams": [
+      "Limited Edition",
+      "Magic (Characters)",
+      "Mutants",
+      "New Mutants",
+      "Phoenix Five",
+      "Special Operations Heroes"
+    ],
+    "cpCost": "*[[Special Operations - Avengers Vs X-Men",
+    "eIsos": [
+      "Bloodshot"
+    ],
+    "aIsos": [
+      "Charged Augmented Iso-8"
+    ],
+    "statRatings": {
+      "health": 2,
+      "stamina": 3,
+      "attack": 4,
+      "defense": 4,
+      "accuracy": 3,
+      "evasion": 2
+    }
+  },
+  "Deadpool": {
+    "realName": "Bang Bang Bang!",
+    "heroClass": "Scrapper",
+    "bio": "Is this an interrogation? I bet you want me to tell you that I am a wise-cracking mercenary with a regenerative healing factor - basically a better version of Wolverine. Or you want me to say I have a keen sense of fashion and a gorgeous face. Well I'm not going to! This 'Merc With a Mouth' is keeping his mouth shut this time!",
+    "teams": [
+      "Frightful Four",
+      "Metal Characters",
+      "Six-pack",
+      "Thunderbolts",
+      "Weapon X",
+      "X-Force"
+    ],
+    "cpCost": "*[[File:Adamantium League.png",
+    "eIsos": [
+      "Savory",
+      "Spicy"
+    ],
+    "aIsos": [
+      "Ridiculous Augmented Iso-8"
+    ],
+    "statRatings": {
+      "health": 4,
+      "stamina": 2,
+      "attack": 5,
+      "defense": 3,
+      "accuracy": 3,
+      "evasion": 2
+    }
+  },
+  "Rogue": {
+    "realName": "Absorb Power",
+    "heroClass": "Generalist",
+    "bio": "Nearly killing the first boy she kissed, Anna-Marie has always struggled to control her mutant gift. With the ability to absorb powers and memories at a cost, she ran away from home to avoid hurting others. She was taken in by Mystique who became a mother figure for the conflicted girl and recruited her to the Brotherhood of Evil Mutants. After permanently absorbing the powers of Ms. Marvel, she realized that she had inherited the hero's personality as it struggled for control of her mind. Unable to control her thoughts, and fearing for her own sanity, she turned to Professor X for his telepathic help, eventually joining the X-Men and redeeming herself.",
+    "teams": [
+      "Avengers",
+      "Brotherhood of Mutants",
+      "Horsemen of Apocalypse",
+      "Mutants",
+      "Stunners",
+      "X-Men"
+    ],
+    "cpCost": "*{{commpoint",
+    "eIsos": [
+      "Caressing"
+    ],
+    "aIsos": [],
+    "statRatings": {
+      "health": 2,
+      "stamina": 3,
+      "attack": 4,
+      "defense": 4,
+      "accuracy": 3,
+      "evasion": 2
+    }
+  },
+  "Mr. Fantastic": {
+    "realName": "Multistrike",
+    "heroClass": "Tactician",
+    "bio": "Reed Richards had the brains, the money, and the drive to build a spaceship in his spare time. He could never have predicted that a burst of cosmic rays would hit and grant him the power to stretch his body into any shape. Still a brilliant scientist, Reed is also the leader of the Fantastic Four.",
+    "teams": [
+      "Avengers",
+      "Fantastic Four",
+      "Future Foundation",
+      "The Illuminati"
+    ],
+    "cpCost": "*{{commpoint",
+    "eIsos": [
+      "Overclocked",
+      "Canny"
+    ],
+    "aIsos": [
+      "Strong-arming Augmented Iso-8"
+    ],
+    "statRatings": {
+      "health": 1,
+      "stamina": 5,
+      "attack": 1,
+      "defense": 5,
+      "accuracy": 5,
+      "evasion": 3
+    }
+  }
+}

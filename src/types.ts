@@ -49,6 +49,11 @@ export interface WikiHeroMoveset {
   name: string;
   heroClass: string;
   bio: string;
+  realName?: string;
+  teams?: string[];
+  statRatings?: Record<'health' | 'stamina' | 'attack' | 'defense' | 'accuracy' | 'evasion', number | null>;
+  eIsos?: string[];
+  aIsos?: string[];
   passives: string[];
   abilities: Array<{
     slot: number;
@@ -113,6 +118,8 @@ export interface AssetItem {
   duplicateOf: string | null;
   /** True if this item has been visually or wiki-identified */
   isIdentified: boolean;
+  /** Clean human-readable filename for easy sorting/export (e.g. "Iron Man - Missile Barrage.png") */
+  suggestedFilename?: string;
   /** Structured MAA Wiki moveset, passive, and effect metadata when matched */
   wikiMeta?: WikiAbilityMeta;
 }
@@ -307,6 +314,7 @@ export interface IsoShard {
   bonus: number;
   costSilver: number;
   colorHex: string;
+  iconUrl?: string;
 }
 
 export interface CombatAbility {

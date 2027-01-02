@@ -145,6 +145,14 @@ export const ArchiveInfo: React.FC<ArchiveInfoProps> = ({ meta, onRefresh }) => 
             <Download className="w-4 h-4" />
             catalog.json
           </a>
+          <a
+            href="/api/export/rename-map.json"
+            download="maa-redux-rename-map.json"
+            className="flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-400/45 text-emerald-200 font-semibold text-xs transition"
+          >
+            <Download className="w-4 h-4" />
+            rename-map.json
+          </a>
           <button
             onClick={handleRefresh}
             disabled={refreshing}

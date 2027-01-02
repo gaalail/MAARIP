@@ -62,6 +62,7 @@ interface AssetItem {
   contentHash: string;
   duplicateOf: string | null;
   isIdentified: boolean;
+  suggestedFilename?: string;
   wikiMeta?: {
     owner: string;
     heroClass: string;
@@ -172,6 +173,7 @@ function readJsonSafe<T>(filename: string, fallback: T): T {
 
 const VERIFIED_CATALOG = readJsonSafe<Record<string, VerifiedCatalogEntry>>('verifiedCatalog.json', {});
 const HERO_MOVESETS = readJsonSafe<Record<string, RawHeroMoveset>>('heroMovesets.json', {});
+const HERO_BIOS = readJsonSafe<Record<string, unknown>>('heroBios.json', {});
 const STATUS_EFFECTS = readJsonSafe<Record<string, RawStatusEffect>>('statusEffects.json', {});
 const SPRITE_REGISTRY = readJsonSafe<SpriteRegistryData>('spriteRegistry.json', {
   gameId: 2362,
@@ -1220,6 +1222,85 @@ const ASSET_OVERRIDES: Record<string, AssetOverride> = {
     group: 'NYC / Urban',
     notes: 'Nighttime brick alley with steel service door and dumpster.',
   },
+  // === Visually Verified Arena Backgrounds (sheet_unid_bgs.png) ===
+  '6i0011.jpg': { displayName: 'Skyscraper Rooftop Helipad', group: 'NYC / Urban', notes: 'Daylight steel-panel skyscraper rooftop overlooking the skyline.' },
+  '750011.jpg': { displayName: 'City Street (Night)', group: 'NYC / Urban', notes: 'Empty asphalt intersection flanked by brick storefronts at night.' },
+  'a10011.jpg': { displayName: 'Industrial Warehouse Interior', group: 'Harbor / Docks', notes: 'Sunlit warehouse bay lined with wooden crates and shelving.' },
+  'bb0011.jpg': { displayName: 'Wooden Pier (Night)', group: 'Harbor / Docks', notes: 'Long wooden waterfront pier illuminated by green-blue dock lights.' },
+  'g80011.jpg': { displayName: 'Dojo / Mansion Lobby', group: 'NYC / Urban', notes: 'Warm wood-paneled foyer with bonsai centerpiece and dual staircases.' },
+  'gl0011.jpg': { displayName: 'Concrete Compound Courtyard', group: 'Military / Base', notes: 'Fenced industrial compound corner with painted green security lane.' },
+  'hi0011.jpg': { displayName: 'Subterranean Hatch Vault', group: 'A.I.M. / Tech', notes: 'Circular vault bulkhead door surrounded by utility piping and crates.' },
+  '1yk0011.jpg': { displayName: 'Bank / Facility Hallway', group: 'NYC / Urban', notes: 'Tiled interior corridor lit under warm greenish lobby lighting.' },
+  '2q50011.jpg': { displayName: 'Nighttime Storefront Corner', group: 'NYC / Urban', notes: 'Quiet urban corner with red awnings and wet asphalt.' },
+  '2v50011.jpg': { displayName: 'Cobblestone Alley (Night)', group: 'NYC / Urban', notes: 'Narrow spotlighted cobblestone passage between city walls.' },
+  '2zw0011.jpg': { displayName: 'S.H.I.E.L.D. Helipad (Eagle)', group: 'S.H.I.E.L.D.', notes: 'Illuminated amber-ring landing pad emblazoned with the S.H.I.E.L.D. eagle.' },
+  '3fh0011.jpg': { displayName: 'Office / Apartment Foyer', group: 'NYC / Urban', notes: 'Warm tiled lobby leading to a closed office door.' },
+  '3hd0011.jpg': { displayName: 'Lab Conduit Corridor (Caution)', group: 'A.I.M. / Tech', notes: 'High-voltage lab floor crossed by heavy cables and yellow CAUTION stripe.' },
+  '3k10011.jpg': { displayName: 'Autumn Park Trail (Night)', group: 'NYC / Urban', notes: 'Leaf-strewn woodland path illuminated at night.' },
+  '3ka0011.jpg': { displayName: 'Damaged Office Interior', group: 'NYC / Urban', notes: 'Ransacked tiled office with overturned desk and debris.' },
+  '3mu0011.jpg': { displayName: 'Avengers Tower Rooftop Deck', group: 'Avengers', notes: 'Iconic skyline deck marked with the Avengers "A" emblem.' },
+  '3mv0011.jpg': { displayName: 'Misty Forest Clearing', group: 'Savage Land / Wilds', notes: 'Fog-draped clearing bordered by dark forest trunks.' },
+  '3on0011.jpg': { displayName: 'S.H.I.E.L.D. Command Center', group: 'S.H.I.E.L.D.', notes: 'Steel-blue mission control deck with triple console stations.' },
+  '54b0008.jpg': { displayName: 'Golden Gate Canyon (Sunset)', group: 'San Francisco', notes: 'Warm sunset overlook above a sandy bayfront cliff.' },
+  '54c0008.jpg': { displayName: 'Hydra Red Carpet Hall', group: 'Hydra', notes: 'Ornate hall carpeted with crimson Hydra emblem runners.' },
+  '54d0008.jpg': { displayName: 'S.H.I.E.L.D. Briefing Deck', group: 'S.H.I.E.L.D.', notes: 'Armored round metallic platform bearing the S.H.I.E.L.D. crest.' },
+  '5ek0008.jpg': { displayName: 'Industrial Roof (Sunset)', group: 'NYC / Urban', notes: 'Brick rooftop with watchtower silhouetted against a red sunset.' },
+  '5pq0008.jpg': { displayName: 'Muspelheim / Lava Fissure', group: 'Hell / Mystic', notes: 'Dark volcanic stone cracked with glowing cyan/magma fissures.' },
+  '5pr0008.jpg': { displayName: 'Crimson Blast Alley', group: 'Hell / Mystic', notes: 'Fractured street backing onto a glowing red breach wall.' },
+  '6v30006.jpg': { displayName: 'The Raft — Cell Block', group: 'The Raft', notes: 'High-security prison floor marked with yellow hazard stripes.' },
+  '7bm0006.jpg': { displayName: 'Quantum Subterranean Tunnel', group: 'A.I.M. / Tech', notes: 'Reinforced tunnel framed with glowing cyan energy fog.' },
+  '7bn0006.jpg': { displayName: 'Mist-Shrouded Bunker Gate', group: 'Hydra', notes: 'Concrete hangar hatch shrouded in eerie cyan mist.' },
+  '7t10006.jpg': { displayName: 'London Street (Red Booth)', group: 'Europe / London', notes: 'Rain-slicked London roadway with a classic red telephone box.' },
+  '7t20006.jpg': { displayName: 'Asgard / Valhalla Hall (Crimson)', group: 'Asgard', notes: 'Grand golden hall bathed in crimson battle lighting.' },
+  '7t30006.jpg': { displayName: 'Asgard / Valhalla Hall (Gold)', group: 'Asgard', notes: 'Grand golden hall with war banners and statues.' },
+  '7t40006.jpg': { displayName: 'London Underground Platform', group: 'Europe / London', notes: 'Underground metro station platform with subway roundel.' },
+  '8si0006.jpg': { displayName: 'Svartalfheim Eclipse Valley', group: 'Dark World', notes: 'Stark rocky canyon beneath a dark solar eclipse.' },
+  '9d90006.jpg': { displayName: 'Murderworld Casino Arena', group: 'Murderworld', notes: 'Arcade-themed floor painted like a glowing giant playing-card table.' },
+  '9m50006.jpg': { displayName: 'Red Planet Wasteland', group: 'Cosmic', notes: 'Martian desert horizon framed by twin moons and red sky.' },
+  'bei0002.jpg': { displayName: 'Savage Land Swamp', group: 'Savage Land / Wilds', notes: 'Dappled jungle clearing ringed by thatch huts and marsh.' },
+  'bej0002.jpg': { displayName: 'Jungle Temple Ruins', group: 'Savage Land / Wilds', notes: 'Ancient sunlit stone courtyard overgrown with jungle vines.' },
+  'bek0002.jpg': { displayName: 'Rocky Ravine Floor', group: 'Savage Land / Wilds', notes: 'Shaded earth arena bordered by boulder walls.' },
+  'ehl0001.jpg': { displayName: 'Back Alley (Blue Night)', group: 'NYC / Urban', notes: 'Spotlighted alley lit with cool indigo streetlamps.' },
+  'ehm0001.jpg': { displayName: 'Back Alley (Red Alert)', group: 'NYC / Urban', notes: 'Spotlighted alley bathed in crimson alarm light.' },
+  'ehn0001.jpg': { displayName: 'Snowy Alley (Winter)', group: 'NYC / Urban', notes: 'Snow-covered backstreet lit by icy blue ambient light.' },
+  'eho0001.jpg': { displayName: 'Neon Chinatown Street', group: 'NYC / Urban', notes: 'Brick alley illuminated by vibrant neon signs.' },
+  'ehp0001.jpg': { displayName: 'Harbor Docks (Red Dusk)', group: 'Harbor / Docks', notes: 'Wooden pier platform glowing under crimson dusk skies.' },
+  // === Visually Verified Remaining Launch/Late Ability_Icons ===
+  '1o30012.png': { displayName: 'Human Torch — Fireball (Early)', group: 'Human Torch', notes: 'Early borderless 50×50 fireball hand icon (sheet_early_unid).' },
+  '1r90012.png': { displayName: 'Evade / Speed Afterimage (Early)', group: 'Launch Icons', notes: 'Early borderless 50×50 red speed-dash silhouette.' },
+  '2b80011.png': { displayName: 'Captain America — Shield Strike (100×100)', group: 'Captain America', notes: 'Large 100×100 launch artwork of Cap raising his shield.' },
+  '2g50011.png': { displayName: 'Flaming Fist (Early)', group: 'Launch Icons', notes: 'Borderless 50×50 burning gauntlet icon.' },
+  '2vm0012.png': { displayName: 'Human Torch — Flame On! (Early)', group: 'Human Torch', notes: 'Early borderless 50×50 burning Fantastic Four torso.' },
+  '2x90011.png': { displayName: 'Iceman — Ice Shards (100×100)', group: 'Iceman', notes: 'Large 100×100 launch artwork of triple crystalline ice shards.' },
+  '3ca0011.png': { displayName: 'Flaming Fist (Framed)', group: 'Launch Icons', notes: 'Framed 50×50 burning gauntlet icon.' },
+  '3et0011.png': { displayName: 'Power Punch (100×100)', group: 'Launch Icons', notes: 'Large 100×100 launch artwork of clenched fist against crimson glow.' },
+  '3lu0011.png': { displayName: 'Iron Man — Repulsor Palm (100×100)', group: 'Iron Man', notes: 'Large 100×100 launch artwork of glowing repulsor gauntlet palm.' },
+  '7j50007.png': { displayName: 'Airstrike / Fighter Jet Barrage', group: 'S.H.I.E.L.D.', notes: 'Jet firing downward missile barrage (sheet_early_unid).' },
+  '7p20007.png': { displayName: 'Phoenix / Butterfly Psi-Burst', group: 'X-Men', notes: 'Glowing golden butterfly energy icon.' },
+  '8gt0007.png': { displayName: 'S.H.I.E.L.D. Agent ID Card', group: 'S.H.I.E.L.D.', notes: 'Barcode-stamped Agent S.H.I.E.L.D. clearance badge.' },
+  'aah0007.png': { displayName: 'Taskmaster — Sword & Bow Slash', group: 'Taskmaster', notes: 'Crossed sword strike matching Taskmaster weapon wave.' },
+  '8f40006.png': { displayName: 'Radiant Light Blast (Twin Palms)', group: 'Launch Icons', notes: 'Twin palms charging golden light.' },
+  '8fb0006.png': { displayName: 'Solar Burst (Double Flash)', group: 'Launch Icons', notes: 'Bright twin golden burst emission.' },
+  '8ff0006.png': { displayName: 'Blue Defense Shield Emblem', group: 'UI / Status Icons', notes: 'Generic blue shield buff icon.' },
+  '8xh0006.png': { displayName: 'Taskmaster — Defensive Stance', group: 'Taskmaster', notes: 'Taskmaster skull portrait with blue shield emblem.' },
+  '8z40006.png': { displayName: 'Taskmaster — Shield Throw (Purple)', group: 'Taskmaster', notes: 'Purple-aura shield throw variant.' },
+  '9hn0006.png': { displayName: 'Taskmaster — Agility Stance', group: 'Taskmaster', notes: 'Taskmaster portrait with purple boot/evasion glyph.' },
+  'aa30006.png': { displayName: 'Taskmaster — Counter Spiral', group: 'Taskmaster', notes: 'Taskmaster portrait with green spiral/dizzy glyph.' },
+  'amm0004.png': { displayName: 'Green Energy Glaive', group: 'Cosmic', notes: 'Diagonal emerald energy spear / staff.' },
+  'f810001.png': { displayName: 'Sentinel — Frost Beam (Blue)', group: 'Sentinel', notes: 'Sentinel forearm firing white-blue beam.' },
+  'f820001.png': { displayName: 'Sentinel — Acid Beam (Green)', group: 'Sentinel', notes: 'Sentinel forearm firing emerald beam.' },
+  'f830001.png': { displayName: 'Sentinel — Cryo Burst (Triple Blue)', group: 'Sentinel', notes: 'Sentinel forearm firing triple blue beams.' },
+  'f840001.png': { displayName: 'Sentinel — Confetti / Chaos Spray', group: 'Sentinel', notes: 'Multi-colored particle spray hazard.' },
+  'f850001.png': { displayName: 'Sentinel — Plasma Burst (Triple Purple)', group: 'Sentinel', notes: 'Sentinel forearm firing triple magenta beams.' },
+  'f860001.png': { displayName: 'Sentinel — Heavy Grapple (Olive)', group: 'Sentinel', notes: 'Heavy armored Sentinel torso grapple.' },
+  'f870001.png': { displayName: 'Sentinel — Solar Beam (Gold)', group: 'Sentinel', notes: 'Sentinel forearm firing golden beam.' },
+  'f8c0001.png': { displayName: 'Sentinel — Shock Punch (Blue)', group: 'Sentinel', notes: 'Armored blue Sentinel charging electrified fist.' },
+  'f8f0001.png': { displayName: 'Sentinel — Overhead Slam (Purple)', group: 'Sentinel', notes: 'Purple Sentinel raising beam overhead.' },
+  'f8g0001.png': { displayName: 'Energy Pulse (Magenta)', group: 'Cosmic', notes: 'Radiating magenta energy ring.' },
+  'f8i0001.png': { displayName: 'Ronan — Accuser Staff Slam', group: 'Ronan', notes: 'Hooded accuser raising glowing purple staff.' },
+  'f8l0001.png': { displayName: 'Armored Riot Shield (Purple)', group: 'Cosmic', notes: 'Heavy purple emitter shield.' },
+  'f8m0001.png': { displayName: 'Ronan — Accuser Portrait', group: 'Ronan', notes: 'Blue-skinned Kree Accuser inside purple aura ring.' },
+  'f8n0001.png': { displayName: 'Ronan — Kree Energy Beam', group: 'Ronan', notes: 'Purple-cloaked Kree firing beam blast.' },
 };
 
 function inferBackgroundGroup(filename: string): { group: string; note?: string } {
@@ -1438,11 +1519,20 @@ function buildManifest() {
         .map(encodeURIComponent)
         .join('/')}/${encodeURIComponent(filename)}`;
 
+      const displayName =
+        reclassified?.displayName ?? verified?.displayName ?? override?.displayName ?? stem;
+      const isIdentified = Boolean(override) || Boolean(verified) || Boolean(reclassified);
+      const cleanStem = displayName
+        .replace(/—/g, '-')
+        .replace(/[<>:"/\\|?*]+/g, '')
+        .replace(/\s+/g, ' ')
+        .trim();
+      const suggestedFilename = isIdentified ? `${cleanStem}${ext}` : filename;
+
       const item: AssetItem = {
         id: `${effectiveCategory}:${filename}`,
         name: filename,
-        displayName:
-          reclassified?.displayName ?? verified?.displayName ?? override?.displayName ?? stem,
+        displayName,
         category: effectiveCategory,
         relativePath: `Sorted/${relPath}`,
         url: encodedUrl,
@@ -1450,7 +1540,7 @@ function buildManifest() {
         sizeBytes: buf.length,
         width,
         height,
-        isNamed: parsed.isNamed || Boolean(override) || Boolean(verified) || Boolean(reclassified),
+        isNamed: parsed.isNamed || isIdentified,
         assetNumericId: parsed.assetNumericId,
         prefix: parsed.prefix,
         revisionSuffix: parsed.revisionSuffix,
@@ -1461,7 +1551,8 @@ function buildManifest() {
         notes: reclassified?.notes ?? verified?.notes ?? override?.notes ?? fallbackMeta.notes,
         contentHash,
         duplicateOf: null,
-        isIdentified: Boolean(override) || Boolean(verified) || Boolean(reclassified),
+        isIdentified,
+        suggestedFilename,
         wikiMeta,
       };
 
@@ -1696,6 +1787,7 @@ function buildCatalogXml(manifest: ReturnType<typeof buildManifest>): string {
       const attrs = [
         `id="${escapeXml(item.name)}"`,
         `name="${escapeXml(item.displayName)}"`,
+        item.suggestedFilename ? `cleanFilename="${escapeXml(item.suggestedFilename)}"` : '',
         `group="${escapeXml(item.group)}"`,
         `wave="${item.waveOrder}"`,
         item.assetNumericId !== null ? `base36Id="${item.assetNumericId}"` : '',
@@ -1743,6 +1835,7 @@ async function startServer() {
   app.get('/api/wiki-catalog', (_req, res) => {
     res.json({
       movesets: HERO_MOVESETS,
+      heroBios: HERO_BIOS,
       statusEffects: STATUS_EFFECTS,
       spriteRegistry: SPRITE_REGISTRY,
       verifiedCount: Object.keys(VERIFIED_CATALOG).length,
@@ -1752,6 +1845,22 @@ async function startServer() {
   app.post('/api/manifest/refresh', (_req, res) => {
     cachedManifest = buildManifest();
     res.json(cachedManifest.meta);
+  });
+
+  app.get('/api/export/rename-map.json', (_req, res) => {
+    const entries = cachedManifest.assets
+      .filter((a) => a.isIdentified && a.suggestedFilename && a.suggestedFilename !== a.name)
+      .map((a) => ({
+        sourcePath: a.relativePath,
+        cleanFilename: a.suggestedFilename,
+        category: a.category,
+        group: a.group,
+        suggestedPath: `Labeled/${a.category}/${a.group.replace(/[^a-zA-Z0-9._ -]+/g, '_')}/${a.suggestedFilename}`,
+        displayName: a.displayName,
+      }));
+    res.setHeader('Content-Type', 'application/json; charset=utf-8');
+    res.setHeader('Content-Disposition', 'attachment; filename="maa-redux-rename-map.json"');
+    res.send(JSON.stringify({ count: entries.length, note: 'Non-destructive mapping from raw Sorted/ files to clean human-readable filenames.', entries }, null, 2));
   });
 
   app.get('/api/export/catalog.json', (_req, res) => {

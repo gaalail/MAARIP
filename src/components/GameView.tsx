@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import {
   ArrowRight,
+  BookOpen,
   Download,
   Gem,
   Play,
@@ -12,8 +13,18 @@ import {
   Users,
   Volume2,
   VolumeX,
+  X,
 } from 'lucide-react';
-import type { AgentConfig, AssetItem, GameSaveState, MissionDefinition } from '../types';
+import type {
+  AgentClass,
+  AgentConfig,
+  AssetItem,
+  GameSaveState,
+  HeroDefinition,
+  MissionDefinition,
+  WikiHeroMoveset,
+  WikiStatusEffect,
+} from '../types';
 import {
   AGENT_GEAR_CATALOG,
   assetAbilityUrl,
@@ -24,6 +35,7 @@ import {
   DEFAULT_GAME_SAVE,
   exportSaveToPlayerXml,
   GEAR_BY_ID,
+  getIsoSpriteUrl,
   HERO_BY_ID,
   HERO_ROSTER,
   ISO8_CATALOG,
@@ -33,6 +45,7 @@ import {
 } from '../game/gameData';
 import { getClassMeta, renderAgentToCanvas } from '../utils/format';
 import { BattleStage } from './BattleStage';
+import { ClassIcon } from './ClassIcon';
 import { playBuff, playClick, setSoundMuted } from '../game/audio';
 
 interface GameViewProps {
@@ -80,7 +93,27 @@ export const GameView: React.FC<GameViewProps> = ({
   const [notice, setNotice] = useState<string | null>(null);
   const [activeEquipSlot, setActiveEquipSlot] = useState<number>(0);
   const [activeIsoSlot, setActiveIsoSlot] = useState<number>(0);
+  const [dossierHero, setDossierHero] = useState<HeroDefinition | null>(null);
+  const [wikiData, setWikiData] = useState<{
+    movesets: Record<string, WikiHeroMoveset>;
+    statusEffects: Record<string, WikiStatusEffect>;
+  } | null>(null);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
+
+  useEffect(() => {
+    let alive = true;
+    fetch('/api/wiki-catalog')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (alive && data?.movesets && data?.statusEffects) {
+          setWikiData({ movesets: data.movesets, statusEffects: data.statusEffects });
+        }
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, []);
 
   useEffect(() => {
     setSoundMuted(save.soundMuted);
@@ -386,9 +419,7 @@ export const GameView: React.FC<GameViewProps> = ({
           <div className="min-w-0 space-y-1">
             <div className="flex items-center gap-2 flex-wrap">
               <h2 className="text-lg font-extrabold text-white truncate">{agentConfig.callsign}</h2>
-              <span className={`text-xs font-semibold ${getClassMeta(agentConfig.agentClass).color}`}>
-                {agentConfig.agentClass}
-              </span>
+              <ClassIcon agentClass={agentConfig.agentClass} size="sm" showLabel className="text-xs" />
               <span className="text-slate-600">·</span>
               <span className="text-xs font-mono tabular-nums text-slate-300">Level {save.level}</span>
             </div>
@@ -620,11 +651,11 @@ export const GameView: React.FC<GameViewProps> = ({
                       <h4 className="text-sm font-extrabold text-white truncate">{hero.name}</h4>
                       {selected && <span className="text-[10px] font-bold text-sky-300 uppercase">Active</span>}
                     </div>
-                    <p className="text-xs text-slate-400 truncate">
-                      <span className={`font-semibold ${clsMeta.color}`}>{hero.heroClass}</span> · {hero.faction}
-                      {owned ? ` · Lv ${lv}` : ''}
+                    <p className="text-xs text-slate-400 flex items-center gap-1.5 flex-wrap">
+                      <ClassIcon agentClass={hero.heroClass} size="xs" showLabel />
+                      <span>· {hero.faction}{owned ? ` · Lv ${lv}` : ''}</span>
                     </p>
-                    <p className="text-[11px] text-slate-300 pt-0.5 leading-snug">
+                    <p className="text-[11px] text-slate-300 pt-0.5 leading-snug line-clamp-2">
                       {hero.passiveName}: {hero.passiveDesc}
                     </p>
                   </div>
@@ -642,6 +673,14 @@ export const GameView: React.FC<GameViewProps> = ({
                 </div>
 
                 <div className="flex items-center gap-2 pt-1">
+                  <button
+                    onClick={() => setDossierHero(hero)}
+                    title="Open character dossier"
+                    className="px-2.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-sky-200 cursor-pointer flex items-center gap-1 shrink-0"
+                  >
+                    <BookOpen className="w-3.5 h-3.5" />
+                    Info
+                  </button>
                   {owned ? (
                     <>
                       <button
@@ -652,11 +691,11 @@ export const GameView: React.FC<GameViewProps> = ({
                             : 'bg-sky-500 hover:bg-sky-400 text-slate-950'
                         }`}
                       >
-                        {selected ? 'In Squad' : 'Deploy in Squad'}
+                        {selected ? 'In Squad' : 'Deploy'}
                       </button>
                       <button
                         onClick={() => handleTrainHero(hero.id, hero.name)}
-                        className="px-3 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-slate-200 cursor-pointer whitespace-nowrap"
+                        className="px-2.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-slate-200 cursor-pointer whitespace-nowrap"
                       >
                         Train ({trainCost})
                       </button>
@@ -664,9 +703,9 @@ export const GameView: React.FC<GameViewProps> = ({
                   ) : (
                     <button
                       onClick={() => handleRecruitHero(hero.id, hero.cpCost, hero.name)}
-                      className="w-full py-2 rounded-lg bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-extrabold cursor-pointer whitespace-nowrap"
+                      className="flex-1 py-2 rounded-lg bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-extrabold cursor-pointer whitespace-nowrap"
                     >
-                      Recruit for {hero.cpCost} CP
+                      Recruit ({hero.cpCost} CP)
                     </button>
                   )}
                 </div>
@@ -803,12 +842,19 @@ export const GameView: React.FC<GameViewProps> = ({
                     >
                       <p className="text-[10px] font-bold text-slate-400">Slot {idx + 1}</p>
                       {iso ? (
-                        <>
-                          <p className="text-xs font-bold text-white mt-0.5">{iso.name}</p>
-                          <p className="text-[11px] font-mono" style={{ color: iso.colorHex }}>
-                            +{iso.bonus} {iso.stat}
-                          </p>
-                        </>
+                        <div className="flex items-center gap-2.5 mt-1">
+                          <img
+                            src={getIsoSpriteUrl(iso)}
+                            alt={iso.name}
+                            className="w-9 h-9 object-contain shrink-0 drop-shadow-[0_0_8px_rgba(255,255,255,0.2)]"
+                          />
+                          <div className="min-w-0">
+                            <p className="text-xs font-bold text-white truncate">{iso.name}</p>
+                            <p className="text-[11px] font-mono" style={{ color: iso.colorHex }}>
+                              +{iso.bonus} {iso.stat}
+                            </p>
+                          </div>
+                        </div>
                       ) : (
                         <p className="text-xs text-slate-500 mt-1">Empty</p>
                       )}
@@ -833,12 +879,21 @@ export const GameView: React.FC<GameViewProps> = ({
               const eqSlot = save.equippedAgentIsoIds.indexOf(iso.id);
               return (
                 <div key={iso.id} className="p-3.5 rounded-xl border border-slate-800 bg-[#0d1422] flex flex-col justify-between gap-3">
-                  <div>
-                    <p className="text-[11px] font-bold" style={{ color: iso.colorHex }}>
-                      {iso.isoType} · Tier {iso.tier}
-                    </p>
-                    <h4 className="text-sm font-bold text-white">{iso.name}</h4>
-                    <p className="text-xs text-slate-300 font-mono">+{iso.bonus} {iso.stat}</p>
+                  <div className="flex items-center gap-3">
+                    <div className="w-12 h-12 rounded-lg bg-slate-950/90 border border-slate-800 flex items-center justify-center shrink-0">
+                      <img
+                        src={getIsoSpriteUrl(iso)}
+                        alt={iso.name}
+                        className="w-10 h-10 object-contain drop-shadow-[0_0_8px_rgba(255,255,255,0.22)]"
+                      />
+                    </div>
+                    <div className="min-w-0">
+                      <p className="text-[11px] font-bold" style={{ color: iso.colorHex }}>
+                        {iso.isoType} · Tier {iso.tier}
+                      </p>
+                      <h4 className="text-sm font-bold text-white truncate">{iso.name}</h4>
+                      <p className="text-xs text-slate-300 font-mono">+{iso.bonus} {iso.stat}</p>
+                    </div>
                   </div>
                   {owned ? (
                     <button
@@ -875,9 +930,9 @@ export const GameView: React.FC<GameViewProps> = ({
             <div className="space-y-2">
               {classWheel.map((row) => (
                 <div key={row.cls} className="p-2.5 rounded-lg bg-slate-900 border border-slate-800 flex items-center gap-3">
-                  <span className={`text-xs font-extrabold w-20 shrink-0 ${row.color}`}>{row.cls}</span>
+                  <ClassIcon agentClass={row.cls as AgentClass} size="xs" showLabel className="text-xs w-24 shrink-0" />
                   <ArrowRight className="w-3.5 h-3.5 text-slate-500 shrink-0" />
-                  <span className="text-xs font-bold text-white w-20 shrink-0">{row.beats}</span>
+                  <ClassIcon agentClass={row.beats as AgentClass} size="xs" showLabel className="text-xs w-24 shrink-0" />
                   <span className="text-[11px] text-slate-400">{row.passive}</span>
                 </div>
               ))}
@@ -930,6 +985,226 @@ export const GameView: React.FC<GameViewProps> = ({
           </div>
         </div>
       )}
+
+      {/* === HERO DOSSIER MODAL (Official MAA Wiki Bio, Ratings, Passives, Abilities & Iso-8s) === */}
+      {dossierHero && (() => {
+        const wikiKey = dossierHero.name === 'Mister Fantastic' ? 'Mr. Fantastic' : dossierHero.name;
+        const wikiHero = wikiData?.movesets[wikiKey];
+        const lv = save.heroLevels[dossierHero.id] ?? 1;
+        const ratings = wikiHero?.statRatings;
+        const ratingRows: Array<[string, number | null | undefined, number, string]> = [
+          ['Health', ratings?.health, dossierHero.baseStats.health, 'bg-emerald-400'],
+          ['Stamina', ratings?.stamina, dossierHero.baseStats.stamina, 'bg-sky-400'],
+          ['Attack', ratings?.attack, dossierHero.baseStats.attack, 'bg-rose-400'],
+          ['Defense', ratings?.defense, dossierHero.baseStats.defense, 'bg-blue-400'],
+          ['Accuracy', ratings?.accuracy, dossierHero.baseStats.accuracy, 'bg-violet-400'],
+          ['Evasion', ratings?.evasion, dossierHero.baseStats.evasion, 'bg-amber-400'],
+        ];
+        const passives = wikiHero
+          ? wikiHero.passives.map((p) => ({
+              name: p,
+              desc: wikiData?.statusEffects[p]?.description ?? '',
+            }))
+          : [{ name: dossierHero.passiveName, desc: dossierHero.passiveDesc }];
+
+        return (
+          <div
+            className="fixed inset-0 z-50 bg-black/75 backdrop-blur-xs flex items-center justify-center p-4"
+            onClick={() => setDossierHero(null)}
+          >
+            <div
+              className="bg-[#0d1422] border border-slate-700 rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div className="sticky top-0 z-10 flex items-center justify-between px-5 py-3.5 border-b border-slate-800 bg-[#0a101b]">
+                <div className="flex items-center gap-3 min-w-0">
+                  <ClassIcon agentClass={dossierHero.heroClass} size="md" />
+                  <div className="min-w-0">
+                    <h3 className="text-lg font-extrabold text-white truncate">{dossierHero.name}</h3>
+                    <p className="text-xs text-slate-400 truncate">
+                      {dossierHero.subtitle} · {dossierHero.faction} · Lv {lv}
+                    </p>
+                  </div>
+                </div>
+                <button
+                  onClick={() => setDossierHero(null)}
+                  className="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 cursor-pointer"
+                  aria-label="Close dossier"
+                >
+                  <X className="w-5 h-5" />
+                </button>
+              </div>
+
+              <div className="p-5 space-y-5 text-xs">
+                <div className="flex flex-col sm:flex-row gap-4">
+                  <div className="relative w-28 h-28 rounded-xl overflow-hidden border border-slate-700 bg-slate-950 shrink-0">
+                    <img
+                      src={assetAdvisorUrl(dossierHero.portraitFile)}
+                      alt={dossierHero.name}
+                      referrerPolicy="no-referrer"
+                      className="w-full h-full object-cover object-top"
+                    />
+                  </div>
+                  <div className="space-y-2.5 flex-1 min-w-0">
+                    <p className="text-slate-200 leading-relaxed">
+                      {wikiHero?.bio || `${dossierHero.name} — ${dossierHero.subtitle}.`}
+                    </p>
+                    {wikiHero?.teams && wikiHero.teams.length > 0 && (
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500">
+                          Affiliations:
+                        </span>
+                        {wikiHero.teams.map((t) => (
+                          <span
+                            key={t}
+                            className="px-2 py-0.5 rounded bg-slate-800 border border-slate-700 text-[10px] text-sky-200 font-semibold"
+                          >
+                            {t}
+                          </span>
+                        ))}
+                      </div>
+                    )}
+                    {((wikiHero?.eIsos && wikiHero.eIsos.length > 0) ||
+                      (wikiHero?.aIsos && wikiHero.aIsos.length > 0)) && (
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500">
+                          Hero Iso-8s:
+                        </span>
+                        {(wikiHero?.eIsos ?? []).map((e) => (
+                          <span
+                            key={e}
+                            className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-amber-950/40 border border-amber-400/40 text-[10px] text-amber-200 font-semibold"
+                          >
+                            <img src="/sprites/iso8/Iso-8_Crystal_Prismatic.png" alt="" className="w-3.5 h-3.5 object-contain" />
+                            E-Iso: {e}
+                          </span>
+                        ))}
+                        {(wikiHero?.aIsos ?? []).map((a) => (
+                          <span
+                            key={a}
+                            className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-sky-950/40 border border-sky-400/40 text-[10px] text-sky-200 font-semibold"
+                          >
+                            <img src="/sprites/iso8/Iso-8_Shard_Blue.png" alt="" className="w-3.5 h-3.5 object-contain" />
+                            {a}
+                          </span>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                </div>
+
+                {/* Official 1-5 MAA Stat Ratings */}
+                <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+                  {ratingRows.map(([label, score, base, barClass]) => (
+                    <div key={label} className="rounded-lg bg-[#090e18] border border-slate-800 p-2.5 space-y-1.5">
+                      <div className="flex items-center justify-between text-[11px]">
+                        <span className="font-semibold text-slate-300">{label}</span>
+                        <span className="font-mono text-slate-400">
+                          {score ? `${score}/5 · ` : ''}{base}
+                        </span>
+                      </div>
+                      <div className="flex gap-1">
+                        {[1, 2, 3, 4, 5].map((pip) => (
+                          <div
+                            key={pip}
+                            className={`h-1.5 flex-1 rounded-full ${
+                              score && pip <= score ? barClass : 'bg-slate-800'
+                            }`}
+                          />
+                        ))}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+
+                {/* Passives */}
+                <div className="space-y-2">
+                  <h4 className="text-[11px] font-bold uppercase tracking-wider text-indigo-300">
+                    Passives ({passives.length})
+                  </h4>
+                  <div className="grid sm:grid-cols-2 gap-2">
+                    {passives.map((p) => (
+                      <div
+                        key={p.name}
+                        className="rounded-lg border border-indigo-500/35 bg-indigo-950/25 p-2.5 space-y-1"
+                      >
+                        <div className="font-bold text-indigo-200">{p.name}</div>
+                        <p className="text-[11px] text-slate-300 leading-relaxed">
+                          {p.desc || 'Verified MAA Wiki passive.'}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                {/* Full Moveset */}
+                <div className="space-y-2">
+                  <h4 className="text-[11px] font-bold uppercase tracking-wider text-amber-300">
+                    Combat Abilities (1–4)
+                  </h4>
+                  <div className="space-y-2">
+                    {dossierHero.abilities.map((ab, idx) => {
+                      const wab = wikiHero?.abilities.find(
+                        (a) => a.name.toLowerCase() === ab.name.toLowerCase(),
+                      );
+                      return (
+                        <div
+                          key={ab.id}
+                          className="rounded-xl border border-slate-800 bg-[#090e18] p-3 flex items-start gap-3"
+                        >
+                          <img
+                            src={assetAbilityUrl(ab.iconFile)}
+                            alt={ab.name}
+                            referrerPolicy="no-referrer"
+                            className="w-11 h-11 rounded border border-slate-700 pixelated shrink-0"
+                          />
+                          <div className="min-w-0 flex-1 space-y-1">
+                            <div className="flex flex-wrap items-center justify-between gap-2">
+                              <span className="font-bold text-white">
+                                {idx + 1}. {ab.name}
+                              </span>
+                              <span className="font-mono text-[10px] text-sky-300">
+                                {wab?.types.length ? wab.types.join(' / ') : ab.damageType}
+                                {wab?.hits ? ` · ${wab.hits}` : ''}
+                                {wab?.stamina ? ` · ${wab.stamina}` : ` · ${ab.staminaCost} STA`}
+                                {ab.cooldown > 0 ? ` · ${ab.cooldown}t CD` : ''}
+                              </span>
+                            </div>
+                            <p className="text-[11px] text-slate-300 leading-relaxed">{ab.description}</p>
+                            {wab && wab.effects.length > 0 && (
+                              <div className="flex flex-wrap gap-1.5 pt-0.5">
+                                {wab.effects.map((ef, ei) => {
+                                  const em = wikiData?.statusEffects[ef.name];
+                                  const tone =
+                                    em?.kind === 'debuff'
+                                      ? 'border-rose-500/45 bg-rose-950/35 text-rose-200'
+                                      : em?.kind === 'buff'
+                                        ? 'border-emerald-500/45 bg-emerald-950/35 text-emerald-200'
+                                        : 'border-sky-500/40 bg-sky-950/30 text-sky-200';
+                                  return (
+                                    <span
+                                      key={`${ef.name}-${ei}`}
+                                      title={em?.description || ef.name}
+                                      className={`px-2 py-0.5 rounded border text-[10px] font-semibold cursor-help ${tone}`}
+                                    >
+                                      {ef.name}
+                                      {em?.turns ? ` (${em.turns}t)` : ''}
+                                    </span>
+                                  );
+                                })}
+                              </div>
+                            )}
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        );
+      })()}
     </div>
   );
 };

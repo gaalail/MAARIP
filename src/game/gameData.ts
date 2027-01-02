@@ -393,6 +393,23 @@ export const ISO8_CATALOG: IsoShard[] = [
 
 export const ISO_BY_ID = new Map(ISO8_CATALOG.map((i) => [i.id, i]));
 
+const ISO_COLOR_MAP: Record<IsoShard['isoType'], string> = {
+  Vital: 'Green',
+  Energized: 'Blue',
+  Fierce: 'Red',
+  Stalwart: 'Orange',
+  Focused: 'Purple',
+  Agile: 'Yellow',
+};
+
+export function getIsoSpriteUrl(iso: Pick<IsoShard, 'isoType' | 'tier' | 'iconUrl'>): string {
+  if (iso.iconUrl) return iso.iconUrl;
+  const color = ISO_COLOR_MAP[iso.isoType] ?? 'Prismatic';
+  if (iso.tier >= 3) return `/sprites/iso8/Iso-8_Crystal_${color}.png`;
+  if (iso.tier === 2) return `/sprites/iso8/Iso-8_Crystal_${color}.png`;
+  return `/sprites/iso8/Iso-8_Shard_${color}.png`;
+}
+
 export function computeAgentIsoBonus(save: GameSaveState): CoreStats {
   const bonus: CoreStats = {
     health: 0,

@@ -14,8 +14,9 @@ import {
   UserPlus,
   X,
 } from 'lucide-react';
-import type { ArchiveMetadata, AssetCategory, AssetItem, ReleaseWaveKey } from '../types';
+import type { AgentClass, ArchiveMetadata, AssetCategory, AssetItem, ReleaseWaveKey } from '../types';
 import { formatBytes, triggerAssetDownload } from '../utils/format';
+import { ClassIcon } from './ClassIcon';
 
 interface AssetVaultProps {
   assets: AssetItem[];
@@ -560,9 +561,17 @@ export const AssetVault: React.FC<AssetVaultProps> = ({
 
                   <div className="grid grid-cols-2 gap-3">
                     <div>
-                      <dt className="text-slate-500 uppercase tracking-wider font-semibold">Filename</dt>
-                      <dd className="text-slate-200 font-mono break-all mt-0.5">{inspected.name}</dd>
+                      <dt className="text-slate-500 uppercase tracking-wider font-semibold">Clean Label File</dt>
+                      <dd className="text-emerald-300 font-mono break-all mt-0.5">
+                        {inspected.suggestedFilename || inspected.name}
+                      </dd>
                     </div>
+                    <div>
+                      <dt className="text-slate-500 uppercase tracking-wider font-semibold">Source File</dt>
+                      <dd className="text-slate-400 font-mono break-all mt-0.5">{inspected.name}</dd>
+                    </div>
+                  </div>
+                  <div className="grid grid-cols-2 gap-3">
                     <div>
                       <dt className="text-slate-500 uppercase tracking-wider font-semibold">Playdom ID</dt>
                       <dd className="text-sky-300 font-mono mt-0.5">
@@ -570,6 +579,10 @@ export const AssetVault: React.FC<AssetVaultProps> = ({
                           ? `#${inspected.assetNumericId} (_${inspected.revisionSuffix})`
                           : 'Named / Override'}
                       </dd>
+                    </div>
+                    <div>
+                      <dt className="text-slate-500 uppercase tracking-wider font-semibold">Category</dt>
+                      <dd className="text-slate-200 font-mono mt-0.5">{inspected.category}</dd>
                     </div>
                   </div>
 
@@ -662,9 +675,11 @@ export const AssetVault: React.FC<AssetVaultProps> = ({
                       {inspected.wikiMeta.owner}
                     </span>
                     <span className="text-slate-600">•</span>
-                    <span className="text-sky-300 font-semibold">
-                      {inspected.wikiMeta.heroClass}
-                    </span>
+                    <ClassIcon
+                      agentClass={(inspected.wikiMeta.heroClass as AgentClass) || 'Generalist'}
+                      size="xs"
+                      showLabel
+                    />
                     <span className="text-slate-600">•</span>
                     <span className="text-slate-300 font-mono">
                       Lv.{inspected.wikiMeta.unlockLevel} Unlock

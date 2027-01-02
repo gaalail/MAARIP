@@ -50,6 +50,7 @@ import {
   setSoundMuted,
 } from '../game/audio';
 import { getClassMeta, renderAgentToCanvas } from '../utils/format';
+import { ClassIcon } from './ClassIcon';
 
 interface BattleStageProps {
   mission: MissionDefinition;
@@ -1509,7 +1510,7 @@ export const BattleStage: React.FC<BattleStageProps> = ({
                   {unit.isBoss && <span className="text-[10px] font-bold text-amber-300 uppercase shrink-0">Boss</span>}
                 </div>
                 <div className="flex items-center gap-1.5 text-[11px]">
-                  <span className={`font-semibold ${classMeta.color}`}>{unit.combatClass}</span>
+                  <ClassIcon agentClass={unit.combatClass} size="xs" showLabel />
                   {matchup && matchup.relation !== 'neutral' && (
                     <span className={matchup.relation === 'strong' ? 'font-bold text-emerald-300' : 'font-bold text-rose-300'}>
                       · {matchup.relation === 'strong' ? 'STRONG' : 'WEAK'}
@@ -1882,7 +1883,7 @@ export const BattleStage: React.FC<BattleStageProps> = ({
               <div className="space-y-2.5">
                 <div className="flex flex-col lg:flex-row items-stretch lg:items-center gap-4">
                   <div className="flex items-center gap-3 shrink-0 lg:w-52">
-                    <Shield className="w-5 h-5 text-sky-400 shrink-0" />
+                    <ClassIcon agentClass={activeUnit.combatClass} size="md" />
                     <div className="min-w-0">
                       <p className="text-xs font-bold text-white truncate">{activeUnit.name}&apos;s Turn</p>
                       <p className="text-[11px] text-slate-400 truncate">

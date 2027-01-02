@@ -364,7 +364,7 @@ export async function downloadLoadoutCardPng(
 export function triggerAssetDownload(asset: AssetItem): void {
   const link = document.createElement('a');
   link.href = asset.url;
-  link.download = asset.name;
+  link.download = asset.suggestedFilename || asset.name;
   link.click();
 }
 
