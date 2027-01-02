@@ -501,246 +501,258 @@ const ASSET_OVERRIDES: Record<string, AssetOverride> = {
     group: 'One-Shots Gear · Melee',
     notes: 'Tactical melee weapon favored in PvAI meta loadouts.',
   },
-  // === Visually Verified Hero & Ability Icons ===
-  // Mockingbird (0009 Spec Ops 1 batch)
-  '4lz0009.png': {
-    displayName: 'Mockingbird — Pole Vault',
-    group: 'Mockingbird (Spec Ops 1)',
-    notes: 'Visually verified silver battle staff icon from 0009 Spec Ops 1 release.',
-  },
-  '4m00009.png': {
+  // === Wiki Pixel-Verified Hero & Ability Icons (MAE <= 5.4) ===
+  // Mockingbird (0009 Spec Ops 1)
+  '4m10009.png': {
     displayName: 'Mockingbird — Twin Strike',
     group: 'Mockingbird (Spec Ops 1)',
-    notes: 'Visually verified blue-gloved dual-trail staff strike.',
+    notes: 'Wiki-verified exact match (MAE 3.1): Mockingbird Twin Strike.',
   },
-  '4m10009.png': {
-    displayName: 'Mockingbird — Mocking Blow',
+  '4m00009.png': {
+    displayName: 'Mockingbird — Pole Vault',
     group: 'Mockingbird (Spec Ops 1)',
-    notes: 'Visually verified blue-gloved upward baton swing.',
+    notes: 'Wiki-verified exact match (MAE 2.9): Mockingbird Pole Vault.',
   },
   '4m50009.png': {
     displayName: 'Mockingbird — Critical Intel',
     group: 'Mockingbird (Spec Ops 1)',
-    notes: 'Visually verified close-up of Mockingbird yellow goggles with green target glint.',
+    notes: 'Wiki-verified exact match (MAE 3.3): Mockingbird Critical Intel.',
   },
-  // Rogue (0009 batch)
+  '4lz0009.png': {
+    displayName: 'Mockingbird — Mocking Blow',
+    group: 'Mockingbird (Spec Ops 1)',
+    notes: 'Wiki-verified exact match (MAE 2.3): Mockingbird Mocking Blow.',
+  },
+  // Rogue (0009)
   '55d0009.png': {
     displayName: 'Rogue — Brawl',
     group: 'Rogue',
-    notes: 'Visually verified green sleeve / yellow glove punch.',
-  },
-  '5580009.png': {
-    displayName: 'Rogue — Absorb Power',
-    group: 'Rogue',
-    notes: 'Visually verified green sleeve draining pink energy.',
+    notes: 'Wiki-verified exact match (MAE 2.9): Rogue Brawl.',
   },
   '5530009.png': {
+    displayName: 'Rogue — Absorb Power',
+    group: 'Rogue',
+    notes: 'Wiki-verified exact match (MAE 4.1): Rogue Absorb Power.',
+  },
+  '5580009.png': {
     displayName: 'Rogue — Drain Essence',
     group: 'Rogue',
-    notes: 'Visually verified dual bare hands siphoning pink energy.',
+    notes: 'Wiki-verified exact match (MAE 4.1): Rogue Drain Essence.',
   },
   '55b0009.png': {
     displayName: 'Rogue — Southern Comfort',
     group: 'Rogue',
-    notes: 'Visually verified Rogue soaring uppercut pose.',
+    notes: 'Wiki-verified exact match (MAE 3.9): Rogue Southern Comfort.',
   },
   // Iron Man (0011 launch batch)
   '2dt0011.png': {
     displayName: 'Iron Man — Repulsor Ray',
     group: 'Iron Man',
-    notes: 'Visually verified Iron Man palm repulsor blast.',
-  },
-  '2my0011.png': {
-    displayName: 'Iron Man — Missile Barrage',
-    group: 'Iron Man',
-    notes: 'Visually verified armored wrist missile launch.',
+    notes: 'Wiki-verified exact match (MAE 2.7): Iron Man Repulsor Ray.',
   },
   '2qd0011.png': {
     displayName: 'Iron Man — Unibeam',
     group: 'Iron Man',
-    notes: 'Visually verified Iron Man chest arc reactor beam.',
+    notes: 'Wiki-verified exact match (MAE 3.2): Iron Man Unibeam.',
   },
-  '3lu0011.png': {
+  '1zf0011.png': {
     displayName: 'Iron Man — Deflector Shield',
     group: 'Iron Man',
-    notes: 'Visually verified glowing repulsor palm energy.',
+    notes: 'Wiki-verified exact match (MAE 3.1): Iron Man Deflector Shield.',
   },
-  // Captain America
-  'a6u0006.png': {
+  // War Machine (0011 launch batch — distinct from Iron Man!)
+  '1uh0011.png': {
+    displayName: 'War Machine — Blade Punch',
+    group: 'War Machine',
+    notes: 'Wiki-verified exact match (MAE 2.3): War Machine Blade Punch.',
+  },
+  '2my0011.png': {
+    displayName: 'War Machine — Repulsor Ray',
+    group: 'War Machine',
+    notes: 'Wiki-verified exact match (MAE 2.1): War Machine Repulsor Ray (not Iron Man Missile Barrage).',
+  },
+  '2e50011.png': {
+    displayName: 'War Machine — Minigun Barrage',
+    group: 'War Machine',
+    notes: 'Wiki-verified exact match (MAE 2.4): War Machine Minigun Barrage.',
+  },
+  '7d0011.png': {
+    displayName: 'War Machine — Overcharge',
+    group: 'War Machine',
+    notes: 'Wiki-verified exact match (MAE 2.0): War Machine Overcharge.',
+  },
+  // Captain America (0011 launch batch)
+  '620011.png': {
     displayName: 'Captain America — Shield Bash',
     group: 'Captain America',
-    notes: 'Visually verified Cap shield arm bash.',
+    notes: 'Wiki-verified exact match (MAE 2.7): Captain America Shield Bash.',
   },
-  'f6o0002.png': {
+  '2yk0011.png': {
     displayName: 'Captain America — Leading Strike',
     group: 'Captain America',
-    notes: 'Visually verified Captain America WWII rally pose.',
-  },
-  '620011.png': {
-    displayName: 'Captain America — Shield Throw',
-    group: 'Captain America',
-    notes: 'Visually verified spinning Vibranium shield.',
+    notes: 'Wiki-verified exact match (MAE 2.9): Captain America Leading Strike.',
   },
   'uz0011.png': {
-    displayName: 'Captain America — Shield Guard',
+    displayName: 'Captain America — Shield Throw',
     group: 'Captain America',
-    notes: 'Visually verified Vibranium shield guard angle.',
+    notes: 'Wiki-verified exact match (MAE 3.7): Captain America Shield Throw.',
   },
   // Spider-Man
   '2o90011.png': {
     displayName: 'Spider-Man — Web Shot',
     group: 'Spider-Man',
-    notes: 'Visually verified Spider-Man web shooter firing.',
-  },
-  'dbs0002.png': {
-    displayName: 'Spider-Man — Web Slingshot',
-    group: 'Spider-Man',
-    notes: 'Visually verified Spider-Man acrobatic launch.',
-  },
-  'd060002.png': {
-    displayName: 'Spider-Man — Web Net',
-    group: 'Spider-Man',
-    notes: 'Visually verified wide webbing snare.',
+    notes: 'Wiki-verified exact match (MAE 2.6): Spider-Man Web Shot.',
   },
   '3ic0014.png': {
-    displayName: 'Spider-Man — Spider-Sense / Great Power',
+    displayName: 'Spider-Man — Spider-Sense',
     group: 'Spider-Man',
-    notes: 'Visually verified Spider-Man mask with tingling spider-sense lines.',
+    notes: 'Wiki-verified exact match (MAE 2.8): Spider-Man Spider-Sense.',
   },
-  // Daredevil
-  '1gj0011.png': {
+  // Daredevil (0011 launch batch)
+  '2ya0011.png': {
     displayName: 'Daredevil — Billy Club',
     group: 'Daredevil',
-    notes: 'Visually verified twin red billy clubs.',
+    notes: 'Wiki-verified exact match (MAE 3.2): Daredevil Billy Club.',
   },
   '1tc0011.png': {
     displayName: 'Daredevil — Radar Sense',
     group: 'Daredevil',
-    notes: 'Visually verified red radar sonar pulse.',
+    notes: 'Wiki-verified exact match (MAE 3.4): Daredevil Radar Sense.',
   },
   '2ad0011.png': {
     displayName: 'Daredevil — Snap Kick',
     group: 'Daredevil',
-    notes: 'Visually verified red boot high kick.',
+    notes: 'Wiki-verified exact match (MAE 3.5): Daredevil Snap Kick.',
   },
-  '2ya0011.png': {
+  '1gj0011.png': {
     displayName: 'Daredevil — Manrikigusari',
     group: 'Daredevil',
-    notes: 'Visually verified red gloved baton grip.',
+    notes: 'Wiki-verified exact match (MAE 3.5): Daredevil Manrikigusari.',
   },
-  // Magik
-  'c3b0002.png': {
-    displayName: 'Magik — Soulsword',
-    group: 'Magik',
-    notes: 'Visually verified glowing greatsword in front of magenta Limbo portal.',
-  },
-  '9e60008.png': {
-    displayName: 'Magik — Unleash Hell',
-    group: 'Magik',
-    notes: 'Visually verified magenta hellfire eruption.',
-  },
-  '9e40008.png': {
-    displayName: 'Magik — Stepping Disc',
-    group: 'Magik',
-    notes: 'Visually verified runic magenta Limbo teleportation ring.',
-  },
-  '8fg0006.png': {
-    displayName: 'Soulflare / Arcane Burst',
-    group: 'Magic / Energy',
-    notes: 'Visually verified magenta arcane flare burst.',
-  },
-  // Deadpool
-  '6yq0006.png': {
-    displayName: 'Deadpool — Sharp Pointy Things',
-    group: 'Deadpool',
-    notes: 'Visually verified crossed twin katanas.',
-  },
-  '8300006.png': {
-    displayName: 'Deadpool — Bang Bang Bang!',
-    group: 'Deadpool',
-    notes: 'Visually verified twin-barrel shotgun firing icon.',
-  },
-  '6yo0006.png': {
-    displayName: 'Deadpool — No Holds Barred',
-    group: 'Deadpool',
-    notes: 'Visually verified blood-streaked katana slash.',
-  },
-  '6rd0006.png': {
-    displayName: 'Deadpool — Happy to See You',
-    group: 'Deadpool',
-    notes: 'Visually verified heavy gun blast icon.',
-  },
-  // Mister Fantastic
+  // Mister Fantastic (0011 launch batch)
   '2r00011.png': {
     displayName: 'Mister Fantastic — Stretch Punch',
     group: 'Mister Fantastic',
-    notes: 'Visually verified elongated blue-and-black punching arm.',
+    notes: 'Wiki-verified exact match (MAE 3.1): Mister Fantastic Stretch Punch.',
   },
   '27h0011.png': {
     displayName: 'Mister Fantastic — Multistrike',
     group: 'Mister Fantastic',
-    notes: 'Visually verified elongated multi-hit arms.',
+    notes: 'Wiki-verified exact match (MAE 3.0): Mister Fantastic Multistrike.',
   },
-  '2gh0011.png': {
+  '1u70011.png': {
     displayName: 'Mister Fantastic — Tumble',
     group: 'Mister Fantastic',
-    notes: 'Visually verified sweeping elastic limb strike.',
+    notes: 'Wiki-verified exact match (MAE 3.7): Mister Fantastic Tumble.',
   },
   'wl0011.png': {
-    displayName: 'Baxter Tech / Bifurcator',
+    displayName: 'Mister Fantastic — Bifurcator',
     group: 'Mister Fantastic',
-    notes: 'Visually verified science apparatus gadget icon.',
+    notes: 'Wiki-verified exact match (MAE 2.8): Mister Fantastic Bifurcator.',
   },
-  // Other Verified Launch Icons & Enemy Signatures
+  // Black Cat
+  '17h0011.png': { displayName: 'Black Cat — Unlucky Strike', group: 'Black Cat', notes: 'Wiki-verified exact match (MAE 3.5).' },
+  '27b0011.png': { displayName: 'Black Cat — Stroke of Luck', group: 'Black Cat', notes: 'Wiki-verified exact match (MAE 2.2).' },
+  '2gh0011.png': { displayName: 'Black Cat — Nerve Chop', group: 'Black Cat', notes: 'Wiki-verified exact match (MAE 2.6).' },
+  '2rl0011.png': { displayName: 'Black Cat — Cat Scratch', group: 'Black Cat', notes: 'Wiki-verified exact match (MAE 2.9).' },
+  // Black Panther (0009)
+  '4sn0009.png': { displayName: 'Black Panther — Panther Stance', group: 'Black Panther', notes: 'Wiki-verified exact match (MAE 2.2).' },
+  '4sp0009.png': { displayName: 'Black Panther — Anti-Metal Claws', group: 'Black Panther', notes: 'Wiki-verified exact match (MAE 4.0).' },
+  '4sq0009.png': { displayName: 'Black Panther — Vibranium Daggers', group: 'Black Panther', notes: 'Wiki-verified exact match (MAE 3.5).' },
+  // Black Widow
+  '2md0011.png': { displayName: 'Black Widow — Flying Kick', group: 'Black Widow', notes: 'Wiki-verified exact match (MAE 2.4).' },
+  '2vv0011.png': { displayName: 'Black Widow — Widowmaker', group: 'Black Widow', notes: 'Wiki-verified exact match (MAE 2.8).' },
+  // Colossus
+  '1ds0011.png': { displayName: 'Colossus — Colossal Smash', group: 'Colossus', notes: 'Wiki-verified exact match (MAE 3.6).' },
+  '2lx0011.png': { displayName: 'Colossus — Decimate', group: 'Colossus', notes: 'Wiki-verified exact match (MAE 3.1).' },
+  '2zh0011.png': { displayName: 'Colossus — Steel Curtain', group: 'Colossus', notes: 'Wiki-verified exact match (MAE 2.3).' },
+  'x80011.png': { displayName: 'Colossus — Steel Fists', group: 'Colossus', notes: 'Wiki-verified exact match (MAE 2.5).' },
+  // Cyclops
+  '1cj0011.png': { displayName: 'Cyclops — Exploit Weakness', group: 'Cyclops', notes: 'Wiki-verified exact match (MAE 2.5).' },
+  '2fr0011.png': { displayName: 'Cyclops — Mega Optic Blast', group: 'Cyclops', notes: 'Wiki-verified exact match (MAE 3.1).' },
+  '3ko0011.png': { displayName: 'Cyclops — Evasive Maneuvers', group: 'Cyclops', notes: 'Wiki-verified exact match (MAE 2.5).' },
+  // Dr. Strange
+  '1gs0011.png': { displayName: 'Dr. Strange — Bolts of Balthakk', group: 'Dr. Strange', notes: 'Wiki-verified exact match (MAE 4.0).' },
+  '26h0011.png': { displayName: 'Dr. Strange — Teresing Boost', group: 'Dr. Strange', notes: 'Wiki-verified exact match (MAE 4.4).' },
+  '2zl0011.png': { displayName: 'Dr. Strange — Vapors of Valtorr', group: 'Dr. Strange', notes: 'Wiki-verified exact match (MAE 3.4).' },
+  'yg0011.png': { displayName: 'Dr. Strange — Shield of the Seraphim', group: 'Dr. Strange', notes: 'Wiki-verified exact match (MAE 4.7).' },
+  // Hawkeye
+  '2dx0011.png': { displayName: 'Hawkeye — Pinpoint Target', group: 'Hawkeye', notes: 'Wiki-verified exact match (MAE 3.3).' },
+  '2r30011.png': { displayName: 'Hawkeye — Sure Shot', group: 'Hawkeye', notes: 'Wiki-verified exact match (MAE 3.3).' },
+  '2td0011.png': { displayName: 'Hawkeye — Trick Arrow', group: 'Hawkeye', notes: 'Wiki-verified exact match (MAE 4.2).' },
+  '3lk0011.png': { displayName: 'Hawkeye — Arrow Volley', group: 'Hawkeye', notes: 'Wiki-verified exact match (MAE 4.7).' },
+  // Hulk
+  '14v0011.png': { displayName: 'Hulk — Hulk Smash', group: 'Hulk', notes: 'Wiki-verified exact match (MAE 1.9).' },
+  '1h40011.png': { displayName: 'Hulk — Thunder Clap', group: 'Hulk', notes: 'Wiki-verified exact match (MAE 2.3).' },
+  'y90011.png': { displayName: 'Hulk — Rage Punch', group: 'Hulk', notes: 'Wiki-verified exact match (MAE 3.5).' },
+  // Human Torch
+  '3ae0012.png': { displayName: 'Human Torch — Nova Blast', group: 'Human Torch', notes: 'Wiki-verified exact match (MAE 4.3).' },
+  // Iceman (0006)
+  '9mk0006.png': { displayName: 'Iceman — Chill Out', group: 'Iceman', notes: 'Wiki-verified exact match (MAE 2.3).' },
+  '9mn0006.png': { displayName: 'Iceman — Ice Capades', group: 'Iceman', notes: 'Wiki-verified exact match (MAE 2.4).' },
+  '9mo0006.png': { displayName: 'Iceman — Cold Feet', group: 'Iceman', notes: 'Wiki-verified exact match (MAE 3.6).' },
+  '9mt0006.png': { displayName: 'Iceman — Breaking the Ice', group: 'Iceman', notes: 'Wiki-verified exact match (MAE 2.6).' },
+  '9mu0006.png': { displayName: 'Iceman — Ninth Circle', group: 'Iceman', notes: 'Wiki-verified exact match (MAE 2.8).' },
+  // Invisible Woman
+  '3l80011.png': { displayName: 'Invisible Woman — Force Spheres', group: 'Invisible Woman', notes: 'Wiki-verified exact match (MAE 4.0).' },
+  '5ax0009.png': { displayName: 'Invisible Woman — Force Cage', group: 'Invisible Woman', notes: 'Wiki-verified pixel-exact match (MAE 0.0).' },
+  'to0011.png': { displayName: 'Invisible Woman — Force Volley', group: 'Invisible Woman', notes: 'Wiki-verified exact match (MAE 4.2).' },
+  // Iron Fist
+  '2ig0011.png': { displayName: "Iron Fist — K'un L'un Combo", group: 'Iron Fist', notes: 'Wiki-verified exact match (MAE 3.4).' },
+  '2ww0011.png': { displayName: 'Iron Fist — Healing Chi', group: 'Iron Fist', notes: 'Wiki-verified exact match (MAE 2.7).' },
+  '8c30006.png': { displayName: 'Iron Fist — Five Fingers of Death', group: 'Iron Fist', notes: 'Wiki-verified exact match (MAE 3.4).' },
+  '8c40006.png': { displayName: 'Iron Fist — Praying Lotus', group: 'Iron Fist', notes: 'Wiki-verified exact match (MAE 2.5).' },
+  'xm0011.png': { displayName: 'Iron Fist — The Iron Fist', group: 'Iron Fist', notes: 'Wiki-verified exact match (MAE 3.1).' },
+  // Kitty Pryde
+  '2qi0011.png': { displayName: 'Kitty Pryde — Shadow Kick', group: 'Kitty Pryde', notes: 'Wiki-verified exact match (MAE 3.4).' },
+  '3e90011.png': { displayName: 'Kitty Pryde — Phased Attack', group: 'Kitty Pryde', notes: 'Wiki-verified exact match (MAE 2.9).' },
+  'u50011.png': { displayName: 'Kitty Pryde — Sneak Attack', group: 'Kitty Pryde', notes: 'Wiki-verified exact match (MAE 2.6).' },
+  // Luke Cage
+  '1zh0011.png': { displayName: 'Luke Cage — Ground Pound', group: 'Luke Cage', notes: 'Wiki-verified exact match (MAE 2.5).' },
+  '2l00011.png': { displayName: 'Luke Cage — Brawl / Fatal Fists', group: 'Luke Cage', notes: 'Wiki-verified exact match (MAE 2.5).' },
+  '3ga0011.png': { displayName: 'Luke Cage — Bodyguard', group: 'Luke Cage', notes: 'Wiki-verified exact match (MAE 2.3).' },
+  // Ms. Marvel
+  '2aa0011.png': { displayName: 'Ms. Marvel — Brawl', group: 'Ms. Marvel', notes: 'Wiki-verified exact match (MAE 2.5).' },
+  't70011.png': { displayName: 'Ms. Marvel — Photon Blast', group: 'Ms. Marvel', notes: 'Wiki-verified exact match (MAE 2.3).' },
+  // Nightcrawler
+  '19d0011.png': { displayName: 'Nightcrawler — Triple Threat', group: 'Nightcrawler', notes: 'Wiki-verified exact match (MAE 2.7).' },
+  '2hd0011.png': { displayName: 'Nightcrawler — Shadow Dance', group: 'Nightcrawler', notes: 'Wiki-verified exact match (MAE 1.8).' },
+  '2id0011.png': { displayName: 'Nightcrawler — Night Kick', group: 'Nightcrawler', notes: 'Wiki-verified exact match (MAE 2.8).' },
+  '2lv0011.png': { displayName: 'Nightcrawler — Ambush', group: 'Nightcrawler', notes: 'Wiki-verified exact match (MAE 2.8).' },
+  // Scarlet Witch (0009)
+  '4ve0009.png': { displayName: 'Scarlet Witch — Arcane Blast', group: 'Scarlet Witch', notes: 'Wiki-verified exact match (MAE 2.0).' },
+  '4vo0009.png': { displayName: 'Scarlet Witch — Chaos Shield', group: 'Scarlet Witch', notes: 'Wiki-verified exact match (MAE 5.4).' },
+  '4vs0009.png': { displayName: 'Scarlet Witch — Hex Spheres', group: 'Scarlet Witch', notes: 'Wiki-verified exact match (MAE 1.6).' },
+  // She-Hulk
+  '1sp0011.png': { displayName: 'She-Hulk — Burst of Speed', group: 'She-Hulk', notes: 'Wiki-verified exact match (MAE 5.2).' },
+  '2hi0011.png': { displayName: 'She-Hulk — Hammering Blow / Punch', group: 'She-Hulk', notes: 'Wiki-verified exact match (MAE 3.3).' },
+  'ns0011.png': { displayName: 'She-Hulk — Stomp', group: 'She-Hulk', notes: 'Wiki-verified exact match (MAE 2.9).' },
+  // Sif
+  '2af0012.png': { displayName: 'Sif — Flying Sword', group: 'Sif', notes: 'Wiki-verified exact match (MAE 2.5).' },
+  // Storm
+  '1g70011.png': { displayName: 'Storm — Tornado', group: 'Storm', notes: 'Wiki-verified exact match (MAE 1.4).' },
+  '2ly0011.png': { displayName: 'Storm — Protective Shroud', group: 'Storm', notes: 'Wiki-verified exact match (MAE 2.6).' },
+  '2ni0011.png': { displayName: 'Storm — Blizzard', group: 'Storm', notes: 'Wiki-verified exact match (MAE 1.7).' },
+  '31o0011.png': { displayName: 'Storm — Lightning', group: 'Storm', notes: 'Wiki-verified exact match (MAE 2.7).' },
+  // Thing
+  '3nx0011.png': { displayName: 'Thing — Stone Wall', group: 'Thing', notes: 'Wiki-verified exact match (MAE 2.7).' },
+  // Thor
+  '1px0011.png': { displayName: 'Thor — Empowering Strike', group: 'Thor', notes: 'Wiki-verified exact match (MAE 2.4).' },
+  '36o0011.png': { displayName: 'Thor — Summon Thunder', group: 'Thor', notes: 'Wiki-verified exact match (MAE 2.2).' },
+  '3gc0011.png': { displayName: 'Thor — Hammer Throw', group: 'Thor', notes: 'Wiki-verified exact match (MAE 1.6).' },
+  'fg0011.png': { displayName: 'Thor — Inspire Bravery', group: 'Thor', notes: 'Wiki-verified exact match (MAE 3.2).' },
+  // Wolverine
+  '2z50011.png': { displayName: 'Wolverine — Feral Ambush', group: 'Wolverine', notes: 'Wiki-verified exact match (MAE 2.6).' },
+  // Other Verified Visual Launch Icons & Enemy Signatures
   '12r0011.png': {
     displayName: 'Power Up / Buff Arrow',
     group: 'Status / Buff Icon',
     notes: 'Upward glowing cyan buff indicator icon from launch set.',
   },
-  '14v0011.png': {
-    displayName: 'Hulk — Gamma Smash',
-    group: 'Hulk / Gamma',
-    notes: 'Visually verified green Hulk twin-fist smash.',
-  },
-  '17h0011.png': {
-    displayName: 'Black Widow / Boot Kick',
-    group: 'Martial Arts',
-    notes: 'Dynamic black boot kick icon.',
-  },
-  '19d0011.png': {
-    displayName: 'Shadowport / Bamf',
-    group: 'Teleport / Magic',
-    notes: 'Teleport burst with purple smoke and white gloved hands.',
-  },
-  '1cj0011.png': {
-    displayName: 'Tactical Strike',
-    group: 'Launch Hero Ability',
-    notes: 'Dark-and-gold gloved strike icon from launch hero batch.',
-  },
-  '1ds0011.png': {
-    displayName: 'Steel Fist Smash',
-    group: 'Launch Hero Ability',
-    notes: 'Metal-armored crimson-sleeve double fist slam.',
-  },
   '1e40011.png': {
-    displayName: 'Iceman — Cryo Shard Volley',
-    group: 'Iceman / Cryo',
+    displayName: 'Cryo Shard Volley',
+    group: 'Ice / Cryo',
     notes: 'Four flying blue crystalline ice shards.',
-  },
-  '1g70011.png': {
-    displayName: 'Storm — Tempest Cyclone',
-    group: 'Storm / Weather',
-    notes: 'High-altitude spinning cyclone icon.',
-  },
-  '1gs0011.png': {
-    displayName: 'Wrist-Flick Gesture',
-    group: 'Launch Hero Ability',
-    notes: 'Yellow-gloved hand casting gesture.',
-  },
-  '1h40011.png': {
-    displayName: 'Hulk — Thunderclap',
-    group: 'Hulk / Gamma',
-    notes: 'Green shockwave double-palm clap.',
   },
   '1ha0011.png': {
     displayName: 'Toxic / Emerald Flame',
@@ -752,20 +764,10 @@ const ASSET_OVERRIDES: Record<string, AssetOverride> = {
     group: 'Fire / Explosion',
     notes: 'Blazing amber fireball blast icon.',
   },
-  '1px0011.png': {
-    displayName: 'Thor — Mjolnir Strike',
-    group: 'Thor / Asgard',
-    notes: 'Enchanted hammer swing surrounded by golden sparks.',
-  },
   '1r0011.png': {
     displayName: 'Emerald Gaze / Focus',
     group: 'Launch Hero Ability',
     notes: 'Masked eyes flaring with emerald energy.',
-  },
-  '1sp0011.png': {
-    displayName: 'She-Hulk — Gamma Charge',
-    group: 'She-Hulk / Gamma',
-    notes: 'She-Hulk motion-blur sprint across violet speed lines.',
   },
   '7cj0006.png': {
     displayName: 'Whiplash — Electric Whip',

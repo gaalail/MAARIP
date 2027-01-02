@@ -91,6 +91,95 @@ const AgentPortraitCanvas: React.FC<{
   return <canvas ref={ref} className={className} />;
 };
 
+const HERO_SPRITE_KEYS = new Set([
+  'hero-iron-man',
+  'hero-mockingbird',
+  'hero-cap-wwii',
+  'hero-spider-man',
+  'hero-daredevil',
+  'hero-beast',
+  'hero-magik',
+  'hero-deadpool',
+  'hero-rogue',
+  'hero-mrf',
+]);
+
+const ENEMY_SPRITE_KEYS = [
+  'hydra-soldier',
+  'hydra-burner',
+  'hydra-pyro',
+  'hydra-cannon',
+  'hydra-officer',
+  'aim-guard',
+  'aim-phys',
+  'aim-bio',
+  'aim-mgr',
+  'aim-res',
+  'jotun-warrior',
+  'jotun-ice',
+  'raft-bruiser',
+  'raft-infil',
+  'dr-sent-1',
+  'dr-sent-2',
+  'boss-viper',
+  'boss-whiplash',
+  'boss-zemo',
+  'boss-modok',
+  'boss-loki',
+  'mini-ironclad',
+  'mini-pa',
+  'boss-abomination',
+];
+
+function getUnitSpriteUrl(
+  unit: Combatant,
+  pose: 'idle' | 'attack' | 'hit',
+): string | null {
+  if (unit.side === 'ally' && HERO_SPRITE_KEYS.has(unit.templateId)) {
+    return `/sprites/heroes/${unit.templateId}/${pose}.png`;
+  }
+  if (unit.side === 'enemy') {
+    const id = unit.templateId.toLowerCase();
+    const matched = ENEMY_SPRITE_KEYS.find((k) => id === k || id.startsWith(k + '-'));
+    if (matched) return `/sprites/enemies/${matched}/${pose}.png`;
+  }
+  return null;
+}
+
+const CombatSpriteAvatar: React.FC<{
+  unit: Combatant;
+  pose: 'idle' | 'attack' | 'hit';
+  fallback: React.ReactNode;
+}> = ({ unit, pose, fallback }) => {
+  const [failed, setFailed] = useState(false);
+  const src = getUnitSpriteUrl(unit, pose);
+  useEffect(() => {
+    const atk = getUnitSpriteUrl(unit, 'attack');
+    const hit = getUnitSpriteUrl(unit, 'hit');
+    if (atk) { const img = new Image(); img.src = atk; }
+    if (hit) { const img = new Image(); img.src = hit; }
+  }, [unit.templateId, unit.side]);
+  if (!src || failed) return <>{fallback}</>;
+  const flipEnemy = unit.side === 'enemy';
+  return (
+    <div className="relative w-full h-full flex items-end justify-center bg-gradient-to-b from-slate-900/60 via-slate-950/80 to-black/95 overflow-hidden">
+      <div
+        className="absolute bottom-1 w-10 h-2 rounded-full blur-[3px] opacity-65"
+        style={{ background: unit.accentHex }}
+      />
+      <img
+        src={src}
+        alt={unit.name}
+        onError={() => setFailed(true)}
+        draggable={false}
+        className={`relative z-10 w-full h-full object-contain object-bottom p-0.5 drop-shadow-[0_3px_6px_rgba(0,0,0,0.85)] transition-transform duration-150 ${
+          flipEnemy ? '-scale-x-100' : ''
+        } ${pose === 'attack' ? 'scale-110' : pose === 'hit' ? 'brightness-125 contrast-125' : ''}`}
+      />
+    </div>
+  );
+};
+
 const EnemyFactionBadge: React.FC<{
   name: string;
   templateId: string;
@@ -1350,25 +1439,39 @@ export const BattleStage: React.FC<BattleStageProps> = ({
 
         <div className="p-2.5 sm:p-3 flex items-center gap-3">
           <div
-            className="relative w-14 h-14 sm:w-16 sm:h-16 rounded-lg overflow-hidden border shrink-0 bg-slate-950"
+            className="relative w-16 h-16 sm:w-20 sm:h-20 rounded-lg overflow-hidden border shrink-0 bg-slate-950"
             style={{ borderColor: isActive ? '#7dd3fc' : `${unit.accentHex}99` }}
           >
             {unit.isAgent ? (
               <AgentPortraitCanvas config={agentConfig} assetsById={assetsById} className="w-full h-full object-cover" />
-            ) : unit.portraitUrl ? (
-              <>
-                <img src={unit.portraitUrl} alt={unit.name} referrerPolicy="no-referrer" className="w-full h-full object-cover object-top" />
-                <div className="scanlines-overlay absolute inset-0 pointer-events-none opacity-45" />
-              </>
             ) : (
-              <EnemyFactionBadge
-                name={unit.name}
-                templateId={unit.templateId}
-                accentHex={unit.accentHex}
-                isBoss={unit.isBoss}
+              <CombatSpriteAvatar
+                unit={unit}
+                pose={
+                  anim === 'lunge-r' || anim === 'lunge-l'
+                    ? 'attack'
+                    : anim === 'shake'
+                      ? 'hit'
+                      : 'idle'
+                }
+                fallback={
+                  unit.portraitUrl ? (
+                    <>
+                      <img src={unit.portraitUrl} alt={unit.name} referrerPolicy="no-referrer" className="w-full h-full object-cover object-top" />
+                      <div className="scanlines-overlay absolute inset-0 pointer-events-none opacity-45" />
+                    </>
+                  ) : (
+                    <EnemyFactionBadge
+                      name={unit.name}
+                      templateId={unit.templateId}
+                      accentHex={unit.accentHex}
+                      isBoss={unit.isBoss}
+                    />
+                  )
+                }
               />
             )}
-            <span className="absolute bottom-0 right-0 px-1 py-0.5 text-[9px] font-bold bg-slate-950/90 text-slate-200">
+            <span className="absolute bottom-0 right-0 z-20 px-1 py-0.5 text-[9px] font-bold bg-slate-950/90 text-slate-200">
               L{unit.level}
             </span>
           </div>
