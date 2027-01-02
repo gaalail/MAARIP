@@ -147,7 +147,12 @@ export const AssetVault: React.FC<AssetVaultProps> = ({
   };
 
   const isTransparentCategory = (cat: AssetCategory) =>
-    cat === 'agent_heads' || cat === 'agent_hair' || cat === 'ability_icons';
+    cat === 'agent_heads' ||
+    cat === 'agent_hair' ||
+    cat === 'ability_icons' ||
+    cat === 'iso8_crystals' ||
+    cat === 'gear_and_items' ||
+    cat === 'misc_portraits_ui';
 
   const gridClass = compact
     ? 'grid-cols-4 sm:grid-cols-6 md:grid-cols-8 lg:grid-cols-10 xl:grid-cols-12'

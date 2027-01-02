@@ -49,7 +49,7 @@ export const ArchiveInfo: React.FC<ArchiveInfoProps> = ({ meta, onRefresh }) => 
         <StatCard
           label="Identified"
           value={String(meta.identifiedCount)}
-          sub="All 25 advisors + key arenas/gear"
+          sub="Advisors, hero kits, arenas & gear"
           icon={<Sparkles className="w-4 h-4 text-amber-400" />}
         />
         <StatCard
@@ -121,7 +121,9 @@ export const ArchiveInfo: React.FC<ArchiveInfoProps> = ({ meta, onRefresh }) => 
                   <tr key={cat.key} className="hover:bg-slate-800/25">
                     <td className="px-4 py-3">
                       <div className="font-semibold text-slate-200">{cat.label}</div>
-                      <div className="font-mono text-[10px] text-slate-500">{cat.folder}</div>
+                      <div className="font-mono text-[10px] text-slate-500">
+                        {cat.folder || 'Virtual (reclassified from Agent_Creator)'}
+                      </div>
                     </td>
                     <td className="px-4 py-3 font-mono text-right text-slate-200">{cat.count}</td>
                     <td className="px-4 py-3 font-mono text-right text-emerald-300">{cat.uniqueCount}</td>

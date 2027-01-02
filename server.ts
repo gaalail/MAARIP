@@ -12,7 +12,10 @@ type AssetCategory =
   | 'advisor_portraits'
   | 'backgrounds'
   | 'agent_heads'
-  | 'agent_hair';
+  | 'agent_hair'
+  | 'iso8_crystals'
+  | 'gear_and_items'
+  | 'misc_portraits_ui';
 
 type ReleaseWaveKey =
   | 'wave_1_launch'
@@ -112,7 +115,177 @@ const CATEGORY_CONFIGS: CategoryConfig[] = [
     shortLabel: 'Hair',
     folder: 'Agent_Creator/Hair',
   },
+  {
+    key: 'iso8_crystals',
+    label: 'Iso-8 Shards & Crystals (Reclassified)',
+    shortLabel: 'Iso-8',
+    folder: '',
+  },
+  {
+    key: 'gear_and_items',
+    label: 'Gear, Weapons & Vehicles (Reclassified)',
+    shortLabel: 'Items',
+    folder: '',
+  },
+  {
+    key: 'misc_portraits_ui',
+    label: 'Portraits, Atlases & UI (Reclassified)',
+    shortLabel: 'Misc/UI',
+    folder: '',
+  },
 ];
+
+// Visually audited mis-sorted files inside Sorted/Agent_Creator/Heads and Hair.
+// Files stay untouched on disk; they are routed to accurate virtual categories in the Vault
+// and excluded from the Agent Creator Head/Hair pickers.
+const RECLASSIFIED_ASSETS: Record<
+  string,
+  { category: AssetCategory; displayName: string; group: string; notes: string }
+> = {
+  // --- Mis-sorted from Agent_Creator/Heads (68 of 100 files are NOT heads!) ---
+  '26t0011.png': { category: 'gear_and_items', displayName: 'Medkit', group: 'Consumable / Healing', notes: 'Mis-sorted into Agent_Creator/Heads; visually confirmed red first-aid kit.' },
+  '58s0008.png': { category: 'gear_and_items', displayName: 'Ancient Scroll', group: 'Quest / Collectible', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '58t0008.png': { category: 'iso8_crystals', displayName: 'Unstable Iso-8 Shard', group: 'Iso-8 Crystal', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '5hl0008.png': { category: 'misc_portraits_ui', displayName: 'Daredevil Portrait', group: 'Hero Portrait', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '5j50008.png': { category: 'gear_and_items', displayName: 'Jack-o-Lantern', group: 'Seasonal Collectible', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '5r50008.png': { category: 'misc_portraits_ui', displayName: 'Infernal Demon Portrait', group: 'Villain Portrait', notes: 'Mis-sorted into Agent_Creator/Heads (duplicate pair with 5rm0008).' },
+  '5rm0008.png': { category: 'misc_portraits_ui', displayName: 'Infernal Demon Portrait', group: 'Villain Portrait', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '6oz0006.png': { category: 'misc_portraits_ui', displayName: 'Daredevil Portrait (Alt)', group: 'Hero Portrait', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '8kh0006.png': { category: 'iso8_crystals', displayName: 'Orange Iso-8 Crystal', group: 'Iso-8 Crystal', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '8ki0006.png': { category: 'iso8_crystals', displayName: 'Pink Iso-8 Crystal', group: 'Iso-8 Crystal', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '8kj0006.png': { category: 'iso8_crystals', displayName: 'Crimson Iso-8 Crystal', group: 'Iso-8 Crystal', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '8ky0006.png': { category: 'iso8_crystals', displayName: 'Amethyst Iso-8 Crystal', group: 'Iso-8 Crystal', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '8l40006.png': { category: 'iso8_crystals', displayName: 'Ruby Iso-8 Crystal', group: 'Iso-8 Crystal', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '8lf0006.png': { category: 'iso8_crystals', displayName: 'Amber Iso-8 Crystal', group: 'Iso-8 Crystal', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '8lh0006.png': { category: 'iso8_crystals', displayName: 'Gold Iso-8 Crystal', group: 'Iso-8 Crystal', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '8lo0006.png': { category: 'iso8_crystals', displayName: 'Magenta Iso-8 Crystal', group: 'Iso-8 Crystal', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '8lu0006.png': { category: 'iso8_crystals', displayName: 'Solar Iso-8 Crystal', group: 'Iso-8 Crystal', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '8na0006.png': { category: 'iso8_crystals', displayName: 'Blazing Iso-8 Crystal', group: 'Iso-8 Crystal', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '8nd0006.png': { category: 'iso8_crystals', displayName: 'Obsidian Iso-8 Crystal', group: 'Iso-8 Crystal', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '93m0006.png': { category: 'gear_and_items', displayName: 'Mechanical Collar / Tech Rig', group: 'Gadget / Gear', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '9el0006.png': { category: 'misc_portraits_ui', displayName: 'Cyborg Doll Head', group: 'Enemy / Misc Item', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '9is0006.png': { category: 'iso8_crystals', displayName: 'Amber Shard Bar', group: 'Iso-8 Crystal', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '9ni0006.png': { category: 'gear_and_items', displayName: 'Symbiote Comic / Tome', group: 'Collectible', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '9r10006.png': { category: 'misc_portraits_ui', displayName: 'Armored Combatant Portrait', group: 'Character Portrait', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '9ug0006.png': { category: 'iso8_crystals', displayName: 'Augmented Iso-8 (+)', group: 'Augmented Iso-8', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '9uo0006.png': { category: 'iso8_crystals', displayName: 'Augmented Iso-8 (Burst)', group: 'Augmented Iso-8', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '9ut0006.png': { category: 'iso8_crystals', displayName: 'Augmented Iso-8 (Crit)', group: 'Augmented Iso-8', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '9ux0006.png': { category: 'iso8_crystals', displayName: 'Augmented Iso-8 (Attack)', group: 'Augmented Iso-8', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '9vm0006.png': { category: 'iso8_crystals', displayName: 'Augmented Iso-8 (Accuracy)', group: 'Augmented Iso-8', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '9wc0006.png': { category: 'iso8_crystals', displayName: 'Augmented Iso-8 (Glyph)', group: 'Augmented Iso-8', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '9wj0006.png': { category: 'iso8_crystals', displayName: 'Augmented Iso-8 (Impact)', group: 'Augmented Iso-8', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '9wz0006.png': { category: 'iso8_crystals', displayName: 'Augmented Iso-8 (Brawl)', group: 'Augmented Iso-8', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '9xe0006.png': { category: 'iso8_crystals', displayName: 'Empowered Iso-8 (Target)', group: 'Empowered Iso-8', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '9yk0006.png': { category: 'iso8_crystals', displayName: 'Empowered Iso-8 (Body)', group: 'Empowered Iso-8', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '9yw0006.png': { category: 'iso8_crystals', displayName: 'Empowered Iso-8 (Blast)', group: 'Empowered Iso-8', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '9zh0006.png': { category: 'iso8_crystals', displayName: 'Empowered Iso-8 (Bleed)', group: 'Empowered Iso-8', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '9zi0006.png': { category: 'iso8_crystals', displayName: 'Empowered Iso-8 (Blade)', group: 'Empowered Iso-8', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '9zj0006.png': { category: 'iso8_crystals', displayName: 'Empowered Iso-8 (Dizzy)', group: 'Empowered Iso-8', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  '9zz0006.png': { category: 'iso8_crystals', displayName: 'Empowered Iso-8 (Flame)', group: 'Empowered Iso-8', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'a0d0006.png': { category: 'iso8_crystals', displayName: 'Empowered Iso-8 (Skull)', group: 'Empowered Iso-8', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'a0h0006.png': { category: 'iso8_crystals', displayName: 'Empowered Iso-8 (Skull Alt)', group: 'Empowered Iso-8', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'a110006.png': { category: 'iso8_crystals', displayName: 'Empowered Iso-8 (Red Skull)', group: 'Empowered Iso-8', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'a4z0006.png': { category: 'gear_and_items', displayName: 'Glazed Ham', group: 'Consumable / Food', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'afs0005.png': { category: 'gear_and_items', displayName: 'Field Radio / Transceiver', group: 'Gadget / Gear', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'ake0005.png': { category: 'misc_portraits_ui', displayName: 'Crimson Armored Portrait', group: 'Character Portrait', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'axm0003.png': { category: 'misc_portraits_ui', displayName: 'Red Target Reticle', group: 'UI Icon', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'axn0003.png': { category: 'misc_portraits_ui', displayName: 'Gold Target Reticle', group: 'UI Icon', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'b8k0003.png': { category: 'misc_portraits_ui', displayName: 'Masked Redhead Hero Portrait', group: 'Hero Portrait', notes: 'Mis-sorted into Agent_Creator/Heads (matches ezp0001).' },
+  'bjw0002.png': { category: 'iso8_crystals', displayName: 'Empowered Iso-8 (Strike)', group: 'Empowered Iso-8', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'boc0002.png': { category: 'gear_and_items', displayName: 'Turkey Leg', group: 'Consumable / Food', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'bos0002.png': { category: 'gear_and_items', displayName: 'Scroll', group: 'Quest / Collectible', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'btn0002.png': { category: 'misc_portraits_ui', displayName: 'Crimson Armored Portrait (Alt)', group: 'Character Portrait', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'c510002.png': { category: 'gear_and_items', displayName: 'Serpent Bracelet', group: 'Gear / Accessory', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'cd60002.png': { category: 'gear_and_items', displayName: 'Flaming Ring', group: 'Gear / Accessory', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'ce70002.png': { category: 'gear_and_items', displayName: 'Hellfire Boot', group: 'Gear / Armor', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'ckx0002.png': { category: 'iso8_crystals', displayName: 'Refined Red Iso-8 Crystal', group: 'Iso-8 Crystal', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'cv00002.png': { category: 'gear_and_items', displayName: 'Cyber-Spider Emblem', group: 'Gadget / Gear', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'd9x0002.png': { category: 'gear_and_items', displayName: 'Crimson Core', group: 'Gear / Artifact', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'du70002.png': { category: 'gear_and_items', displayName: 'Empanada / Pastry', group: 'Consumable / Food', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'dyd0002.png': { category: 'gear_and_items', displayName: 'Armored Red Gauntlet', group: 'Gear / Weapon', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'ed90001.png': { category: 'gear_and_items', displayName: 'Tech Canister', group: 'Gadget / Gear', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'em40001.png': { category: 'misc_portraits_ui', displayName: 'Molten Demon Portrait', group: 'Villain Portrait', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'eme0001.png': { category: 'misc_portraits_ui', displayName: 'Molten Demon Portrait (Alt)', group: 'Villain Portrait', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'eu20001.png': { category: 'gear_and_items', displayName: 'Mechanical Puzzle Box', group: 'Collectible', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'ezn0001.png': { category: 'misc_portraits_ui', displayName: 'Daredevil Portrait (S2)', group: 'Hero Portrait', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'ezp0001.png': { category: 'misc_portraits_ui', displayName: 'Masked Redhead Hero Portrait (S2)', group: 'Hero Portrait', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'xq0012.png': { category: 'misc_portraits_ui', displayName: 'Gold Rating Star', group: 'UI Icon', notes: 'Mis-sorted into Agent_Creator/Heads.' },
+  'z0011.png': { category: 'misc_portraits_ui', displayName: 'Agent Heads Sprite Atlas', group: 'Sprite Atlas Sheet', notes: 'Composite sprite sheet mis-sorted into Agent_Creator/Heads.' },
+
+  // --- Mis-sorted from Agent_Creator/Hair (61 files are jets, guns, items, atlases, fragments!) ---
+  '12u0011.png': { category: 'gear_and_items', displayName: 'S.H.I.E.L.D. Jet / Quinjet', group: 'Vehicle / Jet', notes: 'Mis-sorted into Agent_Creator/Hair — was causing jets to render as enemy hair!' },
+  '13d0011.png': { category: 'gear_and_items', displayName: 'Crimson Tactical Pistol', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '1470012.png': { category: 'gear_and_items', displayName: 'Bulletproof Armor Plate', group: 'Gadget / Gear', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '14u0011.png': { category: 'gear_and_items', displayName: 'Blue Inhaler / Injector Gadget', group: 'Consumable / Gadget', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '21d0011.png': { category: 'gear_and_items', displayName: 'Fragmentation Grenades', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '31l0011.png': { category: 'gear_and_items', displayName: 'Silver Sonic/Spray Gadget', group: 'Gadget / Gear', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '35y0015.png': { category: 'gear_and_items', displayName: 'Open First Aid Kit', group: 'Consumable / Healing', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '38r0012.png': { category: 'gear_and_items', displayName: 'Laser Emitter', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '42s0010.png': { category: 'gear_and_items', displayName: 'Crossed Daggers', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '48a0003.png': { category: 'misc_portraits_ui', displayName: 'Facial Hair Fragment (Dark)', group: 'Rig Fragment', notes: 'Tiny stray rig fragment in Agent_Creator/Hair.' },
+  '48d0009.png': { category: 'misc_portraits_ui', displayName: 'Agent Hair Sprite Atlas', group: 'Sprite Atlas Sheet', notes: 'Composite sprite sheet mis-sorted into Agent_Creator/Hair.' },
+  '48e0003.png': { category: 'misc_portraits_ui', displayName: 'Empty / Blank Rig Fragment', group: 'Rig Fragment', notes: 'Empty sprite fragment in Agent_Creator/Hair.' },
+  '48g0004.png': { category: 'misc_portraits_ui', displayName: 'Facial Hair Fragment (Mustache)', group: 'Rig Fragment', notes: 'Tiny stray rig fragment in Agent_Creator/Hair.' },
+  '48h0004.png': { category: 'misc_portraits_ui', displayName: 'Facial Hair Fragment (Mustache Alt)', group: 'Rig Fragment', notes: 'Tiny stray rig fragment in Agent_Creator/Hair.' },
+  '4pc0009.png': { category: 'misc_portraits_ui', displayName: 'Mystery Question Mark', group: 'UI Icon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '4tj0009.png': { category: 'misc_portraits_ui', displayName: 'Crimson Spider Emblem', group: 'UI Icon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '50d0009.png': { category: 'gear_and_items', displayName: 'Beetle Emblem / Relic', group: 'Collectible', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '5ng0008.png': { category: 'gear_and_items', displayName: 'Fiery Blade / Baton', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '5vd0007.png': { category: 'gear_and_items', displayName: 'Red/White Starfighter', group: 'Vehicle / Jet', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '5xf0007.png': { category: 'gear_and_items', displayName: 'Crimson Tech Pistol', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '5yy0007.png': { category: 'gear_and_items', displayName: 'Red Gift Box', group: 'Seasonal Collectible', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '6de0007.png': { category: 'misc_portraits_ui', displayName: 'Blue Chevron UI Icon', group: 'UI Icon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '6kk0006.png': { category: 'gear_and_items', displayName: 'Snub Revolver', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '6l00006.png': { category: 'gear_and_items', displayName: 'Double-Barrel Shotgun', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '6mc0006.png': { category: 'gear_and_items', displayName: 'Skull Emblem T-Shirt', group: 'Gear / Apparel', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '6rt0006.png': { category: 'gear_and_items', displayName: 'Plasma Torch / Laser', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '6y70006.png': { category: 'gear_and_items', displayName: 'Gamma Blaster', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '7540006.png': { category: 'gear_and_items', displayName: 'Steampunk Top Hat', group: 'Gear / Apparel', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '76g0006.png': { category: 'gear_and_items', displayName: 'Thermal Combat Knife', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '7720006.png': { category: 'gear_and_items', displayName: 'Ram Horn Relic', group: 'Collectible', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '7a0012.png': { category: 'gear_and_items', displayName: 'Black Fighter Jet', group: 'Vehicle / Jet', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '7s0011.png': { category: 'gear_and_items', displayName: 'Crossed Tactical Batons', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '8tz0006.png': { category: 'gear_and_items', displayName: 'Spectral Ghost', group: 'Seasonal Collectible', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '9440006.png': { category: 'gear_and_items', displayName: 'Bladed War Fan', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '9fs0006.png': { category: 'gear_and_items', displayName: 'Silver Revolver', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '9jx0006.png': { category: 'gear_and_items', displayName: 'Arc Energy Canister', group: 'Gadget / Gear', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  '9p50006.png': { category: 'gear_and_items', displayName: 'Clawed Armored Boot', group: 'Gear / Armor', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'a1q0007.png': { category: 'gear_and_items', displayName: 'Amber Revolver', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'afz0005.png': { category: 'gear_and_items', displayName: 'Fox Tail Charm', group: 'Collectible', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'ag00005.png': { category: 'gear_and_items', displayName: 'Red Sai / Baton', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'aod0004.png': { category: 'gear_and_items', displayName: 'Gold Tech Blaster', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'axc0003.png': { category: 'gear_and_items', displayName: 'Arcane Circlet', group: 'Gear / Accessory', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'b9d0001.png': { category: 'misc_portraits_ui', displayName: 'Empty / Blank Rig Fragment', group: 'Rig Fragment', notes: 'Empty sprite fragment in Agent_Creator/Hair.' },
+  'b9e0001.png': { category: 'misc_portraits_ui', displayName: 'Facial Hair Fragment (S2)', group: 'Rig Fragment', notes: 'Tiny stray rig fragment in Agent_Creator/Hair.' },
+  'b9f0002.png': { category: 'misc_portraits_ui', displayName: 'Facial Hair Fragment (Mustache S2)', group: 'Rig Fragment', notes: 'Tiny stray rig fragment in Agent_Creator/Hair.' },
+  'b9h0002.png': { category: 'misc_portraits_ui', displayName: 'Facial Hair Fragment (Stubble)', group: 'Rig Fragment', notes: 'Tiny stray rig fragment in Agent_Creator/Hair.' },
+  'boi0002.png': { category: 'gear_and_items', displayName: 'Ram Skull Relic', group: 'Collectible', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'bu10002.png': { category: 'gear_and_items', displayName: 'Stealth Fighter Jet', group: 'Vehicle / Jet', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'c2g0002.png': { category: 'gear_and_items', displayName: 'Green Tactical Glove', group: 'Gear / Armor', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'c80011.png': { category: 'gear_and_items', displayName: 'Green Serum Vial', group: 'Consumable / Buff', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'cog0002.png': { category: 'gear_and_items', displayName: 'Blue Ray Gun', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'cx40002.png': { category: 'gear_and_items', displayName: 'Golden Blaster', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'end0001.png': { category: 'gear_and_items', displayName: 'Crimson Hood Cloak', group: 'Gear / Apparel', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'eqn0001.png': { category: 'gear_and_items', displayName: 'Silver Tech Rifle', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'eqt0001.png': { category: 'gear_and_items', displayName: 'Energy Sidearm', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'equ0001.png': { category: 'gear_and_items', displayName: 'Broad Sword', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'eqw0001.png': { category: 'gear_and_items', displayName: 'Steel Power Gauntlet', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'eqx0001.png': { category: 'gear_and_items', displayName: 'Tactical Rifle', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'eqz0001.png': { category: 'gear_and_items', displayName: 'Glowing Energy Claws', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'er20001.png': { category: 'gear_and_items', displayName: 'Heavy Pulse Rifle', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'er30001.png': { category: 'gear_and_items', displayName: 'Crimson Pulse Rifle', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'f3m0001.png': { category: 'gear_and_items', displayName: 'Amethyst Tech Staff', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'f8z0001.png': { category: 'gear_and_items', displayName: 'Gamma Rifle', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'fad0001.png': { category: 'gear_and_items', displayName: 'Brass Shells / Knuckles', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'ff10001.png': { category: 'gear_and_items', displayName: 'Gold Mechanical Relic', group: 'Gadget / Gear', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'mp0011.png': { category: 'gear_and_items', displayName: 'Blue/Gold Fighter Jet', group: 'Vehicle / Jet', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'mr0012.png': { category: 'gear_and_items', displayName: 'Dark Broadsword', group: 'Weapon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'oj0012.png': { category: 'gear_and_items', displayName: 'Silver Energy Pad / Mine', group: 'Gadget / Gear', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'qv0011.png': { category: 'misc_portraits_ui', displayName: 'S.H.I.E.L.D. Blue Shield Emblem', group: 'UI Icon', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'tu0011.png': { category: 'gear_and_items', displayName: 'Yellow/White Quinjet', group: 'Vehicle / Jet', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'xt0013.png': { category: 'iso8_crystals', displayName: 'Frost Crystal Shard', group: 'Iso-8 Crystal', notes: 'Mis-sorted into Agent_Creator/Hair.' },
+  'xv0011.png': { category: 'misc_portraits_ui', displayName: 'Gear & Weapons Sprite Atlas', group: 'Sprite Atlas Sheet', notes: 'Composite sprite sheet mis-sorted into Agent_Creator/Hair.' },
+};
 
 const WAVE_DEFS: Array<{
   key: ReleaseWaveKey;
@@ -327,6 +500,297 @@ const ASSET_OVERRIDES: Record<string, AssetOverride> = {
     displayName: 'Vibra-Claw',
     group: 'One-Shots Gear · Melee',
     notes: 'Tactical melee weapon favored in PvAI meta loadouts.',
+  },
+  // === Visually Verified Hero & Ability Icons ===
+  // Mockingbird (0009 Spec Ops 1 batch)
+  '4lz0009.png': {
+    displayName: 'Mockingbird — Pole Vault',
+    group: 'Mockingbird (Spec Ops 1)',
+    notes: 'Visually verified silver battle staff icon from 0009 Spec Ops 1 release.',
+  },
+  '4m00009.png': {
+    displayName: 'Mockingbird — Twin Strike',
+    group: 'Mockingbird (Spec Ops 1)',
+    notes: 'Visually verified blue-gloved dual-trail staff strike.',
+  },
+  '4m10009.png': {
+    displayName: 'Mockingbird — Mocking Blow',
+    group: 'Mockingbird (Spec Ops 1)',
+    notes: 'Visually verified blue-gloved upward baton swing.',
+  },
+  '4m50009.png': {
+    displayName: 'Mockingbird — Critical Intel',
+    group: 'Mockingbird (Spec Ops 1)',
+    notes: 'Visually verified close-up of Mockingbird yellow goggles with green target glint.',
+  },
+  // Rogue (0009 batch)
+  '55d0009.png': {
+    displayName: 'Rogue — Brawl',
+    group: 'Rogue',
+    notes: 'Visually verified green sleeve / yellow glove punch.',
+  },
+  '5580009.png': {
+    displayName: 'Rogue — Absorb Power',
+    group: 'Rogue',
+    notes: 'Visually verified green sleeve draining pink energy.',
+  },
+  '5530009.png': {
+    displayName: 'Rogue — Drain Essence',
+    group: 'Rogue',
+    notes: 'Visually verified dual bare hands siphoning pink energy.',
+  },
+  '55b0009.png': {
+    displayName: 'Rogue — Southern Comfort',
+    group: 'Rogue',
+    notes: 'Visually verified Rogue soaring uppercut pose.',
+  },
+  // Iron Man (0011 launch batch)
+  '2dt0011.png': {
+    displayName: 'Iron Man — Repulsor Ray',
+    group: 'Iron Man',
+    notes: 'Visually verified Iron Man palm repulsor blast.',
+  },
+  '2my0011.png': {
+    displayName: 'Iron Man — Missile Barrage',
+    group: 'Iron Man',
+    notes: 'Visually verified armored wrist missile launch.',
+  },
+  '2qd0011.png': {
+    displayName: 'Iron Man — Unibeam',
+    group: 'Iron Man',
+    notes: 'Visually verified Iron Man chest arc reactor beam.',
+  },
+  '3lu0011.png': {
+    displayName: 'Iron Man — Deflector Shield',
+    group: 'Iron Man',
+    notes: 'Visually verified glowing repulsor palm energy.',
+  },
+  // Captain America
+  'a6u0006.png': {
+    displayName: 'Captain America — Shield Bash',
+    group: 'Captain America',
+    notes: 'Visually verified Cap shield arm bash.',
+  },
+  'f6o0002.png': {
+    displayName: 'Captain America — Leading Strike',
+    group: 'Captain America',
+    notes: 'Visually verified Captain America WWII rally pose.',
+  },
+  '620011.png': {
+    displayName: 'Captain America — Shield Throw',
+    group: 'Captain America',
+    notes: 'Visually verified spinning Vibranium shield.',
+  },
+  'uz0011.png': {
+    displayName: 'Captain America — Shield Guard',
+    group: 'Captain America',
+    notes: 'Visually verified Vibranium shield guard angle.',
+  },
+  // Spider-Man
+  '2o90011.png': {
+    displayName: 'Spider-Man — Web Shot',
+    group: 'Spider-Man',
+    notes: 'Visually verified Spider-Man web shooter firing.',
+  },
+  'dbs0002.png': {
+    displayName: 'Spider-Man — Web Slingshot',
+    group: 'Spider-Man',
+    notes: 'Visually verified Spider-Man acrobatic launch.',
+  },
+  'd060002.png': {
+    displayName: 'Spider-Man — Web Net',
+    group: 'Spider-Man',
+    notes: 'Visually verified wide webbing snare.',
+  },
+  '3ic0014.png': {
+    displayName: 'Spider-Man — Spider-Sense / Great Power',
+    group: 'Spider-Man',
+    notes: 'Visually verified Spider-Man mask with tingling spider-sense lines.',
+  },
+  // Daredevil
+  '1gj0011.png': {
+    displayName: 'Daredevil — Billy Club',
+    group: 'Daredevil',
+    notes: 'Visually verified twin red billy clubs.',
+  },
+  '1tc0011.png': {
+    displayName: 'Daredevil — Radar Sense',
+    group: 'Daredevil',
+    notes: 'Visually verified red radar sonar pulse.',
+  },
+  '2ad0011.png': {
+    displayName: 'Daredevil — Snap Kick',
+    group: 'Daredevil',
+    notes: 'Visually verified red boot high kick.',
+  },
+  '2ya0011.png': {
+    displayName: 'Daredevil — Manrikigusari',
+    group: 'Daredevil',
+    notes: 'Visually verified red gloved baton grip.',
+  },
+  // Magik
+  'c3b0002.png': {
+    displayName: 'Magik — Soulsword',
+    group: 'Magik',
+    notes: 'Visually verified glowing greatsword in front of magenta Limbo portal.',
+  },
+  '9e60008.png': {
+    displayName: 'Magik — Unleash Hell',
+    group: 'Magik',
+    notes: 'Visually verified magenta hellfire eruption.',
+  },
+  '9e40008.png': {
+    displayName: 'Magik — Stepping Disc',
+    group: 'Magik',
+    notes: 'Visually verified runic magenta Limbo teleportation ring.',
+  },
+  '8fg0006.png': {
+    displayName: 'Soulflare / Arcane Burst',
+    group: 'Magic / Energy',
+    notes: 'Visually verified magenta arcane flare burst.',
+  },
+  // Deadpool
+  '6yq0006.png': {
+    displayName: 'Deadpool — Sharp Pointy Things',
+    group: 'Deadpool',
+    notes: 'Visually verified crossed twin katanas.',
+  },
+  '8300006.png': {
+    displayName: 'Deadpool — Bang Bang Bang!',
+    group: 'Deadpool',
+    notes: 'Visually verified twin-barrel shotgun firing icon.',
+  },
+  '6yo0006.png': {
+    displayName: 'Deadpool — No Holds Barred',
+    group: 'Deadpool',
+    notes: 'Visually verified blood-streaked katana slash.',
+  },
+  '6rd0006.png': {
+    displayName: 'Deadpool — Happy to See You',
+    group: 'Deadpool',
+    notes: 'Visually verified heavy gun blast icon.',
+  },
+  // Mister Fantastic
+  '2r00011.png': {
+    displayName: 'Mister Fantastic — Stretch Punch',
+    group: 'Mister Fantastic',
+    notes: 'Visually verified elongated blue-and-black punching arm.',
+  },
+  '27h0011.png': {
+    displayName: 'Mister Fantastic — Multistrike',
+    group: 'Mister Fantastic',
+    notes: 'Visually verified elongated multi-hit arms.',
+  },
+  '2gh0011.png': {
+    displayName: 'Mister Fantastic — Tumble',
+    group: 'Mister Fantastic',
+    notes: 'Visually verified sweeping elastic limb strike.',
+  },
+  'wl0011.png': {
+    displayName: 'Baxter Tech / Bifurcator',
+    group: 'Mister Fantastic',
+    notes: 'Visually verified science apparatus gadget icon.',
+  },
+  // Other Verified Launch Icons & Enemy Signatures
+  '12r0011.png': {
+    displayName: 'Power Up / Buff Arrow',
+    group: 'Status / Buff Icon',
+    notes: 'Upward glowing cyan buff indicator icon from launch set.',
+  },
+  '14v0011.png': {
+    displayName: 'Hulk — Gamma Smash',
+    group: 'Hulk / Gamma',
+    notes: 'Visually verified green Hulk twin-fist smash.',
+  },
+  '17h0011.png': {
+    displayName: 'Black Widow / Boot Kick',
+    group: 'Martial Arts',
+    notes: 'Dynamic black boot kick icon.',
+  },
+  '19d0011.png': {
+    displayName: 'Shadowport / Bamf',
+    group: 'Teleport / Magic',
+    notes: 'Teleport burst with purple smoke and white gloved hands.',
+  },
+  '1cj0011.png': {
+    displayName: 'Tactical Strike',
+    group: 'Launch Hero Ability',
+    notes: 'Dark-and-gold gloved strike icon from launch hero batch.',
+  },
+  '1ds0011.png': {
+    displayName: 'Steel Fist Smash',
+    group: 'Launch Hero Ability',
+    notes: 'Metal-armored crimson-sleeve double fist slam.',
+  },
+  '1e40011.png': {
+    displayName: 'Iceman — Cryo Shard Volley',
+    group: 'Iceman / Cryo',
+    notes: 'Four flying blue crystalline ice shards.',
+  },
+  '1g70011.png': {
+    displayName: 'Storm — Tempest Cyclone',
+    group: 'Storm / Weather',
+    notes: 'High-altitude spinning cyclone icon.',
+  },
+  '1gs0011.png': {
+    displayName: 'Wrist-Flick Gesture',
+    group: 'Launch Hero Ability',
+    notes: 'Yellow-gloved hand casting gesture.',
+  },
+  '1h40011.png': {
+    displayName: 'Hulk — Thunderclap',
+    group: 'Hulk / Gamma',
+    notes: 'Green shockwave double-palm clap.',
+  },
+  '1ha0011.png': {
+    displayName: 'Toxic / Emerald Flame',
+    group: 'Magic / Venom',
+    notes: 'Bioluminescent yellow-green fire burst icon.',
+  },
+  '1n80011.png': {
+    displayName: 'Incendiary Fireball',
+    group: 'Fire / Explosion',
+    notes: 'Blazing amber fireball blast icon.',
+  },
+  '1px0011.png': {
+    displayName: 'Thor — Mjolnir Strike',
+    group: 'Thor / Asgard',
+    notes: 'Enchanted hammer swing surrounded by golden sparks.',
+  },
+  '1r0011.png': {
+    displayName: 'Emerald Gaze / Focus',
+    group: 'Launch Hero Ability',
+    notes: 'Masked eyes flaring with emerald energy.',
+  },
+  '1sp0011.png': {
+    displayName: 'She-Hulk — Gamma Charge',
+    group: 'She-Hulk / Gamma',
+    notes: 'She-Hulk motion-blur sprint across violet speed lines.',
+  },
+  '7cj0006.png': {
+    displayName: 'Whiplash — Electric Whip',
+    group: 'Villain / Tech',
+    notes: 'Visually verified crackling golden electric whip arc.',
+  },
+  '9dt0008.png': {
+    displayName: 'Flamethrower / Burn',
+    group: 'Fire / Explosion',
+    notes: 'Visually verified roaring incendiary flame burst.',
+  },
+  '9e80008.png': {
+    displayName: 'Loki — Scepter Energy Blast',
+    group: 'Loki / Asgard',
+    notes: 'Visually verified emerald Chitauri energy bolt.',
+  },
+  '6w00006.png': {
+    displayName: 'Omega Sentinel Gaze',
+    group: 'Spec Ops / Mid Gear',
+    notes: 'Glowing yellow cybernetic eyes portrait icon (6w0–6wb batch).',
+  },
+  '6w20006.png': {
+    displayName: 'Omega Phase Dash',
+    group: 'Spec Ops / Mid Gear',
+    notes: 'After-image dash icon matching 6w00006.png.',
   },
 
   // === Named Agent Hair ===
@@ -552,6 +1016,67 @@ const ASSET_OVERRIDES: Record<string, AssetOverride> = {
     group: 'S.H.I.E.L.D.',
     notes: 'Helicarrier wing with S.H.I.E.L.D. emblem meeting the Bifrost beam.',
   },
+  // === Newly Verified 0011 Launch Backgrounds ===
+  '19a0011.jpg': {
+    displayName: 'NYC Diner Interior',
+    group: 'NYC / Urban',
+    notes: 'Warm tiled restaurant floor with red booths and counter lighting.',
+  },
+  '1eu0011.jpg': {
+    displayName: 'Apartment Living Room',
+    group: 'NYC / Urban',
+    notes: 'Hardwood-floor apartment interior with sofa and standing lamp.',
+  },
+  '1hi0011.jpg': {
+    displayName: 'Brooklyn Brownstone Street (Night)',
+    group: 'NYC / Urban',
+    notes: 'Moonlit urban block lined with blue and yellow brownstone stoops.',
+  },
+  '1jh0011.jpg': {
+    displayName: 'NYC Rooftop (Blue Night Skyline)',
+    group: 'NYC / Urban',
+    notes: 'Corrugated rooftop deck overlooking a blue-lit Manhattan skyline.',
+  },
+  '1jk0011.jpg': {
+    displayName: 'Manhattan Bridge (Night)',
+    group: 'NYC / Urban',
+    notes: 'Steel truss bridge roadway with lit skyscrapers across the river.',
+  },
+  '1m30011.jpg': {
+    displayName: 'Corporate / Oscorp Lobby',
+    group: 'NYC / Urban',
+    notes: 'Checkered marble atrium lobby with revolving glass entrance.',
+  },
+  '1p60011.jpg': {
+    displayName: 'S.H.I.E.L.D. Command Training Deck',
+    group: 'S.H.I.E.L.D.',
+    notes: 'Steel floor emblazoned with the S.H.I.E.L.D. eagle and amber wall circuits.',
+  },
+  '1ts0011.jpg': {
+    displayName: "Hell's Kitchen Rooftop (Graffiti)",
+    group: 'NYC / Urban',
+    notes: 'Brick tenement roof with "META" graffiti and sodium floodlight.',
+  },
+  '2440011.jpg': {
+    displayName: 'Tenement Rooftop (Clothesline)',
+    group: 'NYC / Urban',
+    notes: 'Nighttime residential roof strung with laundry lines and rubble.',
+  },
+  '2xk0011.jpg': {
+    displayName: 'Industrial Warehouse Bay',
+    group: 'Harbor / Docks',
+    notes: 'Misty cargo loading bay with gantry hooks and steel girders.',
+  },
+  '2za0011.jpg': {
+    displayName: 'Cargo Ship Hold',
+    group: 'Harbor / Docks',
+    notes: 'Wooden ship interior deck lined with portholes and shipping crates.',
+  },
+  '3ci0011.jpg': {
+    displayName: 'Back Alley (Dumpster)',
+    group: 'NYC / Urban',
+    notes: 'Nighttime brick alley with steel service door and dumpster.',
+  },
 };
 
 function inferBackgroundGroup(filename: string): { group: string; note?: string } {
@@ -734,6 +1259,7 @@ function buildManifest() {
   const byHash = new Map<string, AssetItem[]>();
 
   for (const cfg of CATEGORY_CONFIGS) {
+    if (!cfg.folder) continue; // Virtual reclassified categories populated from source folders
     const dirPath = path.join(SORTED_ROOT, cfg.folder);
     let files: string[] = [];
     if (fs.existsSync(dirPath)) {
@@ -752,8 +1278,13 @@ function buildManifest() {
 
       const parsed = parsePlaydomId(filename);
       const wave = classifyWave(parsed.revisionSuffix, parsed.isNamed, filename);
+      const reclassified =
+        cfg.key === 'agent_heads' || cfg.key === 'agent_hair'
+          ? RECLASSIFIED_ASSETS[filename]
+          : undefined;
+      const effectiveCategory = reclassified?.category ?? cfg.key;
       const override = ASSET_OVERRIDES[filename];
-      const fallbackMeta = defaultGroupForCategory(cfg.key, filename, wave.order);
+      const fallbackMeta = defaultGroupForCategory(effectiveCategory, filename, wave.order);
 
       const stem = filename.replace(/\.[^.]+$/, '');
       const relPath = `${cfg.folder}/${filename}`;
@@ -763,28 +1294,28 @@ function buildManifest() {
         .join('/')}/${encodeURIComponent(filename)}`;
 
       const item: AssetItem = {
-        id: `${cfg.key}:${filename}`,
+        id: `${effectiveCategory}:${filename}`,
         name: filename,
-        displayName: override?.displayName ?? stem,
-        category: cfg.key,
+        displayName: reclassified?.displayName ?? override?.displayName ?? stem,
+        category: effectiveCategory,
         relativePath: `Sorted/${relPath}`,
         url: encodedUrl,
         format: ext.replace('.', '').toUpperCase(),
         sizeBytes: buf.length,
         width,
         height,
-        isNamed: parsed.isNamed || Boolean(override),
+        isNamed: parsed.isNamed || Boolean(override) || Boolean(reclassified),
         assetNumericId: parsed.assetNumericId,
         prefix: parsed.prefix,
         revisionSuffix: parsed.revisionSuffix,
         waveKey: wave.key,
         waveOrder: wave.order,
         waveLabel: wave.label,
-        group: override?.group ?? fallbackMeta.group,
-        notes: override?.notes ?? fallbackMeta.notes,
+        group: reclassified?.group ?? override?.group ?? fallbackMeta.group,
+        notes: reclassified?.notes ?? override?.notes ?? fallbackMeta.notes,
         contentHash,
         duplicateOf: null,
-        isIdentified: Boolean(override),
+        isIdentified: Boolean(override) || Boolean(reclassified),
       };
 
       assets.push(item);
@@ -843,7 +1374,7 @@ function buildManifest() {
       key: cfg.key,
       label: cfg.label,
       shortLabel: cfg.shortLabel,
-      folder: `Sorted/${cfg.folder}`,
+      folder: cfg.folder ? `Sorted/${cfg.folder}` : 'Reclassified from Agent_Creator',
       count: items.length,
       uniqueCount: items.length - duplicateCount,
       duplicateCount,

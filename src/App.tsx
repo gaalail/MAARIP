@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import {
   FolderArchive,
+  Gamepad2,
   Info,
   Loader2,
   Shield,
@@ -11,13 +12,16 @@ import type {
   AgentConfig,
   AppView,
   AssetItem,
+  GameSaveState,
   ManifestResponse,
   TacticalLoadout,
 } from './types';
+import { GameView } from './components/GameView';
 import { AssetVault } from './components/AssetVault';
 import { AgentCreator } from './components/AgentCreator';
 import { LoadoutBuilder } from './components/LoadoutBuilder';
 import { ArchiveInfo } from './components/ArchiveInfo';
+import { DEFAULT_GAME_SAVE } from './game/gameData';
 import { readLocalJson, STORAGE_KEYS, writeLocalJson } from './utils/format';
 
 const FALLBACK_AGENT: AgentConfig = {
@@ -48,7 +52,7 @@ const FALLBACK_LOADOUT: TacticalLoadout = {
 };
 
 export const App: React.FC = () => {
-  const [view, setView] = useState<AppView>('vault');
+  const [view, setView] = useState<AppView>('play');
   const [manifest, setManifest] = useState<ManifestResponse | null>(null);
   const [error, setError] = useState<string | null>(null);
 
@@ -59,6 +63,41 @@ export const App: React.FC = () => {
   const [loadout, setLoadout] = useState<TacticalLoadout>(() =>
     readLocalJson<TacticalLoadout>(STORAGE_KEYS.loadout, FALLBACK_LOADOUT),
   );
+  const [gameSave, setGameSave] = useState<GameSaveState>(() => {
+    const loaded = readLocalJson<Partial<GameSaveState>>(
+      'maa_redux_game_save_v2',
+      DEFAULT_GAME_SAVE,
+    );
+    return {
+      ...DEFAULT_GAME_SAVE,
+      ...loaded,
+      version: 2,
+      ownedHeroIds: Array.isArray(loaded.ownedHeroIds)
+        ? loaded.ownedHeroIds
+        : DEFAULT_GAME_SAVE.ownedHeroIds,
+      heroLevels: loaded.heroLevels ?? DEFAULT_GAME_SAVE.heroLevels,
+      selectedAllyIds: Array.isArray(loaded.selectedAllyIds)
+        ? loaded.selectedAllyIds
+        : DEFAULT_GAME_SAVE.selectedAllyIds,
+      ownedGearIds: Array.isArray(loaded.ownedGearIds)
+        ? loaded.ownedGearIds
+        : DEFAULT_GAME_SAVE.ownedGearIds,
+      equippedGearIds:
+        Array.isArray(loaded.equippedGearIds) && loaded.equippedGearIds.length === 4
+          ? (loaded.equippedGearIds as [string, string, string, string])
+          : DEFAULT_GAME_SAVE.equippedGearIds,
+      ownedIsoIds: Array.isArray(loaded.ownedIsoIds)
+        ? loaded.ownedIsoIds
+        : DEFAULT_GAME_SAVE.ownedIsoIds,
+      equippedAgentIsoIds:
+        Array.isArray(loaded.equippedAgentIsoIds) && loaded.equippedAgentIsoIds.length === 6
+          ? loaded.equippedAgentIsoIds
+          : DEFAULT_GAME_SAVE.equippedAgentIsoIds,
+      activeDeployments: loaded.activeDeployments ?? DEFAULT_GAME_SAVE.activeDeployments,
+      completedDeploys: loaded.completedDeploys ?? DEFAULT_GAME_SAVE.completedDeploys,
+      missionProgress: loaded.missionProgress ?? DEFAULT_GAME_SAVE.missionProgress,
+    };
+  });
 
   const fetchManifest = useCallback(async () => {
     setError(null);
@@ -127,6 +166,10 @@ export const App: React.FC = () => {
   useEffect(() => {
     writeLocalJson(STORAGE_KEYS.loadout, loadout);
   }, [loadout]);
+
+  useEffect(() => {
+    writeLocalJson('maa_redux_game_save_v2', gameSave);
+  }, [gameSave]);
 
   const assetsById = useMemo(() => {
     const map = new Map<string, AssetItem>();
@@ -227,6 +270,7 @@ export const App: React.FC = () => {
   };
 
   const navItems: Array<{ id: AppView; label: string; icon: React.ReactNode }> = [
+    { id: 'play', label: 'Play Game', icon: <Gamepad2 className="w-4 h-4" /> },
     { id: 'vault', label: 'Asset Vault', icon: <FolderArchive className="w-4 h-4" /> },
     { id: 'creator', label: 'Agent Creator', icon: <UserCog className="w-4 h-4" /> },
     { id: 'loadout', label: 'Loadout Builder', icon: <Swords className="w-4 h-4" /> },
@@ -290,6 +334,18 @@ export const App: React.FC = () => {
               Retry
             </button>
           </div>
+        )}
+
+        {manifest && view === 'play' && (
+          <GameView
+            agentConfig={activeAgent}
+            heads={grouped.heads}
+            hair={grouped.hair}
+            assetsById={assetsById}
+            save={gameSave}
+            onUpdateSave={setGameSave}
+            onOpenCreator={() => setView('creator')}
+          />
         )}
 
         {manifest && view === 'vault' && (
