@@ -10,5 +10,11 @@
     "hit": "/sprites/enemies/boss-mephisto/hit.png",
     "portrait": "/sprites/enemies/boss-mephisto/portrait.png",
     "dialogue": "/sprites/enemies/boss-mephisto/dialogue.png"
+  },
+  "vfx": {
+    "soulfire": {
+      "prefix": "/sprites/enemies/boss-mephisto/vfx_soulfire_",
+      "frames": 8
+    }
   }
 }

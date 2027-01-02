@@ -71,6 +71,7 @@ export type CombatEvent =
       delayMs?: number;
       flipbookPrefix?: string;
       flipbookFrames?: number;
+      beamSpriteUrl?: string;
     }
   | {
       type: 'popup';

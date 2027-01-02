@@ -1,0 +1,16 @@
+{
+  "id": "hero-iron-man",
+  "name": "Iron Man",
+  "sheetId": 15810,
+  "vfx": {
+    "burst": {
+      "prefix": "/sprites/heroes/hero-iron-man/vfx_burst_",
+      "frames": 6
+    },
+    "beam": "/sprites/heroes/hero-iron-man/vfx_beam_0.png",
+    "bolt": {
+      "prefix": "/sprites/heroes/hero-iron-man/vfx_bolt_",
+      "frames": 2
+    }
+  }
+}

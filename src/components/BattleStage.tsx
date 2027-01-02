@@ -50,6 +50,7 @@ import {
 import { getClassMeta, renderAgentToCanvas } from '../utils/format';
 import { ClassIcon } from './ClassIcon';
 import {
+  BUNDLE_BEAMS,
   BUNDLE_FLIPBOOKS,
   getEffectIconUrl,
   getFormationSlots,
@@ -214,12 +215,19 @@ const StageSprite: React.FC<{
     const hit = getUnitSpriteUrl(unit, 'hit');
     if (atk) { const i = new Image(); i.src = atk; }
     if (hit) { const i = new Image(); i.src = hit; }
-    const fb = BUNDLE_FLIPBOOKS[unit.templateId];
+    const fb = BUNDLE_FLIPBOOKS[unit.templateId] ??
+      Object.entries(BUNDLE_FLIPBOOKS).find(([k]) => unit.templateId.toLowerCase().startsWith(k + '-'))?.[1];
     if (fb) {
       for (let f = 0; f < fb.frames; f += 1) {
         const fx = new Image();
         fx.src = `${fb.prefix}${f}.png`;
       }
+    }
+    const beam = BUNDLE_BEAMS[unit.templateId] ??
+      Object.entries(BUNDLE_BEAMS).find(([k]) => unit.templateId.toLowerCase().startsWith(k + '-'))?.[1];
+    if (beam) {
+      const bi = new Image();
+      bi.src = beam;
     }
   }, [unit.templateId, unit.side]);
 
@@ -771,6 +779,7 @@ export const BattleStage: React.FC<BattleStageProps> = ({
                 colorHex: ev.colorHex,
                 startedAt: performance.now(),
                 durationMs: 560,
+                beamSpriteUrl: ev.beamSpriteUrl,
               };
               setVfxCues((prev) => [...prev, cue]);
               schedule(() => {

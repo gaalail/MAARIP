@@ -1,0 +1,15 @@
+{
+  "id": "boss-loki",
+  "name": "Loki",
+  "sheetId": 15907,
+  "vfx": {
+    "impact": {
+      "prefix": "/sprites/enemies/boss-loki/vfx_impact_",
+      "frames": 5
+    },
+    "magic": {
+      "prefix": "/sprites/enemies/boss-loki/vfx_magic_",
+      "frames": 8
+    }
+  }
+}

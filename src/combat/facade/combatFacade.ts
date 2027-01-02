@@ -1,6 +1,6 @@
 import type { CombatAbility, Combatant } from '../../types';
 import { getClassMatchup, getCounterClass, STATUS_META } from '../../game/gameData';
-import { BUNDLE_FLIPBOOKS, resolveAbilityVfx } from '../adapter/assetAdapter';
+import { getUnitBeamUrl, getUnitFlipbook, resolveAbilityVfx } from '../adapter/assetAdapter';
 import { applyStatusToUnit, evaluateModifiers } from '../core/decorators';
 import type { ActionResolution, CombatEvent, TelemetryDelta } from '../core/types';
 
@@ -70,7 +70,8 @@ export function resolveAbilityAction(
         : [];
 
   const vfxSpec = resolveAbilityVfx(attacker, ability);
-  const flipbook = BUNDLE_FLIPBOOKS[attacker.templateId];
+  const flipbook = getUnitFlipbook(attacker, ability);
+  const beamSpriteUrl = getUnitBeamUrl(attacker, ability);
 
   // Soul charge grant (Magik)
   if (ability.grantsSoulCharge) {
@@ -245,6 +246,7 @@ export function resolveAbilityAction(
         delayMs: 50,
         flipbookPrefix: flipbook?.prefix,
         flipbookFrames: flipbook?.frames,
+        beamSpriteUrl,
       });
 
       if (!ability.trueStrike && Math.random() > hitChance) {

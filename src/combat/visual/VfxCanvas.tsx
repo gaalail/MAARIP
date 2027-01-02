@@ -11,6 +11,7 @@ export interface ActiveVfxCue {
   colorHex: string;
   startedAt: number;
   durationMs: number;
+  beamSpriteUrl?: string;
 }
 
 interface AmbientParticle {
@@ -55,6 +56,18 @@ function makeAmbientParticles(atmosphere: StageAtmosphere): AmbientParticle[] {
   });
 }
 
+const beamImageCache = new Map<string, HTMLImageElement>();
+
+function getBeamImage(url: string): HTMLImageElement | null {
+  let img = beamImageCache.get(url);
+  if (!img) {
+    img = new Image();
+    img.src = url;
+    beamImageCache.set(url, img);
+  }
+  return img.complete && img.naturalWidth > 0 ? img : null;
+}
+
 function drawVfxCue(
   ctx: CanvasRenderingContext2D,
   cue: ActiveVfxCue,
@@ -71,6 +84,26 @@ function drawVfxCue(
   const fade = progress < 0.7 ? 1 : 1 - (progress - 0.7) / 0.3;
 
   ctx.save();
+
+  // If the attacker has a real extracted beam sprite (Iron Man Unibeam, M.O.D.O.K. Mind-Blast/Laser), render it directly!
+  if (cue.beamSpriteUrl) {
+    const beamImg = getBeamImage(cue.beamSpriteUrl);
+    if (beamImg) {
+      const len = Math.max(40, Math.hypot(dx, dy));
+      const ang = Math.atan2(dy, dx);
+      const beamAlpha = progress < 0.14 ? progress / 0.14 : fade;
+      const beamThick = Math.min(64, Math.max(26, beamImg.naturalHeight * 0.72));
+      ctx.save();
+      ctx.translate(x0, y0);
+      ctx.rotate(ang);
+      ctx.globalAlpha = beamAlpha;
+      ctx.globalCompositeOperation = 'screen';
+      ctx.drawImage(beamImg, 0, -beamThick / 2, len, beamThick);
+      ctx.restore();
+      ctx.restore();
+      return;
+    }
+  }
 
   switch (cue.kind) {
     case 'hellfire_chain': {

@@ -1,0 +1,15 @@
+{
+  "id": "hero-magik",
+  "name": "Magik",
+  "sheetId": 19218,
+  "vfx": {
+    "flame": {
+      "prefix": "/sprites/heroes/hero-magik/vfx_flame_",
+      "frames": 6
+    },
+    "wave": {
+      "prefix": "/sprites/heroes/hero-magik/vfx_wave_",
+      "frames": 3
+    }
+  }
+}

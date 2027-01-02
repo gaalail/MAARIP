@@ -1,0 +1,9 @@
+{
+  "id": "boss-modok",
+  "name": "M.O.D.O.K.",
+  "sheetId": 15908,
+  "vfx": {
+    "beam": "/sprites/enemies/boss-modok/vfx_beam_0.png",
+    "laser": "/sprites/enemies/boss-modok/vfx_laser_0.png"
+  }
+}

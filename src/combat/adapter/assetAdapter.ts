@@ -71,13 +71,70 @@ export const EFFECT_ICON_FILES = new Set([
   'melt_armor',
 ]);
 
-/** Official flipbook VFX packs bundled with Sprite Database character sheets */
+/** Official flipbook VFX packs bundled directly from Sprite Database character sheets */
 export const BUNDLE_FLIPBOOKS: Record<string, { prefix: string; frames: number }> = {
   'hero-ghost-rider': {
     prefix: '/sprites/heroes/hero-ghost-rider/vfx_explosion_',
     frames: 8,
   },
+  'hero-iron-man': {
+    prefix: '/sprites/heroes/hero-iron-man/vfx_burst_',
+    frames: 6,
+  },
+  'hero-magik': {
+    prefix: '/sprites/heroes/hero-magik/vfx_flame_',
+    frames: 6,
+  },
+  'boss-mephisto': {
+    prefix: '/sprites/enemies/boss-mephisto/vfx_soulfire_',
+    frames: 8,
+  },
+  'boss-loki': {
+    prefix: '/sprites/enemies/boss-loki/vfx_impact_',
+    frames: 5,
+  },
 };
+
+/** Official directional beam sprites extracted from Sprite Database sheets */
+export const BUNDLE_BEAMS: Record<string, string> = {
+  'hero-iron-man': '/sprites/heroes/hero-iron-man/vfx_beam_0.png',
+  'boss-modok': '/sprites/enemies/boss-modok/vfx_beam_0.png',
+};
+
+export function getUnitFlipbook(
+  unit: Pick<Combatant, 'templateId'>,
+  ability?: Pick<CombatAbility, 'name'>,
+): { prefix: string; frames: number } | undefined {
+  const id = unit.templateId.toLowerCase();
+  const ab = ability?.name.toLowerCase() ?? '';
+  if (id === 'hero-ghost-rider' && (ab.includes('penance') || ab.includes('burn') || ab.includes('highway'))) {
+    return { prefix: '/sprites/heroes/hero-ghost-rider/vfx_firewall_', frames: 6 };
+  }
+  if (id === 'hero-magik' && (ab.includes('hell') || ab.includes('wave') || ab.includes('slash'))) {
+    return { prefix: '/sprites/heroes/hero-magik/vfx_wave_', frames: 3 };
+  }
+  const exact = BUNDLE_FLIPBOOKS[id];
+  if (exact) return exact;
+  const prefixMatch = Object.keys(BUNDLE_FLIPBOOKS).find((k) => id.startsWith(k + '-'));
+  return prefixMatch ? BUNDLE_FLIPBOOKS[prefixMatch] : undefined;
+}
+
+export function getUnitBeamUrl(
+  unit: Pick<Combatant, 'templateId'>,
+  ability?: Pick<CombatAbility, 'name' | 'damageType'>,
+): string | undefined {
+  const id = unit.templateId.toLowerCase();
+  const ab = ability?.name.toLowerCase() ?? '';
+  if (id === 'hero-iron-man') {
+    if (ab.includes('missile')) return undefined; // missiles use arcing barrage
+    return BUNDLE_BEAMS['hero-iron-man'];
+  }
+  if (id.startsWith('boss-modok')) {
+    if (ab.includes('laser') || ab.includes('ray')) return '/sprites/enemies/boss-modok/vfx_laser_0.png';
+    return BUNDLE_BEAMS['boss-modok'];
+  }
+  return undefined;
+}
 
 export function getUnitSpriteUrl(
   unit: Pick<Combatant, 'side' | 'templateId'>,

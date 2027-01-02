@@ -21,7 +21,15 @@
       "/sprites/heroes/hero-ghost-rider/vfx_explosion_5.png",
       "/sprites/heroes/hero-ghost-rider/vfx_explosion_6.png",
       "/sprites/heroes/hero-ghost-rider/vfx_explosion_7.png"
-    ]
+    ],
+    "explosion": {
+      "prefix": "/sprites/heroes/hero-ghost-rider/vfx_explosion_",
+      "frames": 8
+    },
+    "firewall": {
+      "prefix": "/sprites/heroes/hero-ghost-rider/vfx_firewall_",
+      "frames": 6
+    }
   },
   "abilities": {
     "Damnation Chains": "/sprites/icons/Ghost_Rider-Damnation_Chains.png",
